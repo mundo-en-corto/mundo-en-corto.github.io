@@ -76,9 +76,9 @@
    ],
    "imagen": "habana",
    "para": [
+    "periodismo",
     "internacional",
-    "seguridad",
-    "periodismo"
+    "seguridad"
    ]
   },
   {
@@ -140,11 +140,12 @@
    "para": [
     "todas",
     "derecho",
-    "finanzas",
-    "recursos-humanos",
+    "psicologia",
     "medicina",
     "enfermeria",
-    "psicologia"
+    "odontologia",
+    "finanzas",
+    "recursos-humanos"
    ]
   },
   {
@@ -195,11 +196,13 @@
    "imagen": "hospital-b",
    "para": [
     "derecho",
-    "gobierno",
+    "psicologia",
     "medicina",
     "enfermeria",
+    "odontologia",
     "nutricion",
-    "psicologia"
+    "trabajo-social",
+    "gobierno"
    ]
   },
   {
@@ -357,10 +360,12 @@
    ],
    "para": [
     "derecho",
-    "gobierno",
-    "veterinaria",
+    "arquitectura",
     "construccion",
+    "quimica",
     "energia",
+    "biologia",
+    "gobierno",
     "campo"
    ]
   },
@@ -393,10 +398,8 @@
    "imagen": "senado",
    "para": [
     "derecho",
-    "gobierno",
     "finanzas",
-    "veterinaria",
-    "construccion"
+    "gobierno"
    ]
   },
   {
@@ -478,8 +481,8 @@
    "imagen": "corte",
    "para": [
     "derecho",
-    "gobierno",
-    "periodismo"
+    "periodismo",
+    "gobierno"
    ]
   },
   {
@@ -531,6 +534,7 @@
    ],
    "imagen": "calculadora",
    "para": [
+    "administracion",
     "contabilidad",
     "finanzas",
     "negocio-propio"
@@ -605,6 +609,7 @@
    ],
    "para": [
     "contabilidad",
+    "odontologia",
     "negocio-propio",
     "gastronomia",
     "comercio",
@@ -651,6 +656,7 @@
    ],
    "para": [
     "contabilidad",
+    "odontologia",
     "negocio-propio",
     "transporte",
     "comercio",
@@ -683,8 +689,8 @@
    ],
    "para": [
     "contabilidad",
-    "negocio-propio",
     "comercio-exterior",
+    "negocio-propio",
     "oficios"
    ]
   },
@@ -799,11 +805,13 @@
    "imagen": "obra",
    "para": [
     "todas",
+    "administracion",
     "contabilidad",
-    "negocio-propio",
-    "recursos-humanos",
     "industrial",
+    "recursos-humanos",
+    "negocio-propio",
     "gastronomia",
+    "turismo",
     "transporte",
     "comercio"
    ]
@@ -848,9 +856,11 @@
    },
    "para": [
     "todas",
+    "administracion",
     "economia",
+    "recursos-humanos",
     "negocio-propio",
-    "recursos-humanos"
+    "gastronomia"
    ]
   },
   {
@@ -897,6 +907,7 @@
    "para": [
     "derecho",
     "sistemas",
+    "mecatronica",
     "ciberseguridad",
     "datos",
     "diseno"
@@ -1048,9 +1059,11 @@
    },
    "para": [
     "medicina",
-    "farmacia",
-    "investigacion",
     "docencia",
+    "aeroespacial",
+    "farmacia",
+    "biologia",
+    "investigacion",
     "estudiantes"
    ]
   },
@@ -1073,9 +1086,10 @@
     "En Australia se describió un pez pipa que imita a las algas y lleva el nombre de un personaje de Plaza Sésamo. Cuatro insectos recibieron nombres inspirados en Taylor Swift."
    ],
    "para": [
+    "docencia",
     "veterinaria",
-    "investigacion",
-    "docencia"
+    "biologia",
+    "investigacion"
    ]
   },
   {
@@ -1099,9 +1113,13 @@
    ],
    "imagen": "laboratorio",
    "para": [
-    "farmacia",
     "industrial",
     "mecanica",
+    "mecatronica",
+    "electronica",
+    "quimica",
+    "aeroespacial",
+    "farmacia",
     "investigacion"
    ]
   },
@@ -1127,6 +1145,7 @@
    "imagen": "observatorio",
    "para": [
     "sistemas",
+    "aeroespacial",
     "datos",
     "investigacion",
     "estudiantes"
@@ -1175,11 +1194,11 @@
    "imagen": "jitomate",
    "para": [
     "todas",
-    "finanzas",
-    "economia",
     "nutricion",
-    "campo",
+    "economia",
+    "finanzas",
     "gastronomia",
+    "campo",
     "comercio"
    ]
   },
@@ -1222,10 +1241,8 @@
    ],
    "imagen": "san-antonio",
    "para": [
-    "internacional",
-    "medicina",
-    "enfermeria",
-    "psicologia"
+    "trabajo-social",
+    "internacional"
    ]
   },
   {
@@ -1248,9 +1265,9 @@
    ],
    "imagen": "guayaquil",
    "para": [
-    "internacional",
     "construccion",
     "energia",
+    "internacional",
     "campo"
    ]
   },
@@ -1292,8 +1309,8 @@
    },
    "imagen": "tegucigalpa",
    "para": [
-    "finanzas",
-    "economia"
+    "economia",
+    "finanzas"
    ]
   },
   {
@@ -1356,9 +1373,9 @@
    ],
    "imagen": "jerusalen",
    "para": [
-    "internacional",
+    "economia",
     "finanzas",
-    "economia"
+    "internacional"
    ]
   },
   {
@@ -1381,9 +1398,9 @@
    ],
    "imagen": "isfahan",
    "para": [
+    "energia",
     "internacional",
-    "seguridad",
-    "energia"
+    "seguridad"
    ]
   },
   {
@@ -1406,10 +1423,9 @@
    ],
    "imagen": "submarino",
    "para": [
+    "mecanica",
     "internacional",
-    "seguridad",
-    "industrial",
-    "mecanica"
+    "seguridad"
    ]
   },
   {
@@ -1432,10 +1448,10 @@
    ],
    "imagen": "dolar",
    "para": [
-    "finanzas",
     "economia",
+    "finanzas",
     "comercio-exterior",
-    "gastronomia"
+    "turismo"
    ]
   },
   {
@@ -1457,13 +1473,14 @@
     "Casarin considera que el error más común es adoptar herramientas sueltas, sin pensar en todo el recorrido del cliente. También espera que en 2027 crezcan las compras en las que un asistente de inteligencia artificial trata directamente con otro."
    ],
    "para": [
-    "negocio-propio",
-    "mercadotecnia",
+    "administracion",
     "datos",
-    "comercio",
+    "mercadotecnia",
+    "negocio-propio",
     "periodismo",
     "diseno",
-    "cine-musica"
+    "cine-musica",
+    "comercio"
    ]
   },
   {
@@ -1498,8 +1515,8 @@
    "para": [
     "derecho",
     "contabilidad",
-    "comercio-exterior",
     "industrial",
+    "comercio-exterior",
     "transporte"
    ]
   },
@@ -1522,11 +1539,13 @@
     "El reto de fondo es demostrar que la inversión vale la pena: 57% lo considera su principal obstáculo. La encuesta se hizo en septiembre entre 500 altos ejecutivos de grandes organizaciones."
    ],
    "para": [
-    "negocio-propio",
-    "mercadotecnia",
+    "administracion",
+    "industrial",
     "sistemas",
+    "mecatronica",
     "datos",
-    "industrial"
+    "mercadotecnia",
+    "negocio-propio"
    ]
   },
   {
@@ -1548,13 +1567,14 @@
     "La encuesta reunió a más de 70 mil personas en 62 países y se realizó junto con Google e Ipsos."
    ],
    "para": [
+    "psicologia",
+    "sistemas",
+    "docencia",
+    "datos",
     "mercadotecnia",
     "recursos-humanos",
-    "sistemas",
-    "datos",
-    "docencia",
-    "estudiantes",
-    "periodismo"
+    "periodismo",
+    "estudiantes"
    ]
   },
   {
@@ -1627,6 +1647,7 @@
     "enfermeria",
     "farmacia",
     "veterinaria",
+    "biologia",
     "investigacion"
    ]
   },
@@ -1675,8 +1696,8 @@
    "para": [
     "medicina",
     "enfermeria",
-    "farmacia",
     "nutricion",
+    "farmacia",
     "deporte"
    ]
   },
@@ -1699,9 +1720,9 @@
    ],
    "imagen": "caminata",
    "para": [
-    "mecanica",
-    "investigacion",
-    "docencia"
+    "docencia",
+    "aeroespacial",
+    "investigacion"
    ]
   },
   {
@@ -1723,8 +1744,9 @@
     "El bisonte americano pasa de peligro de extinción a protección especial. La ballena gris, en cambio, sube de protección especial a amenazada, es decir, a una categoría de mayor riesgo."
    ],
    "para": [
-    "veterinaria",
     "energia",
+    "veterinaria",
+    "biologia",
     "campo"
    ]
   },
@@ -1764,9 +1786,10 @@
    },
    "imagen": "eolico",
    "para": [
-    "economia",
-    "mecanica",
-    "energia"
+    "electronica",
+    "quimica",
+    "energia",
+    "economia"
    ]
   },
   {
@@ -1789,9 +1812,9 @@
     "Todas estas cifras vienen del propio gobierno. La nota consultada no incluye una revisión independiente."
    ],
    "para": [
-    "gobierno",
-    "psicologia",
     "docencia",
+    "trabajo-social",
+    "gobierno",
     "estudiantes"
    ]
   },
@@ -1864,6 +1887,248 @@
     "docencia",
     "diseno",
     "cine-musica"
+   ]
+  },
+  {
+   "id": "salud-mental-2026",
+   "cat": "salud",
+   "fecha": "2026-12-21",
+   "titulo": "Tres de cada cuatro consultas nuevas de salud mental son por ansiedad o depresión",
+   "resumen": "El sector público atendió 676,591 consultas de primera vez por salud mental en 2025. En las fiestas de fin de año, la Secretaría de Salud recuerda que la Línea de la Vida da apoyo gratuito a cualquier hora.",
+   "dato": "74.7%",
+   "datoTexto": "de las consultas de primera vez fueron por ansiedad o depresión",
+   "fuente": "Noticiero G, con datos de la Conasama",
+   "url": "https://www.noticierog.com/2026/12/ansiedad-y-depresion-concentran-casi-75.html",
+   "cuerpo": [
+    "La ansiedad fue el motivo de 51% de las consultas de salud mental de primera vez en 2025 y la depresión, de 23.7%, según la hoja de datos de la Comisión Nacional de Salud Mental y Adicciones (Conasama). Juntas suman casi tres de cada cuatro.",
+    "## Quién llega a consulta",
+    "Las mujeres son mayoría: 72.7% de los casos de ansiedad y 76.6% de los de depresión. En la infancia predominan el déficit de atención con hiperactividad y el espectro autista, y a partir de los 60 años, las demencias.",
+    "## Cómo leer la cifra",
+    "El dato cuenta consultas y solo refleja a quien logró llegar a un servicio público. La encuesta de bienestar del INEGI da otra medida: 21.4% de los adultos muestra indicios de ansiedad y 10.9%, de depresión. Son respuestas de las propias personas, no diagnósticos.",
+    "## Qué pasa en diciembre",
+    "El duelo, los conflictos familiares, los problemas de dinero y la presión por estar feliz pueden pesar más en estas fechas. En Benito Juárez, el municipio de Cancún, la consulta psicológica baja cerca de 25% en diciembre, y quienes atienden piden no interrumpir las terapias.",
+    "## Dónde pedir apoyo",
+    "La Línea de la Vida contesta en el 800 911 2000, gratis, de forma confidencial, las 24 horas de los 365 días del año. No hace falta estar en crisis para llamar y también se puede hacer por alguien más. Conviene buscar ayuda si hay cambios persistentes de ánimo, de sueño o de apetito, aislamiento o desesperanza. Ante un peligro inmediato, hay que llamar al 911.",
+    "Esta nota es informativa y no sustituye la atención de profesionales de la salud mental."
+   ],
+   "fuentes": [
+    [
+     "Proceso",
+     "https://www.proceso.com.mx/nacional/2026/12/21/como-cuidar-el-bienestar-emocional-en-navidad-y-fin-de-ano-385861.html"
+    ],
+    [
+     "Luces del Siglo",
+     "https://lucesdelsiglo.com/2026/12/27/pueden-depresion-y-ansiedad-intensificarse-piden-no-suspender-terapias-local/"
+    ]
+   ],
+   "grafica": {
+    "titulo": "Consultas de salud mental de primera vez en 2025, por motivo",
+    "unidad": "%",
+    "datos": [
+     [
+      "Ansiedad",
+      51
+     ],
+     [
+      "Otros motivos",
+      25.3
+     ],
+     [
+      "Depresión",
+      23.7
+     ]
+    ]
+   },
+   "para": [
+    "psicologia",
+    "medicina",
+    "enfermeria",
+    "docencia",
+    "trabajo-social",
+    "recursos-humanos",
+    "estudiantes"
+   ]
+  },
+  {
+   "id": "arquitectura-premios",
+   "cat": "cultura",
+   "fecha": "2026-12-03",
+   "titulo": "La arquitectura mexicana cierra 2026 con premios en Bilbao y en casa",
+   "resumen": "Más de diez despachos mexicanos fueron reconocidos en el Architecture MasterPrize, que reunió proyectos de 92 países. En México, el Premio Obras Cemex distinguió una casa, un puente, un parque y un ayuntamiento.",
+   "dato": "92",
+   "datoTexto": "países participaron en el Architecture MasterPrize 2026",
+   "fuente": "México Design",
+   "url": "https://mexicodesign.com/architecture-masterprize-2026-reconoce-el-trabajo-de-diez-estudios-mexicanos/",
+   "cuerpo": [
+    "La ceremonia del Architecture MasterPrize se celebró el 24 de noviembre en el Museo Guggenheim de Bilbao, España. Fue la undécima edición de este premio internacional de arquitectura, interiores y paisaje.",
+    "## Los proyectos mexicanos",
+    "El Memorial Pasta de Conchos obtuvo la distinción máxima, Best of Best, en paisaje público. Entre los reconocidos también están el Parque del Agua de Monterrey, de VMA; el hotel Laiva Plaza de San José del Cabo, de RA!; la Cuatro Casa de Café Troncones, de Faci Leboreiro, y la Casa ECO, en San Luis Potosí.",
+    "El estudio Vertebral fue nombrado despacho pequeño del año en la categoría residencial.",
+    "## Los premios en México",
+    "El Premio Obras Cemex cumplió 35 ediciones y dio a conocer a sus ganadores el 13 de noviembre. El primer lugar en vivienda individual fue para Casa Tao y en vivienda multifamiliar, para la Torre Fresno de Residencial Montebosco.",
+    "En infraestructura ganó el Puente Las Truchas; en espacio urbano, el Parque Quintana Roo, y entre los edificios públicos y de usos mixtos, el Jardín Termal y el Ayuntamiento y Jardín Central de Tizayuca. Javier Sordo Madaleno recibió el premio a la vida y obra.",
+    "## Por qué interesa al gremio",
+    "Varias de las obras premiadas son espacios de uso público: parques, un memorial, un ayuntamiento. También hay lugar para despachos pequeños y vivienda, no solo para grandes desarrollos."
+   ],
+   "ficha": [
+    [
+     "Vivienda individual",
+     "Casa Tao"
+    ],
+    [
+     "Vivienda multifamiliar",
+     "Residencial Montebosco, Torre Fresno"
+    ],
+    [
+     "Infraestructura y movilidad",
+     "Puente Las Truchas"
+    ],
+    [
+     "Espacio urbano y paisaje",
+     "Parque Quintana Roo"
+    ],
+    [
+     "Usos mixtos, menos de 1,000 m²",
+     "Jardín Termal"
+    ],
+    [
+     "Usos mixtos, más de 1,000 m²",
+     "Ayuntamiento y Jardín Central de Tizayuca"
+    ]
+   ],
+   "fuentes": [
+    [
+     "Arquine",
+     "https://arquine.com/cemex-reconoce-a-las-obras-mas-destacadas-de-mexico-en-el-35-aniversario-del-premio-obras-cemex/"
+    ],
+    [
+     "Plano Informativo",
+     "https://planoinformativo.com/1181832/premio-obras-cemex-2026-distingue-proyectos-que-transforman-la-arquitectura-en-mexico"
+    ]
+   ],
+   "para": [
+    "arquitectura",
+    "construccion",
+    "diseno",
+    "turismo"
+   ],
+   "dibujo": "arquitectura"
+  },
+  {
+   "id": "trenes-obra",
+   "cat": "mexico",
+   "fecha": "2026-12-17",
+   "titulo": "El tren México-Pachuca llega a la mitad de su obra y el de Querétaro, a 43%",
+   "resumen": "El gobierno federal presentó el avance de cuatro líneas de pasajeros. Las dos que salen de la capital emplean a casi 30 mil personas; las del norte y el Bajío van más atrás.",
+   "dato": "50%",
+   "datoTexto": "de avance en el tren entre la Ciudad de México y Pachuca",
+   "fuente": "La Razón",
+   "url": "https://www.razon.com.mx/mexico/2026/12/17/construccion-de-mas-de-2-mil-500-km-para-trenes-va-muy-bien-y-en-tiempo-en-beneficio-de-413-millones-de-mexicanos-csp/",
+   "cuerpo": [
+    "La línea entre la Ciudad de México y Pachuca tiene 50% de avance físico, y la que va a Querétaro, 43.01%, según el informe que presentó el gobierno el 17 de diciembre. Entre Querétaro e Irapuato el avance es de 33%, y entre Saltillo, Monterrey y Nuevo Laredo, de 16%.",
+    "## Lo que se construye a Pachuca",
+    "El trayecto es de unos 58 kilómetros, con vía doble, electrificada y confinada. Al sumar las dos vías y los ajustes para trenes de carga, la obra llega a 121 kilómetros de vía. Incluye cuatro viaductos de más de 10 kilómetros en total, dos subestaciones eléctricas, talleres y cocheras.",
+    "Trabajan ahí cerca de 9,500 personas, una de cada cinco mujer, con unas 1,500 máquinas pesadas. La inversión asignada es de 47,727 millones de pesos.",
+    "## La obra más grande",
+    "El tren a Querétaro tiene asignados 143,435 millones de pesos y 20 mil trabajadores. En las líneas de Irapuato y Nuevo Laredo se prevén 284 estructuras, que suman 76 kilómetros.",
+    "## Los trenes",
+    "El gobierno informó de 47 trenes de Alstom, con 76% de contenido nacional, y 15 de la empresa china CRRC, con 65%. El primero para Pachuca llegó de China el 7 de noviembre.",
+    "## Lo que falta por saber",
+    "La meta del sexenio es superar los 2,500 kilómetros de vías para pasajeros. Los porcentajes son del propio gobierno y las notas consultadas no incluyen una revisión independiente ni una fecha exacta de apertura para Pachuca."
+   ],
+   "fuentes": [
+    [
+     "Infobae México",
+     "https://www.infobae.com/mexico/2026/12/20/asi-luce-la-obra-del-tren-mexico-pachuca-con-un-50-de-avances-en-el-proyecto/"
+    ]
+   ],
+   "grafica": {
+    "titulo": "Avance de obra por línea, diciembre de 2026",
+    "unidad": "%",
+    "datos": [
+     [
+      "México-Pachuca",
+      50
+     ],
+     [
+      "México-Querétaro",
+      43.01
+     ],
+     [
+      "Querétaro-Irapuato",
+      33
+     ],
+     [
+      "Saltillo-Nuevo Laredo",
+      16
+     ]
+    ]
+   },
+   "para": [
+    "arquitectura",
+    "industrial",
+    "construccion",
+    "mecanica",
+    "electronica",
+    "gobierno",
+    "turismo",
+    "transporte"
+   ]
+  },
+  {
+   "id": "autos-2026",
+   "cat": "negocios",
+   "fecha": "2026-12-24",
+   "titulo": "México fabrica 4.3% menos autos en 2026, pero las autopartes marcan récord",
+   "resumen": "De enero a noviembre salieron de las plantas 3.55 millones de vehículos ligeros. La caída se aceleró en noviembre, mientras la automatización avanza despacio: menos de 5% de las manufactureras usa inteligencia artificial.",
+   "dato": "-4.3%",
+   "datoTexto": "producción de vehículos ligeros, enero a noviembre",
+   "fuente": "Cluster Industrial, con datos del INEGI",
+   "url": "https://clusterindustrial.com.mx/produccion-de-vehiculos-ligeros-en-mexico-cae-4-3-de-enero-a-noviembre-de-2026/",
+   "cuerpo": [
+    "Las plantas mexicanas produjeron 3,551,683 vehículos ligeros entre enero y noviembre, 4.3% menos que en el mismo periodo de 2025. Las exportaciones bajaron 3.7%, a 3,043,020 unidades, y 77.1% de ellas fue a Estados Unidos.",
+    "## Noviembre fue peor",
+    "Ese mes se fabricaron 297,621 unidades, una caída anual de 7.7%. General Motors, la mayor productora, bajó 21.6%, y Nissan, 14.8%. En cambio, crecieron Ford (6.6%), Kia (7.1%) y Stellantis (2.3%). Las cifras del INEGI son preliminares.",
+    "## La otra cara: autopartes",
+    "La producción de autopartes sumó 96,973 millones de dólares de enero a septiembre, 8.3% más que un año antes y un récord para ese periodo.",
+    "## Fábricas a dos velocidades",
+    "Solo 4.8% de las manufactureras con más de diez trabajadores usa inteligencia artificial, contra 13.7% en Estados Unidos y 13.1% en Canadá. En 2025 se instalaron menos de 5,200 robots industriales en México, 7% menos que el año anterior, según la Federación Internacional de Robótica.",
+    "## Qué vigilar en 2027",
+    "El tratado comercial con Estados Unidos y Canadá entró en revisiones anuales, lo que alarga la incertidumbre para decidir nuevas inversiones."
+   ],
+   "fuentes": [
+    [
+     "Jointly News",
+     "https://news.jointly.mx/industria-automotriz-mexicana-cierre-2026-digitalizacion/"
+    ]
+   ],
+   "grafica": {
+    "titulo": "Manufactureras con más de diez trabajadores que usan inteligencia artificial",
+    "unidad": "%",
+    "datos": [
+     [
+      "Estados Unidos",
+      13.7
+     ],
+     [
+      "Canadá",
+      13.1
+     ],
+     [
+      "México",
+      4.8
+     ]
+    ]
+   },
+   "para": [
+    "administracion",
+    "industrial",
+    "mecanica",
+    "mecatronica",
+    "electronica",
+    "economia",
+    "comercio-exterior",
+    "transporte"
    ]
   }
  ],

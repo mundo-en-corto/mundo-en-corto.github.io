@@ -1,6 +1,6 @@
 [
  {
-  "grupo": "Derecho y gobierno",
+  "grupo": "Más populares",
   "profesiones": [
    {
     "id": "derecho",
@@ -14,42 +14,18 @@
     ]
    },
    {
-    "id": "gobierno",
-    "nombre": "Gobierno y administración pública",
+    "id": "administracion",
+    "nombre": "Administración de empresas",
     "categorias": [
-     "congreso",
-     "reformas",
-     "corte",
-     "mexico"
+     "negocios",
+     "contabilidad",
+     "laboral",
+     "finanzas"
     ]
    },
-   {
-    "id": "internacional",
-    "nombre": "Relaciones internacionales",
-    "categorias": [
-     "america",
-     "mundo",
-     "medio-oriente",
-     "asia"
-    ]
-   },
-   {
-    "id": "seguridad",
-    "nombre": "Seguridad y fuerzas armadas",
-    "categorias": [
-     "mexico",
-     "america",
-     "medio-oriente"
-    ]
-   }
-  ]
- },
- {
-  "grupo": "Negocios y finanzas",
-  "profesiones": [
    {
     "id": "contabilidad",
-    "nombre": "Contabilidad y auditoría",
+    "nombre": "Contaduría",
     "categorias": [
      "contabilidad",
      "laboral",
@@ -57,14 +33,221 @@
     ]
    },
    {
-    "id": "finanzas",
-    "nombre": "Finanzas, banca y seguros",
+    "id": "psicologia",
+    "nombre": "Psicología",
     "categorias": [
-     "finanzas",
-     "economia",
+     "salud",
+     "educacion",
+     "laboral"
+    ]
+   },
+   {
+    "id": "medicina",
+    "nombre": "Medicina",
+    "categorias": [
+     "salud",
+     "ciencia"
+    ]
+   },
+   {
+    "id": "enfermeria",
+    "nombre": "Enfermería",
+    "categorias": [
+     "salud",
+     "laboral"
+    ]
+   },
+   {
+    "id": "arquitectura",
+    "nombre": "Arquitectura",
+    "categorias": [
+     "cultura",
+     "mexico",
+     "ambiente"
+    ]
+   },
+   {
+    "id": "industrial",
+    "nombre": "Ingeniería industrial",
+    "categorias": [
+     "negocios",
+     "laboral",
+     "ia"
+    ]
+   },
+   {
+    "id": "sistemas",
+    "nombre": "Ingeniería en sistemas y software",
+    "categorias": [
+     "ia",
+     "ciberseguridad"
+    ]
+   },
+   {
+    "id": "docencia",
+    "nombre": "Docencia y pedagogía",
+    "categorias": [
+     "educacion",
+     "ciencia",
+     "espacio",
+     "cultura"
+    ]
+   }
+  ]
+ },
+ {
+  "grupo": "Más ingenierías",
+  "profesiones": [
+   {
+    "id": "construccion",
+    "nombre": "Ingeniería civil",
+    "categorias": [
+     "mexico",
+     "ambiente",
+     "economia"
+    ]
+   },
+   {
+    "id": "mecanica",
+    "nombre": "Ingeniería mecánica",
+    "categorias": [
+     "negocios",
+     "espacio",
+     "ciencia"
+    ]
+   },
+   {
+    "id": "mecatronica",
+    "nombre": "Ingeniería mecatrónica y robótica",
+    "categorias": [
+     "negocios",
+     "ia",
+     "ciencia"
+    ]
+   },
+   {
+    "id": "electronica",
+    "nombre": "Ingeniería eléctrica y electrónica",
+    "categorias": [
+     "ambiente",
+     "ciencia",
+     "negocios"
+    ]
+   },
+   {
+    "id": "quimica",
+    "nombre": "Ingeniería química",
+    "categorias": [
+     "ciencia",
+     "ambiente",
+     "salud"
+    ]
+   },
+   {
+    "id": "energia",
+    "nombre": "Ingeniería ambiental y energía",
+    "categorias": [
+     "ambiente",
+     "ciencia"
+    ]
+   },
+   {
+    "id": "aeroespacial",
+    "nombre": "Ingeniería aeroespacial y física",
+    "categorias": [
+     "espacio",
+     "ciencia"
+    ]
+   },
+   {
+    "id": "ciberseguridad",
+    "nombre": "Ciberseguridad y redes",
+    "categorias": [
+     "ciberseguridad",
+     "ia"
+    ]
+   },
+   {
+    "id": "datos",
+    "nombre": "Ciencia de datos e inteligencia artificial",
+    "categorias": [
+     "ia",
+     "ciencia",
+     "ciberseguridad"
+    ]
+   }
+  ]
+ },
+ {
+  "grupo": "Salud y ciencias",
+  "profesiones": [
+   {
+    "id": "odontologia",
+    "nombre": "Odontología",
+    "categorias": [
+     "salud",
+     "ciencia",
      "contabilidad"
     ]
    },
+   {
+    "id": "nutricion",
+    "nombre": "Nutrición",
+    "categorias": [
+     "salud",
+     "ciencia"
+    ]
+   },
+   {
+    "id": "farmacia",
+    "nombre": "Química farmacéutica y laboratorio",
+    "categorias": [
+     "salud",
+     "ciencia"
+    ]
+   },
+   {
+    "id": "veterinaria",
+    "nombre": "Veterinaria",
+    "categorias": [
+     "ambiente",
+     "ciencia",
+     "salud"
+    ]
+   },
+   {
+    "id": "biologia",
+    "nombre": "Biología",
+    "categorias": [
+     "ambiente",
+     "ciencia",
+     "salud"
+    ]
+   },
+   {
+    "id": "trabajo-social",
+    "nombre": "Trabajo social",
+    "categorias": [
+     "salud",
+     "educacion",
+     "laboral"
+    ]
+   },
+   {
+    "id": "investigacion",
+    "nombre": "Investigación científica",
+    "categorias": [
+     "ciencia",
+     "espacio",
+     "salud",
+     "ambiente"
+    ]
+   }
+  ]
+ },
+ {
+  "grupo": "Negocios y finanzas",
+  "profesiones": [
    {
     "id": "economia",
     "nombre": "Economía",
@@ -75,13 +258,12 @@
     ]
    },
    {
-    "id": "negocio-propio",
-    "nombre": "Administración y negocio propio",
+    "id": "finanzas",
+    "nombre": "Finanzas, banca y seguros",
     "categorias": [
-     "negocios",
-     "contabilidad",
-     "laboral",
-     "finanzas"
+     "finanzas",
+     "economia",
+     "contabilidad"
     ]
    },
    {
@@ -104,166 +286,124 @@
    },
    {
     "id": "comercio-exterior",
-    "nombre": "Comercio exterior y aduanas",
+    "nombre": "Comercio internacional y aduanas",
     "categorias": [
      "contabilidad",
      "finanzas",
      "economia"
     ]
-   }
-  ]
- },
- {
-  "grupo": "Salud",
-  "profesiones": [
-   {
-    "id": "medicina",
-    "nombre": "Medicina y odontología",
-    "categorias": [
-     "salud",
-     "ciencia"
-    ]
    },
    {
-    "id": "enfermeria",
-    "nombre": "Enfermería",
+    "id": "negocio-propio",
+    "nombre": "Negocio propio",
     "categorias": [
-     "salud",
-     "laboral"
-    ]
-   },
-   {
-    "id": "farmacia",
-    "nombre": "Farmacia y laboratorio",
-    "categorias": [
-     "salud",
-     "ciencia"
-    ]
-   },
-   {
-    "id": "nutricion",
-    "nombre": "Nutrición",
-    "categorias": [
-     "salud",
-     "ciencia"
-    ]
-   },
-   {
-    "id": "psicologia",
-    "nombre": "Psicología y trabajo social",
-    "categorias": [
-     "salud",
-     "educacion",
-     "laboral"
-    ]
-   },
-   {
-    "id": "veterinaria",
-    "nombre": "Veterinaria y biología",
-    "categorias": [
-     "ambiente",
-     "ciencia",
-     "salud"
-    ]
-   }
-  ]
- },
- {
-  "grupo": "Tecnología e ingeniería",
-  "profesiones": [
-   {
-    "id": "sistemas",
-    "nombre": "Programación y sistemas",
-    "categorias": [
-     "ia",
-     "ciberseguridad"
-    ]
-   },
-   {
-    "id": "ciberseguridad",
-    "nombre": "Ciberseguridad y redes",
-    "categorias": [
-     "ciberseguridad",
-     "ia"
-    ]
-   },
-   {
-    "id": "datos",
-    "nombre": "Ciencia de datos e inteligencia artificial",
-    "categorias": [
-     "ia",
-     "ciencia",
-     "ciberseguridad"
-    ]
-   },
-   {
-    "id": "industrial",
-    "nombre": "Ingeniería industrial y manufactura",
-    "categorias": [
-     "laboral",
      "negocios",
-     "ia"
-    ]
-   },
-   {
-    "id": "mecanica",
-    "nombre": "Ingeniería mecánica, eléctrica y aeroespacial",
-    "categorias": [
-     "espacio",
-     "ambiente",
-     "ciencia"
-    ]
-   },
-   {
-    "id": "construccion",
-    "nombre": "Arquitectura y construcción",
-    "categorias": [
-     "ambiente",
-     "economia",
-     "laboral"
-    ]
-   },
-   {
-    "id": "energia",
-    "nombre": "Energía y medio ambiente",
-    "categorias": [
-     "ambiente",
-     "ciencia"
+     "contabilidad",
+     "laboral",
+     "finanzas"
     ]
    }
   ]
  },
  {
-  "grupo": "Ciencia y educación",
+  "grupo": "Sociedad y gobierno",
   "profesiones": [
    {
-    "id": "investigacion",
-    "nombre": "Investigación científica",
+    "id": "periodismo",
+    "nombre": "Comunicación y periodismo",
     "categorias": [
-     "ciencia",
-     "espacio",
-     "salud",
-     "ambiente"
+     "mexico",
+     "america",
+     "mundo",
+     "ia"
     ]
    },
    {
-    "id": "docencia",
-    "nombre": "Docencia",
+    "id": "internacional",
+    "nombre": "Relaciones internacionales",
     "categorias": [
-     "educacion",
-     "ciencia",
-     "espacio",
+     "america",
+     "mundo",
+     "medio-oriente",
+     "asia"
+    ]
+   },
+   {
+    "id": "gobierno",
+    "nombre": "Ciencias políticas y gobierno",
+    "categorias": [
+     "congreso",
+     "reformas",
+     "corte",
+     "mexico"
+    ]
+   },
+   {
+    "id": "seguridad",
+    "nombre": "Criminología, seguridad y fuerzas armadas",
+    "categorias": [
+     "mexico",
+     "america",
+     "medio-oriente"
+    ]
+   }
+  ]
+ },
+ {
+  "grupo": "Arte, turismo y deporte",
+  "profesiones": [
+   {
+    "id": "diseno",
+    "nombre": "Diseño gráfico, arte y fotografía",
+    "categorias": [
+     "cultura",
+     "ia",
+     "negocios"
+    ]
+   },
+   {
+    "id": "cine-musica",
+    "nombre": "Cine, música y espectáculos",
+    "categorias": [
+     "cultura",
+     "videojuegos"
+    ]
+   },
+   {
+    "id": "videojuegos",
+    "nombre": "Videojuegos",
+    "categorias": [
+     "videojuegos",
+     "ia",
      "cultura"
     ]
    },
    {
-    "id": "estudiantes",
-    "nombre": "Estudiantes",
+    "id": "gastronomia",
+    "nombre": "Gastronomía y restaurantes",
     "categorias": [
-     "educacion",
-     "ciencia",
-     "espacio",
-     "videojuegos"
+     "economia",
+     "laboral",
+     "negocios",
+     "contabilidad"
+    ]
+   },
+   {
+    "id": "turismo",
+    "nombre": "Turismo y hotelería",
+    "categorias": [
+     "economia",
+     "finanzas",
+     "mexico",
+     "laboral"
+    ]
+   },
+   {
+    "id": "deporte",
+    "nombre": "Deporte y entrenamiento",
+    "categorias": [
+     "deportes",
+     "salud"
     ]
    }
   ]
@@ -273,20 +413,10 @@
   "profesiones": [
    {
     "id": "campo",
-    "nombre": "Agricultura, ganadería y pesca",
+    "nombre": "Agronomía, ganadería y pesca",
     "categorias": [
      "ambiente",
      "economia"
-    ]
-   },
-   {
-    "id": "gastronomia",
-    "nombre": "Restaurantes, gastronomía y turismo",
-    "categorias": [
-     "economia",
-     "laboral",
-     "negocios",
-     "finanzas"
     ]
    },
    {
@@ -315,54 +445,15 @@
      "laboral",
      "economia"
     ]
-   }
-  ]
- },
- {
-  "grupo": "Comunicación, arte y deporte",
-  "profesiones": [
-   {
-    "id": "periodismo",
-    "nombre": "Periodismo y comunicación",
-    "categorias": [
-     "mexico",
-     "america",
-     "mundo",
-     "ia"
-    ]
    },
    {
-    "id": "diseno",
-    "nombre": "Diseño, arte y fotografía",
+    "id": "estudiantes",
+    "nombre": "Estudiantes",
     "categorias": [
-     "cultura",
-     "ia",
-     "negocios"
-    ]
-   },
-   {
-    "id": "cine-musica",
-    "nombre": "Cine, música y espectáculos",
-    "categorias": [
-     "cultura",
+     "educacion",
+     "ciencia",
+     "espacio",
      "videojuegos"
-    ]
-   },
-   {
-    "id": "videojuegos",
-    "nombre": "Videojuegos",
-    "categorias": [
-     "videojuegos",
-     "ia",
-     "cultura"
-    ]
-   },
-   {
-    "id": "deporte",
-    "nombre": "Deporte y entrenamiento",
-    "categorias": [
-     "deportes",
-     "salud"
     ]
    }
   ]

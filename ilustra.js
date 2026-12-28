@@ -1,4 +1,4 @@
-// Ilustraciones propias de Mundo en Corto, una por categoría. Colores: a fondo, b medio, c claro, d acento, k oscuro, w blanco.
+// Ilustraciones propias de Mundo en Corto, una por categoría más `arquitectura` (campo `dibujo` de la nota). Colores: a fondo, b medio, c claro, d acento, k oscuro, w blanco.
 {
 const r=(x,y,w,h,f,q=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${q}" fill="${f}"/>`,
 c=(x,y,q,f)=>`<circle cx="${x}" cy="${y}" r="${q}" fill="${f}"/>`,
@@ -30,7 +30,8 @@ ambiente:['t',c(250,56,24,'d')+p('M0 156q90-44 180-14t140-10v68H0z','b')+p('M0 1
 educacion:['t',p('M160 66q-46-26-100-12v104q54-14 100 12z','w')+p('M160 66q46-26 100-12v104q-54-14-100 12z','c')+l('M80 80q30-4 58 8M80 102q30-4 58 8M80 124q30-4 58 8','b',5)+l('M240 80q-30-4-58 8M240 102q-30-4-58 8','a',5)+p('M206 36h22v72l-11-10-11 10z','d')],
 videojuegos:['o',p('M104 62h112q46 0 56 54 8 48-18 52-20 2-42-34H108q-22 36-42 34-26-4-18-52 10-54 56-54z','w')+p('M160 62h56q46 0 56 54 8 48-18 52-20 2-42-34h-52z','c')+r(92,88,14,42,'k',3)+r(78,102,42,14,'k',3)+c(222,86,9,'d')+c(242,104,9,'b')+c(202,104,9,'k')+c(222,122,9,'a')+l('M160 62q0-24 26-26t30-22','c',5)],
 deportes:['o',p('M0 118h320v82H0z','k')+l('M160 118v82M0 122h320','c',3)+`<ellipse cx="160" cy="166" rx="52" ry="20" fill="none" stroke="c" stroke-width="3"/>`+c(160,96,54,'w')+p('M160 42a54 54 0 010 108z','c')+p('M160 72l23 17-9 27h-28l-9-27z','k')+l('M160 72V44M183 89l28-10M174 116l18 24M146 116l-18 24M137 89l-28-10','k',5)+c(276,38,14,'d')+c(44,38,14,'d')],
-cultura:['o',r(74,84,172,92,'w',6)+p('M74 60l166-24 4 24L78 84z','k')+n(4,i=>p(`M${92+i*40} ${58-i*5.800}l18-2.600 14 21-18 2.600z`,'w'))+n(4,i=>p(`M${82+i*42} 84h20l-10 18h-18z`,'k'))+p('M142 114l42 24-42 24z','d')+r(74,102,172,3,'c')]};
+cultura:['o',r(74,84,172,92,'w',6)+p('M74 60l166-24 4 24L78 84z','k')+n(4,i=>p(`M${92+i*40} ${58-i*5.800}l18-2.600 14 21-18 2.600z`,'w'))+n(4,i=>p(`M${82+i*42} 84h20l-10 18h-18z`,'k'))+p('M142 114l42 24-42 24z','d')+r(74,102,172,3,'c')],
+arquitectura:['o',c(254,48,24,'d')+r(52,104,66,96,'c')+n(6,i=>r(62+i%2*24,116+(i>>1)*24,14,14,'b'))+p('M126 200V52l70-26v174z','w')+n(10,i=>r(138+i%2*26,66+(i>>1)*26,18,14,i%3?'b':'k'))+r(204,86,66,114,'c')+n(4,i=>r(204,104+i*24,66,6,'b'))+r(30,176,260,24,'k')]};
 window.ilustra=cat=>{const[g,s]=X[cat]||X.mundo,k=C[g];return `<svg class="ilu" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="200" fill="${k[0]}"/>${s.replace(/(fill|stroke)="([abcdkw])"/g,(_,x,y)=>`${x}="${k['abcdkw'.indexOf(y)]}"`)}</svg>`};
 window.ilustra.cats=Object.keys(X);
 }
