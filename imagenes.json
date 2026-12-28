@@ -1,0 +1,463 @@
+{
+ "habana": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Malec%C3%B3n%2C_La_Habana%2C_Cuba_._-_panoramio_%281%29.jpg/960px-Malec%C3%B3n%2C_La_Habana%2C_Cuba_._-_panoramio_%281%29.jpg",
+  "pie": "El Malecón de La Habana.",
+  "autor": "Horacio Fernandez",
+  "licencia": "CC BY 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Malec%C3%B3n%2C_La_Habana%2C_Cuba_._-_panoramio_%281%29.jpg",
+  "temas": [
+   "cuba",
+   "la habana"
+  ]
+ },
+ "habana-calle": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Cuba_%2832654151601%29.jpg/960px-Cuba_%2832654151601%29.jpg",
+  "pie": "Edificios frente al Malecón de La Habana.",
+  "autor": "Pedro Szekely",
+  "licencia": "CC BY-SA 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Cuba_%2832654151601%29.jpg",
+  "temas": [
+   "cuba",
+   "la habana"
+  ]
+ },
+ "marina": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/The_Mexican_navy_patrol_vessel_ARM_Revolucion_%28P_164%29_arrives_at_Joint_Base_Pearl_Harbor-Hickam%2C_Hawaii%2C_June_25%2C_2014%2C_to_participate_in_Rim_of_the_Pacific_%28RIMPAC%29_2014_140625-N-WF272-044.jpg/960px-thumbnail.jpg",
+  "pie": "El patrullero ARM Revolución de la Marina de México, en 2014.",
+  "autor": "MC2 Diana Quinlan, U.S. Navy",
+  "licencia": "Dominio público",
+  "pagina": "https://commons.wikimedia.org/wiki/File:The_Mexican_navy_patrol_vessel_ARM_Revolucion_%28P_164%29_arrives_at_Joint_Base_Pearl_Harbor-Hickam%2C_Hawaii%2C_June_25%2C_2014%2C_to_participate_in_Rim_of_the_Pacific_%28RIMPAC%29_2014_140625-N-WF272-044.jpg",
+  "temas": [
+   "marina",
+   "narcotráfico",
+   "seguridad en el mar"
+  ]
+ },
+ "marina-b": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/ARM_Veracruz_Progeso.jpg/960px-ARM_Veracruz_Progeso.jpg",
+  "pie": "El buque ARM Veracruz de la Marina de México, en Progreso, Yucatán.",
+  "autor": "MadMonk67",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:ARM_Veracruz_Progeso.jpg",
+  "temas": [
+   "marina",
+   "puertos"
+  ]
+ },
+ "senado": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Vista_del_Senado_de_la_Rep%C3%BAblica_en_M%C3%A9xico.jpg/960px-Vista_del_Senado_de_la_Rep%C3%BAblica_en_M%C3%A9xico.jpg",
+  "pie": "La sede del Senado de la República, en Ciudad de México.",
+  "autor": "Isaacvp",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Vista_del_Senado_de_la_Rep%C3%BAblica_en_M%C3%A9xico.jpg",
+  "temas": [
+   "senado",
+   "reformas"
+  ]
+ },
+ "corte": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Suprema_Corte_de_Justicia_de_la_Naci%C3%B3n_2025_01.jpg/960px-Suprema_Corte_de_Justicia_de_la_Naci%C3%B3n_2025_01.jpg",
+  "pie": "La sede de la Suprema Corte, en el Centro Histórico de Ciudad de México.",
+  "autor": "ProtoplasmaKid",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Suprema_Corte_de_Justicia_de_la_Naci%C3%B3n_2025_01.jpg",
+  "temas": [
+   "suprema corte",
+   "jueces"
+  ]
+ },
+ "diputados": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Palacio_Legislativo_de_San_L%C3%A1zaro_obtenido_con_dron_01.jpg/960px-Palacio_Legislativo_de_San_L%C3%A1zaro_obtenido_con_dron_01.jpg",
+  "pie": "El Palacio Legislativo de San Lázaro, sede de la Cámara de Diputados.",
+  "autor": "ProtoplasmaKid",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Palacio_Legislativo_de_San_L%C3%A1zaro_obtenido_con_dron_01.jpg",
+  "temas": [
+   "diputados",
+   "presupuesto",
+   "leyes"
+  ]
+ },
+ "hospital": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Hospital_General_Regional_180_IMSS%2C_Tlacomulco%2C_Jalisco%2C_M%C3%A9xico.png/960px-Hospital_General_Regional_180_IMSS%2C_Tlacomulco%2C_Jalisco%2C_M%C3%A9xico.png",
+  "pie": "El Hospital General Regional 180 del IMSS, en Jalisco.",
+  "autor": "Elsa G. Razo",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Hospital_General_Regional_180_IMSS%2C_Tlacomulco%2C_Jalisco%2C_M%C3%A9xico.png",
+  "temas": [
+   "imss",
+   "hospital",
+   "seguridad social"
+  ]
+ },
+ "hospital-b": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Hospital_IMSS_Bienestar_en_San_Dami%C3%A1n_Tlacocalpan%2C_Tlaxcala_01.jpg/960px-Hospital_IMSS_Bienestar_en_San_Dami%C3%A1n_Tlacocalpan%2C_Tlaxcala_01.jpg",
+  "pie": "Un hospital de IMSS-Bienestar en Tlaxcala.",
+  "autor": "Isaacvp",
+  "licencia": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Hospital_IMSS_Bienestar_en_San_Dami%C3%A1n_Tlacocalpan%2C_Tlaxcala_01.jpg",
+  "temas": [
+   "imss-bienestar",
+   "salud pública"
+  ]
+ },
+ "submarino": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/ROKS_Jangbogo_SS-61.jpg/960px-ROKS_Jangbogo_SS-61.jpg",
+  "pie": "El submarino surcoreano Chang Bogo, en 2004.",
+  "autor": "David A. Levy, U.S. Navy",
+  "licencia": "Dominio público",
+  "pagina": "https://commons.wikimedia.org/wiki/File:ROKS_Jangbogo_SS-61.jpg",
+  "temas": [
+   "corea del sur",
+   "armada"
+  ]
+ },
+ "cu": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Estadio_Ol%C3%ADmpico_Universitario_-_aerial_view.jpg/960px-Estadio_Ol%C3%ADmpico_Universitario_-_aerial_view.jpg",
+  "pie": "El Estadio Olímpico Universitario, casa de Pumas.",
+  "autor": "ProtoplasmaKid",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Estadio_Ol%C3%ADmpico_Universitario_-_aerial_view.jpg",
+  "temas": [
+   "pumas",
+   "futbol",
+   "liga mx"
+  ]
+ },
+ "cincinnati": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Paul_Brown_Stadium_interior_2017.jpg/960px-Paul_Brown_Stadium_interior_2017.jpg",
+  "pie": "El Paycor Stadium, casa de los Bengals de Cincinnati, en 2017.",
+  "autor": "JonRidinger",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Paul_Brown_Stadium_interior_2017.jpg",
+  "temas": [
+   "nfl",
+   "bengals"
+  ]
+ },
+ "observatorio": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Night_Sky_Over_the_Nicholas_U_Mayall_4-meter_Telescope_%28Mayall-Night-Sky3-5184x3456-CC%29.jpg/960px-Night_Sky_Over_the_Nicholas_U_Mayall_4-meter_Telescope_%28Mayall-Night-Sky3-5184x3456-CC%29.jpg",
+  "pie": "El telescopio Mayall en Kitt Peak, Arizona.",
+  "autor": "KPNO/NOIRLab/NSF/AURA/P. Marenfeld",
+  "licencia": "CC BY 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Night_Sky_Over_the_Nicholas_U_Mayall_4-meter_Telescope_%28Mayall-Night-Sky3-5184x3456-CC%29.jpg",
+  "temas": [
+   "telescopio",
+   "galaxias",
+   "desi"
+  ]
+ },
+ "san-antonio": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Downtown_San_Antonio%2C_Texas_%2850994229842%29.jpg/960px-Downtown_San_Antonio%2C_Texas_%2850994229842%29.jpg",
+  "pie": "El centro de San Antonio, Texas.",
+  "autor": "G. Lamar",
+  "licencia": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Downtown_San_Antonio%2C_Texas_%2850994229842%29.jpg",
+  "temas": [
+   "texas",
+   "migración",
+   "consulado"
+  ]
+ },
+ "tegucigalpa": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/A_panorama_of_Tegucigalpa%2C_Honduras.jpg/960px-A_panorama_of_Tegucigalpa%2C_Honduras.jpg",
+  "pie": "Vista de Tegucigalpa, Honduras.",
+  "autor": "madmack66",
+  "licencia": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:A_panorama_of_Tegucigalpa%2C_Honduras.jpg",
+  "temas": [
+   "honduras",
+   "centroamérica"
+  ]
+ },
+ "jitomate": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Cocktail_tomatoes_at_Campbell_farmer%27s_market.jpg/960px-Cocktail_tomatoes_at_Campbell_farmer%27s_market.jpg",
+  "pie": "Jitomates en un mercado.",
+  "autor": "Grendelkhan",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Cocktail_tomatoes_at_Campbell_farmer%27s_market.jpg",
+  "temas": [
+   "inflación",
+   "alimentos",
+   "precios"
+  ]
+ },
+ "dolar": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/1_dollar_bill.jpg/960px-1_dollar_bill.jpg",
+  "pie": "Billetes de un dólar.",
+  "autor": "Pictures of Money",
+  "licencia": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:1_dollar_bill.jpg",
+  "temas": [
+   "dólar",
+   "tipo de cambio",
+   "remesas"
+  ]
+ },
+ "guayaquil": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Guayaquil_malec%C3%B3n_2000.jpg/960px-Guayaquil_malec%C3%B3n_2000.jpg",
+  "pie": "El Malecón 2000 de Guayaquil, Ecuador.",
+  "autor": "Strr",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Guayaquil_malec%C3%B3n_2000.jpg",
+  "temas": [
+   "ecuador"
+  ]
+ },
+ "belgrado": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/House_of_the_National_Assembly_of_the_Republic_of_Serbia_Belgrade_2.jpg/960px-House_of_the_National_Assembly_of_the_Republic_of_Serbia_Belgrade_2.jpg",
+  "pie": "La sede de la Asamblea Nacional de Serbia, en Belgrado.",
+  "autor": "kallerna",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:House_of_the_National_Assembly_of_the_Republic_of_Serbia_Belgrade_2.jpg",
+  "temas": [
+   "serbia"
+  ]
+ },
+ "isfahan": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Khaju_Bridge%2C_Isfahan_04.jpg/960px-Khaju_Bridge%2C_Isfahan_04.jpg",
+  "pie": "El puente Khaju, en Isfahán, Irán.",
+  "autor": "Bernard Gagnon",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Khaju_Bridge%2C_Isfahan_04.jpg",
+  "temas": [
+   "irán"
+  ]
+ },
+ "eolico": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Power_County_Wind_Farm_002.jpg/960px-Power_County_Wind_Farm_002.jpg",
+  "pie": "Un parque eólico en Idaho, Estados Unidos.",
+  "autor": "Departamento de Energía de Estados Unidos",
+  "licencia": "Dominio público",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Power_County_Wind_Farm_002.jpg",
+  "temas": [
+   "energía",
+   "renovables",
+   "clima"
+  ]
+ },
+ "control": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/PlayStation3-Sixaxis.png/960px-PlayStation3-Sixaxis.png",
+  "pie": "Un control de PlayStation 3.",
+  "autor": "Evan-Amos",
+  "licencia": "Dominio público",
+  "pagina": "https://commons.wikimedia.org/wiki/File:PlayStation3-Sixaxis.png",
+  "temas": [
+   "videojuegos",
+   "consolas"
+  ]
+ },
+ "virus": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Novel_Coronavirus_SARS-CoV-2.jpg/960px-Novel_Coronavirus_SARS-CoV-2.jpg",
+  "pie": "El coronavirus SARS-CoV-2 visto con microscopio electrónico.",
+  "autor": "NIAID-RML",
+  "licencia": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Novel_Coronavirus_SARS-CoV-2.jpg",
+  "temas": [
+   "virus",
+   "coronavirus",
+   "epidemias"
+  ]
+ },
+ "calculadora": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Calculator_%285639214967%29.jpg/960px-Calculator_%285639214967%29.jpg",
+  "pie": "Una calculadora de escritorio.",
+  "autor": "jakeandlindsay",
+  "licencia": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Calculator_%285639214967%29.jpg",
+  "temas": [
+   "impuestos",
+   "contabilidad",
+   "sat"
+  ]
+ },
+ "caminata": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/STS-116_spacewalk_1.jpg/960px-STS-116_spacewalk_1.jpg",
+  "pie": "Dos astronautas trabajan fuera de la Estación Espacial durante la misión STS-116, en 2006.",
+  "autor": "NASA",
+  "licencia": "Dominio público",
+  "pagina": "https://commons.wikimedia.org/wiki/File:STS-116_spacewalk_1.jpg",
+  "temas": [
+   "astronautas",
+   "estación espacial"
+  ]
+ },
+ "caminata-b": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/NASA_astronaut_Chris_Williams_during_a_spacewalk_outside_the_International_Space_Station_%28iss074e040292%29.jpg/960px-NASA_astronaut_Chris_Williams_during_a_spacewalk_outside_the_International_Space_Station_%28iss074e040292%29.jpg",
+  "pie": "Una caminata espacial fuera de la Estación Espacial, en marzo de 2026.",
+  "autor": "NASA",
+  "licencia": "Dominio público",
+  "pagina": "https://commons.wikimedia.org/wiki/File:NASA_astronaut_Chris_Williams_during_a_spacewalk_outside_the_International_Space_Station_%28iss074e040292%29.jpg",
+  "temas": [
+   "astronautas",
+   "nasa"
+  ]
+ },
+ "obra": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Ciudad_de_M%C3%A9xico_0727.JPG/960px-Ciudad_de_M%C3%A9xico_0727.JPG",
+  "pie": "Un edificio en construcción en Nuevo Polanco, Ciudad de México.",
+  "autor": "Phyrexian",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Ciudad_de_M%C3%A9xico_0727.JPG",
+  "temas": [
+   "trabajo",
+   "construcción",
+   "empleo"
+  ]
+ },
+ "palacio": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Palacio_Nacional_from_NE_corner_of_Zocalo%2C_Mexico_City.jpg/960px-Palacio_Nacional_from_NE_corner_of_Zocalo%2C_Mexico_City.jpg",
+  "pie": "El Palacio Nacional, en Ciudad de México.",
+  "autor": "Daniel Case",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Palacio_Nacional_from_NE_corner_of_Zocalo%2C_Mexico_City.jpg",
+  "temas": [
+   "presidencia",
+   "gobierno de méxico"
+  ]
+ },
+ "reforma": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Ciudad.de.Mexico.City.-_Paseo.Reforma.Skyline_CDMX_2016_%28cropped%29.jpg/960px-Ciudad.de.Mexico.City.-_Paseo.Reforma.Skyline_CDMX_2016_%28cropped%29.jpg",
+  "pie": "Los rascacielos de Paseo de la Reforma, en 2016.",
+  "autor": "Eneas De Troya",
+  "licencia": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Ciudad.de.Mexico.City.-_Paseo.Reforma.Skyline_CDMX_2016_%28cropped%29.jpg",
+  "temas": [
+   "empresas",
+   "economía",
+   "ciudad de méxico"
+  ]
+ },
+ "casablanca": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/The_White_House_from_North_Lawn_-_panoramio.jpg/960px-The_White_House_from_North_Lawn_-_panoramio.jpg",
+  "pie": "La Casa Blanca, en Washington.",
+  "autor": "Aaron Zhu",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:The_White_House_from_North_Lawn_-_panoramio.jpg",
+  "temas": [
+   "estados unidos",
+   "trump"
+  ]
+ },
+ "onu": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/United_Nations_General_Assembly_Hall_%283%29.jpg/960px-United_Nations_General_Assembly_Hall_%283%29.jpg",
+  "pie": "La sala de la Asamblea General de la ONU, en Nueva York.",
+  "autor": "Basil D Soufi",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:United_Nations_General_Assembly_Hall_%283%29.jpg",
+  "temas": [
+   "onu",
+   "diplomacia"
+  ]
+ },
+ "tokio": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Tokyo_Tower%2C_Minato_City.jpg/960px-Tokyo_Tower%2C_Minato_City.jpg",
+  "pie": "La Torre de Tokio de noche.",
+  "autor": "David Kernan",
+  "licencia": "CC BY 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower%2C_Minato_City.jpg",
+  "temas": [
+   "japón"
+  ]
+ },
+ "pekin": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/The_Forbidden_City_-_View_from_Coal_Hill.jpg/960px-The_Forbidden_City_-_View_from_Coal_Hill.jpg",
+  "pie": "La Ciudad Prohibida de Pekín.",
+  "autor": "Pixelflake",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:The_Forbidden_City_-_View_from_Coal_Hill.jpg",
+  "temas": [
+   "china"
+  ]
+ },
+ "jerusalen": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Jerusalem_old_City_mamila_panorama.jpg/960px-Jerusalem_old_City_mamila_panorama.jpg",
+  "pie": "Vista de la Ciudad Vieja de Jerusalén.",
+  "autor": "Nettadi",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Jerusalem_old_City_mamila_panorama.jpg",
+  "temas": [
+   "israel",
+   "jerusalén"
+  ]
+ },
+ "europarlamento": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/960px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg",
+  "pie": "El Parlamento Europeo en Estrasburgo, en 2014.",
+  "autor": "Diliff",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg",
+  "temas": [
+   "unión europea"
+  ]
+ },
+ "bolsa": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Bolsa_Mexicana_de_Valores_y_Edificio_Reforma_265_-_Paseo_de_la_Reforma%2C_Ciudad_de_M%C3%A9xico.jpg/960px-Bolsa_Mexicana_de_Valores_y_Edificio_Reforma_265_-_Paseo_de_la_Reforma%2C_Ciudad_de_M%C3%A9xico.jpg",
+  "pie": "La Bolsa Mexicana de Valores, en Paseo de la Reforma.",
+  "autor": "Juan Carlos Fonseca Mata",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Bolsa_Mexicana_de_Valores_y_Edificio_Reforma_265_-_Paseo_de_la_Reforma%2C_Ciudad_de_M%C3%A9xico.jpg",
+  "temas": [
+   "bolsa",
+   "mercados",
+   "inversión"
+  ]
+ },
+ "cine": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Columbia_City_Cinema_main_hall.jpg/960px-Columbia_City_Cinema_main_hall.jpg",
+  "pie": "Una sala de cine en Seattle, Estados Unidos.",
+  "autor": "Joe Mabel",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Columbia_City_Cinema_main_hall.jpg",
+  "temas": [
+   "cine",
+   "películas"
+  ]
+ },
+ "servidores": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Virginia_Tech_-_data_center.jpg/960px-Virginia_Tech_-_data_center.jpg",
+  "pie": "Un centro de datos de la universidad Virginia Tech.",
+  "autor": "Christopher Bowns",
+  "licencia": "CC BY-SA 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
+  "temas": [
+   "servidores",
+   "ciberseguridad",
+   "nube"
+  ]
+ },
+ "codigo": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Macro_laptop_coding_%28Unsplash%29.jpg/960px-Macro_laptop_coding_%28Unsplash%29.jpg",
+  "pie": "Código en la pantalla de una computadora.",
+  "autor": "Marc Mueller",
+  "licencia": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Macro_laptop_coding_%28Unsplash%29.jpg",
+  "temas": [
+   "programación",
+   "software",
+   "ia"
+  ]
+ },
+ "laboratorio": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Microbial_Ecology_%26_Physiology_research_lab_%2850341723642%29.png/960px-Microbial_Ecology_%26_Physiology_research_lab_%2850341723642%29.png",
+  "pie": "Equipo de un laboratorio de investigación en Estados Unidos.",
+  "autor": "Oak Ridge National Laboratory",
+  "licencia": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Microbial_Ecology_%26_Physiology_research_lab_%2850341723642%29.png",
+  "temas": [
+   "ciencia",
+   "investigación"
+  ]
+ },
+ "videojuegos": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/2007-08AztecWinterCup_GundamMusouGamingArea_%28cropped%29.jpg/960px-2007-08AztecWinterCup_GundamMusouGamingArea_%28cropped%29.jpg",
+  "pie": "Una zona de juego en un evento de Taiwán, en 2007.",
+  "autor": "Rico Shen",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:2007-08AztecWinterCup_GundamMusouGamingArea_%28cropped%29.jpg",
+  "temas": [
+   "videojuegos",
+   "eventos"
+  ]
+ }
+}

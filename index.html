@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es-MX"><head><meta charset="utf-8">
 <title>Mundo en Corto</title>
-<meta name="claude:search" content="Portal de noticias en español con notas breves de México y el mundo, ordenadas en cinco secciones, con un directorio de leyes federales de México y la fecha de su última reforma. Cada nota se lee completa en la página, con cronologías y gráficas. Se busca por palabra, se filtra por profesión, se guardan notas y se comparten por WhatsApp. Diseño de periódico en verde oscuro y lima. También: periódico digital, news digest.">
+<meta name="claude:search" content="Portal de noticias en español con notas breves de México y el mundo, ordenadas en cinco secciones, con un directorio de leyes federales de México y la fecha de su última reforma. Abre con Hoy en 1 minuto, un resumen de cinco noticias. Cada nota se lee completa en la página, con foto o ilustración, cronologías y gráficas. Se busca por palabra, se filtra por profesión, se guardan notas y se comparten por WhatsApp. Diseño de periódico en verde oscuro y lima, con un color por sección. También: periódico digital, news digest.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Lo importante de México y el mundo, en notas breves y claras.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400..700&display=swap">
@@ -91,14 +91,36 @@ footer{margin-top:24px}footer .in{display:grid;grid-template-columns:1fr 1.4fr 1
 @media(max-width:600px){.chg{padding:18px 16px}.fi div{grid-template-columns:minmax(0,1fr)}.et li{font-size:14px}#dl .fe{flex-basis:6.6em}.ff{gap:10px}.mast{padding-block:12px 10px}.mast>a{font-size:29px}.mast span{order:1;width:100%;margin-top:-6px}.find{order:2;width:100%}.find input{flex:1}
 .g.g,.g.big1,.g.duo{grid-template-columns:minmax(0,1fr);gap:0;margin-inline:0}.g article{border-left:0;padding-inline:0;border-top:1px solid var(--line);padding-block:18px 8px}.g article:first-child{border-top:0;padding-top:0}.big1 article:first-child h3{font-size:28px}
 .big1 .ex{display:none}.lead .act,.full .act{gap:6px}.lead .ib,.full .ib{padding:0 9px;gap:6px;font-size:15px}.lead .ib svg,.full .ib svg{width:17px;height:17px}.lead .in{padding-block:24px 28px}.lead .sum{font-size:18px}.row{gap:0 20px}.sh div{gap:0 16px}footer .in{grid-template-columns:minmax(0,1fr)}.br{grid-template-columns:minmax(0,1fr)}figure{padding:18px 16px}.bar label,select{width:100%}}
+.im{position:relative;display:block;overflow:hidden;border-radius:6px;aspect-ratio:16/9;margin-bottom:14px;background:var(--tint)}.im>*{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.im img{transition:transform .4s}a.im:hover img{transform:scale(1.03)}.ilu{stroke:none;stroke-width:0}
+.lead .in{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:26px 48px;padding-block:32px 34px;align-items:center}.lead h1{font-size:clamp(32px,4.2vw,54px)}
+.lead .im{aspect-ratio:3/2;margin:0 0 8px}.cr{font-size:14px;line-height:1.4;color:#cfe3dc}.lead .time,.lead .big{grid-column:1/-1}.lead .time h2{font-size:18px}
+.lead .time ol{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}.lead .time li,.lead .time li:last-child{border:0;border-top:2px solid #5d9387;margin:0;padding:14px 18px 0 0}.lead .time li::before{left:0;top:-7px}
+.big{align-self:auto;display:flex;align-items:baseline;gap:16px}.big b{font-size:52px}
+.min{background:#d9f59a;color:#14211e}.min .in{padding-block:22px 24px}.min h2{font-size:27px;margin-bottom:14px}.min ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 24px}
+.min a{display:grid;grid-template-columns:52px minmax(0,1fr);gap:10px 12px;align-items:center;text-decoration:none;color:inherit}.min .im{width:52px;aspect-ratio:1;margin:0}.min b{font-size:15px;line-height:1.2}.min span:last-child{grid-column:1/-1;font:600 18px/1.3 var(--serif)}.min a:hover span:last-child{text-decoration:underline;text-underline-offset:3px}.min :focus-visible{outline-color:#00463c}
+main .nums{background:none;border-block:1px solid var(--line)}main .nums .in{padding-inline:0}
+.big1 article:first-child .im{aspect-ratio:4/3}.z{padding-block:32px 38px}.z .sh{border-top:0;padding-top:0}.z .sh h2{font-size:34px}
+.s-leyes{--zb:light-dark(#eceefb,#14162d)}.s-dinero{--zb:light-dark(#fdf1d3,#231b0a)}.s-ocio{--zb:#8a291e}.s-ciencia{--zb:#08304c}
+.z:not(.s-mundo){background:var(--zb);box-shadow:0 0 0 100vmax var(--zb);clip-path:inset(0 -100vmax)}.z .chg{background:var(--bg);border-radius:6px}
+.z.s-ocio,.z.s-ciencia,.z.s-ocio article,.z.s-ciencia article{--c:#d9f59a!important;--ink:#fff;--soft:#ffe3dd;--line:#ffffff4d;--tint:#ffffff26;color:var(--ink)}.z.s-ciencia,.z.s-ciencia article{--soft:#d6eaf6}
+.z.s-ocio .sh h2{font-size:44px;letter-spacing:-.01em}.z.s-ocio h3{font-weight:700}
+.ph{margin:22px 0 4px;padding:0;background:none;border:0}.ph .im{margin:0 0 8px}.ph figcaption{font-size:14px;line-height:1.4;color:var(--soft)}
+body.leer .min,body.filtro .min{display:none}
+@media(max-width:1000px){.min ol{display:flex;overflow-x:auto;scrollbar-width:none;margin-inline:calc(-1*max(16px,3vw));padding-inline:max(16px,3vw)}.min li{flex:0 0 210px}}
+@media(max-width:900px){.lead .in{grid-template-columns:minmax(0,1fr)}.lead .pic{order:-1}.lead .im{aspect-ratio:2/1}.lead .time ol{grid-auto-columns:150px;overflow-x:auto;padding-top:7px;scrollbar-width:none}}
+@media(max-width:600px){.lead .in{padding-block:0 18px;gap:14px}.lead .pic{margin-inline:calc(-1*max(16px,3vw))}.lead .pic .im{border-radius:0;aspect-ratio:16/9;margin-bottom:6px}.lead .cr{padding-inline:16px;font-size:13px}.lead .time,.lead .big{display:none}.lead h1{font-size:30px}.lead .k{margin-bottom:8px}.lead .sum{font-size:17px;margin:10px 0 0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.lead .act{padding-top:14px;flex-wrap:nowrap}.lead .act .ib:not(.pri) span,.lead .act .tx{display:none}.lead .act .ib:not(.pri){width:44px;padding:0}
+.min .in{padding-block:18px 8px}.min h2{font-size:24px;margin-bottom:4px}.min ol{display:block;margin:0;padding:0}.min li+li{border-top:1px solid #14211e33}.min a{padding:11px 0;gap:1px 12px}.min .im{grid-row:span 2}.min b{font-size:14px}.min span:last-child{grid-column:2;font-size:17px}
+.g article:not(:first-child).pi{display:grid;grid-template-columns:minmax(0,1fr) 108px;gap:0 14px;align-content:start}.g article:not(:first-child).pi>*{grid-column:1/-1}.g article:not(:first-child).pi .im{grid-column:2;grid-row:1/3;aspect-ratio:1;margin:0}.g article:not(:first-child).pi .k,.g article:not(:first-child).pi h3{grid-column:1}.g article:not(:first-child).pi .k{align-self:start}.g article:not(:first-child) h3{font-size:20px;margin-bottom:0}.z .g article:not(:first-child)>p:not(.k){display:none}.z{padding-block:26px 24px}.z .sh h2{font-size:30px}.z.s-ocio .sh h2{font-size:38px}.z .sh div{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;width:100%}.z .sh div a{flex:none}.big1 article:first-child .im{aspect-ratio:16/9}}
+@media(prefers-reduced-motion:reduce){.im img{transition:none}a.im:hover img{transform:none}}
 </style></head><body>
 <header class="dark"><div class="in mast"><a href="#inicio">Mundo en Corto</a><span id="hoy"></span>
 <label class="find"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 4a6.5 6.5 0 100 13 6.5 6.5 0 000-13M15.5 15.5L21 21"/></svg><input id="q" type="search" placeholder="Buscar noticias" aria-label="Buscar noticias"></label></div></header>
 <nav aria-label="Secciones"><div class="in" id="nav"></div></nav>
 <div class="lead dark"><div class="in" id="lead"><h1>Cargando las noticias…</h1></div></div>
-<div class="nums"><div class="in" id="nums"></div></div>
+<div class="min"><div class="in" id="min"></div></div>
 <main class="in"><div class="bar"><p id="st" role="status"></p><label for="pro">Noticias útiles para <select id="pro"></select></label></div><div id="list"></div></main>
-<footer class="dark"><div class="in"><b>Mundo en Corto</b><div><h2>Cómo se hacen estas notas</h2><p>Se redactan con ayuda de inteligencia artificial a partir de la información del medio citado al final de cada una. La información pudo cambiar después de la fecha indicada.</p></div><div><h2>Créditos</h2><p>El trabajo periodístico es de cada medio citado. Estas notas son informativas y no sustituyen la opinión de un profesional en temas médicos, legales o financieros.</p></div></div></footer>
+<footer class="dark"><div class="in"><b>Mundo en Corto</b><div><h2>Cómo se hacen estas notas</h2><p>Se redactan con ayuda de inteligencia artificial a partir de la información del medio citado al final de cada una. La información pudo cambiar después de la fecha indicada.</p></div><div><h2>Créditos</h2><p>El trabajo periodístico es de cada medio citado. Las fotos son de archivo y de uso libre, recortadas para la página; su autor y licencia aparecen en cada nota. Las ilustraciones son de Mundo en Corto. Estas notas son informativas y no sustituyen la opinión de un profesional en temas médicos, legales o financieros.</p></div></div></footer>
+<script src="ilustra.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
@@ -109,9 +131,9 @@ const I={wa:ico('M4 20l1.4-4.2A8 8 0 1112 20a8 8 0 01-3.8-1zM9 9c0 3 3 6 6 6l1-1
 const G=[
 ['s-mundo','México y el mundo','--g1',['mexico','america','mundo','medio-oriente','asia']],
 ['s-leyes','Leyes y contabilidad','--g3',['reformas','congreso','corte','contabilidad','laboral']],
+['s-ocio','Tiempo libre','--g5',['videojuegos','deportes','cultura']],
 ['s-dinero','Dinero y negocios','--g2',['economia','finanzas','negocios']],
-['s-ciencia','Ciencia y tecnología','--g4',['ia','ciberseguridad','ciencia','espacio','salud','ambiente','educacion']],
-['s-ocio','Tiempo libre','--g5',['videojuegos','deportes','cultura']]];
+['s-ciencia','Ciencia y tecnología','--g4',['ia','ciberseguridad','ciencia','espacio','salud','ambiente','educacion']]];
 const N={mexico:'México',america:'América',mundo:'Europa y África','medio-oriente':'Medio Oriente',asia:'Asia',economia:'Economía',finanzas:'Finanzas',negocios:'Negocios y marketing',reformas:'Leyes y reformas',congreso:'Congreso',corte:'Suprema Corte',contabilidad:'Contabilidad e impuestos',laboral:'Trabajo',educacion:'Educación',ia:'Inteligencia artificial',ciberseguridad:'Ciberseguridad',ciencia:'Ciencia',espacio:'Espacio',salud:'Salud',ambiente:'Medio ambiente',videojuegos:'Videojuegos',deportes:'Deportes',cultura:'Cine y música'};
 const P={'Contabilidad e impuestos':['contabilidad','laboral','finanzas'],'Derecho':['reformas','congreso','corte','laboral','contabilidad'],'Finanzas y economía':['economia','finanzas','negocios','contabilidad'],'Recursos humanos':['laboral','contabilidad'],'Tecnología y sistemas':['ia','ciberseguridad','videojuegos'],'Salud':['salud','ciencia'],'Ciencia e investigación':['ciencia','espacio','ambiente','salud','ia'],'Docencia':['educacion','ciencia','espacio','cultura'],'Negocio propio':['negocios','contabilidad','laboral','finanzas','ia']};
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
@@ -126,22 +148,28 @@ const txt=s=>`${s.titulo}\n\n${s.resumen}\n\n`+(PUB?`Lee la nota completa en Mun
 const mins=s=>Math.max(1,Math.round([s.resumen,...(s.cuerpo||[])].join(' ').split(/\s+/).length/200))+' min de lectura';
 const day=s=>fd(s.fecha,{day:'numeric',month:'long'})+(s.hora?`, ${esc(s.hora)}`:'');
 const live=s=>s.enDesarrollo?'<span class="live">En desarrollo</span>':'';
-const btn=(s,l)=>{const on=mine.includes(s.id),id=esc(s.id);return `<a class="ib pri" href="https://wa.me/?text=${encodeURIComponent(txt(s))}" title="Enviar por WhatsApp" aria-label="Enviar por WhatsApp">${I.wa}${l?'WhatsApp':''}</a><button class="ib" data-copy="${id}" title="Copiar" aria-label="Copiar">${I.copy}${l?'<span>Copiar</span>':''}</button><button class="ib" data-save="${id}" aria-pressed="${on}" title="Guardar" aria-label="Guardar">${I.save}${l?'<span>Guardar</span>':''}</button>`};
+const btn=(s,l)=>{const on=mine.includes(s.id),id=esc(s.id);return `<a class="ib pri" href="https://wa.me/?text=${encodeURIComponent(txt(s))}" title="Enviar por WhatsApp" aria-label="Enviar por WhatsApp">${I.wa}${l?'<span class="tx">WhatsApp</span>':''}</a><button class="ib" data-copy="${id}" title="Copiar" aria-label="Copiar">${I.copy}${l?'<span>Copiar</span>':''}</button><button class="ib" data-save="${id}" aria-pressed="${on}" title="Guardar" aria-label="Guardar">${I.save}${l?'<span>Guardar</span>':''}</button>`};
 const time=s=>s.cronologia?`<div class="time dark"><h2>Así ocurrió, hora de Ciudad de México</h2><ol>${s.cronologia.map(x=>`<li><b>${esc(x[0])}</b>${esc(x[1])}</li>`).join('')}</ol></div>`:'';
 const chart=s=>{const g=s.grafica;if(!g)return'';const m=Math.max(...g.datos.map(d=>d[1]));return `<figure><h2>${esc(g.titulo)}</h2>${g.datos.map(d=>`<div class="br"><span>${esc(d[0])}</span><i style="--w:${+d[1]/m}">${(+d[1]).toLocaleString('es-MX')}${esc(g.unidad)}</i></div>`).join('')}</figure>`};
 const ET=['Iniciativa','Aprobada','Publicada','En vigor'];
 const step=s=>s.etapa?`<ol class="et" aria-label="Estado del cambio legal">${ET.map((e,i)=>`<li class="${i<s.etapa?'ok':''}"${i===s.etapa-1?' aria-current="step"':''}>${e}</li>`).join('')}</ol>`:'';
 const fich=s=>s.ficha?`<dl class="fi">${s.ficha.map(f=>`<div><dt>${esc(f[0])}</dt><dd>${esc(f[1])}</dd></div>`).join('')}</dl>`:'';
+// imágenes: foto de uso libre de imagenes.json sobre la ilustración de la categoría, que queda si la foto falla
+let IM={},NUM='';
+const foto=s=>IM[s.imagen],im=(s,sz,e)=>{const f=foto(s),u=f&&esc(safe(f.src));return ilustra(s.cat)+(f?`<img src="${u}"${u.includes('/960px-')?` srcset="${[330,500,960].map(w=>u.replace('/960px-',`/${w}px-`)+` ${w}w`).join()}" sizes="${sz}"`:''} alt="${e?esc(f.pie):''}"${e?'':' loading="lazy"'} decoding="async" referrerpolicy="no-referrer" onload="this.style.background='#fff'" onerror="this.remove()">`:'')};
+const pic=(s,sz)=>`<a class="im" href="#n-${esc(s.id)}" tabindex="-1" aria-hidden="true">${im(s,sz)}</a>`;
+const lic=l=>{const m=/^CC BY(-SA)? ([\d.]+)$/.exec(l);return m?`https://creativecommons.org/licenses/by${m[1]?'-sa':''}/${m[2]}/`:l==='CC0'?'https://creativecommons.org/publicdomain/zero/1.0/':''};
+const cred=s=>{const f=foto(s);return f?`${esc(f.pie)} Imagen de archivo. Foto: <a href="${esc(safe(f.pagina))}">${esc(f.autor)}</a>, ${lic(f.licencia)?`<a href="${lic(f.licencia)}">${esc(f.licencia)}</a>`:esc(f.licencia)}.`:'Ilustración: Mundo en Corto.'};
 const tag=s=>s.etapa?`<span class="tag">${ET[s.etapa-1]}</span>`:'';
-const card=(s,big)=>`<article style="--c:var(${grp(s.cat)[2]})"><p class="k">${esc(N[s.cat])}${live(s)}${tag(s)}</p><h3><a href="#n-${esc(s.id)}">${esc(s.titulo)}</a></h3><p>${esc(s.resumen)}</p>${big?(s.cuerpo||[]).filter(p=>!p.startsWith('## ')).slice(0,3).map(p=>`<p class="ex">${esc(p)}</p>`).join(''):''}<div class="act"><span>${day(s)}</span>${btn(s)}</div></article>`;
+const card=(s,big,pi)=>`<article${pi?' class="pi"':''} style="--c:var(${grp(s.cat)[2]})">${pi?pic(s,big?'(max-width:600px) 100vw, 480px':'(max-width:600px) 110px, 380px'):''}<p class="k">${esc(N[s.cat])}${live(s)}${tag(s)}</p><h3><a href="#n-${esc(s.id)}">${esc(s.titulo)}</a></h3><p>${esc(s.resumen)}</p>${big?(s.cuerpo||[]).filter(p=>!p.startsWith('## ')).slice(0,3).map(p=>`<p class="ex">${esc(p)}</p>`).join(''):''}<div class="act"><span>${day(s)}</span>${btn(s)}</div></article>`;
 const full=s=>{const g=grp(s.cat),m=D.noticias.filter(n=>n!==s&&g[3].includes(n.cat)).sort((a,b)=>(b.cat===s.cat)-(a.cat===s.cat)).slice(0,3);
- return `<article class="full" style="--c:var(${g[2]})"><a class="back" href="#${g[0]}">Volver a ${g[1]}</a><p class="k">${esc(N[s.cat])}${live(s)}</p><h1 tabindex="-1">${esc(s.titulo)}</h1><p class="sum">${esc(s.resumen)}</p><p style="color:var(--soft);margin-top:12px;font-size:16px">${fd(s.fecha,{day:'numeric',month:'long',year:'numeric'})}${s.hora?`, ${esc(s.hora)} (hora de Ciudad de México)`:''} · ${mins(s)}</p><div class="act">${btn(s,1)}</div>`
+ return `<article class="full" style="--c:var(${g[2]})"><a class="back" href="#${g[0]}">Volver a ${g[1]}</a><p class="k">${esc(N[s.cat])}${live(s)}</p><h1 tabindex="-1">${esc(s.titulo)}</h1><p class="sum">${esc(s.resumen)}</p><p style="color:var(--soft);margin-top:12px;font-size:16px">${fd(s.fecha,{day:'numeric',month:'long',year:'numeric'})}${s.hora?`, ${esc(s.hora)} (hora de Ciudad de México)`:''} · ${mins(s)}</p><div class="act">${btn(s,1)}</div><figure class="ph"><div class="im">${im(s,'(max-width:760px) 100vw, 720px',1)}</div><figcaption>${cred(s)}</figcaption></figure>`
  +step(s)+fich(s)+(time(s)||chart(s)||`<div class="fig"><b>${esc(s.dato)}</b><span>${esc(s.datoTexto)}</span></div>`)
  +(s.cuerpo||[]).map(p=>p.startsWith('## ')?`<h2>${esc(p.slice(3))}</h2>`:`<p class="t">${esc(p)}</p>`).join('')
  +((s.leyes||[]).length&&LX.leyes.length?`<div class="rel"><h2>Leyes relacionadas</h2>${s.leyes.map(n=>LX.leyes.find(l=>l.n===n)).filter(Boolean).map(l=>`<a href="#ley-${l.n}">${esc(l.t)}</a>`).join('')}</div>`:'')
  +`<p class="src">Con información de <a href="${esc(safe(s.url))}">${esc(s.fuente)}</a>${(s.fuentes||[]).map((f,i,a)=>`${i===a.length-1?' y':','} <a href="${esc(safe(f[1]))}">${esc(f[0])}</a>`).join('')}.</p>`
  +(m.length?`<div class="more"><h2>Más en ${g[1]}</h2>${m.map(n=>`<a href="#n-${esc(n.id)}">${esc(n.titulo)}</a>`).join('')}</div>`:'')+`</article>`};
-const grid=x=>`<div class="g ${x.length>4?'big1'+((x.length-5)%3===2?' two':''):x.length===1?'uno':x.length===2||x.length===4?'duo':''}">${x.map((s,i)=>card(s,!i&&x.length>4)).join('')}</div>`;
+const grid=x=>{const v=new Set;return `<div class="g ${x.length>4?'big1'+((x.length-5)%3===2?' two':''):x.length===1?'uno':x.length===2||x.length===4?'duo':''}">${x.map((s,i)=>{const pi=foto(s)||!v.has(s.cat);if(!foto(s))v.add(s.cat);return card(s,!i&&x.length>4,pi)}).join('')}</div>`};
 // directorio de leyes federales
 let LX={leyes:[],materias:{}},F={q:'',m:'',e:'',o:'f'},cap=40;
 const lf=l=>l.prensa||l.f||l.nueva||'',dm=s=>fd(s,{day:'numeric',month:'short',year:'numeric'}).replace(/\./g,'').replace(/ de /g,' ');
@@ -167,7 +195,7 @@ function draw(){
  const L=D.noticias.filter(s=>(!cats||cats.includes(s.cat))&&(!sv||mine.includes(s.id))&&(!q||norm([s.titulo,s.resumen,...(s.cuerpo||[]),N[s.cat]].join(' ')).includes(q))&&!(all&&s.id===D.portada));
  $('st').textContent=L.length?(all?`${D.noticias.length} noticias en ${G.length} secciones`:`${L.length} ${L.length===1?'noticia':'noticias'}`):sv?'Aún no guardas noticias. Usa el icono de separador en cualquier nota y la encontrarás aquí.':'No hay noticias con ese filtro. Prueba con otra palabra o vuelve a la portada.';
  const lw=q.length>2?LX.leyes.filter(l=>norm(l.t).includes(q)).length:0;
- $('list').innerHTML=(lw?`<p class="lw"><a href="#leyes" data-lq>${lw===1?'1 ley federal coincide':lw+' leyes federales coinciden'} con tu búsqueda</a></p>`:'')+G.map(g=>{const x=all?L.filter(s=>g[3].includes(s.cat)):g[3].flatMap(c=>L.filter(s=>s.cat===c));return x.length?`<section style="--c:var(${g[2]})"><div class="sh"><h2><a href="#${g[0]}">${g[1]}</a></h2>${all?`<div>${g[3].map(c=>`<a href="#${c}">${N[c]}</a>`).join('')}${g[0]==='s-leyes'?'<a href="#leyes">Directorio de leyes</a>':''}</div>`:''}</div>${g[0]==='s-leyes'&&(all||sel==='s-leyes')?chg():''}${grid(all?x.slice(0,5):x)}${all&&x.length>5?`<a class="go" href="#${g[0]}">Ver las ${x.length} notas de ${g[1]}</a>`:''}</section>`:''}).join('');
+ $('list').innerHTML=(lw?`<p class="lw"><a href="#leyes" data-lq>${lw===1?'1 ley federal coincide':lw+' leyes federales coinciden'} con tu búsqueda</a></p>`:'')+G.map((g,gi)=>{const x=all?L.filter(s=>g[3].includes(s.cat)):g[3].flatMap(c=>L.filter(s=>s.cat===c));return x.length?`<section${all?` class="z ${g[0]}"`:''} style="--c:var(${g[2]})"><div class="sh"><h2><a href="#${g[0]}">${g[1]}</a></h2>${all?`<div>${g[3].map(c=>`<a href="#${c}">${N[c]}</a>`).join('')}${g[0]==='s-leyes'?'<a href="#leyes">Directorio de leyes</a>':''}</div>`:''}</div>${g[0]==='s-leyes'&&(all||sel==='s-leyes')?chg():''}${grid(all?x.slice(0,5):x)}${all&&x.length>5?`<a class="go" href="#${g[0]}">Ver las ${x.length} notas de ${g[1]}</a>`:''}</section>${all&&!gi?NUM:''}`:''}).join('');
 }
 function route(){
  const h=location.hash.slice(1),was=art||sel==='leyes'&&sel,ly=/^ley-\d+A?$/.test(h)&&LX.leyes.find(l=>'ley-'+l.n===h);
@@ -195,11 +223,14 @@ document.addEventListener('click',async e=>{
  if(at('a[href="#inicio"]')&&/^#?(inicio)?$/.test(location.hash)){e.preventDefault();$('q').value='';$('pro').value='';free();scrollTo(0,0)}
 });
 function lead(){const s=D.noticias.find(n=>n.id===D.portada)||D.noticias[0];
- $('lead').innerHTML=`<div><p class="k">${live(s)}${esc(N[s.cat])} · ${day(s)}</p><h1><a href="#n-${esc(s.id)}">${esc(s.titulo)}</a></h1><p class="sum">${esc(s.resumen)}</p><div class="act"><a class="ib pri" href="#n-${esc(s.id)}">Leer la nota</a>${btn(s,1).replace('ib pri','ib')}</div></div>`+(time(s)||`<div class="big"><b>${esc(s.dato)}</b>${esc(s.datoTexto)}</div>`)}
+ $('lead').innerHTML=`<div><p class="k">${live(s)}${esc(N[s.cat])} · ${day(s)}</p><h1><a href="#n-${esc(s.id)}">${esc(s.titulo)}</a></h1><p class="sum">${esc(s.resumen)}</p><div class="act"><a class="ib pri" href="#n-${esc(s.id)}">Leer la nota</a>${btn(s,1).replace('ib pri','ib')}</div></div><div class="pic"><a class="im" href="#n-${esc(s.id)}" tabindex="-1">${im(s,'(max-width:900px) 100vw, 560px',1)}</a><p class="cr">${cred(s)}</p></div>`+(time(s)||`<div class="big"><b>${esc(s.dato)}</b>${esc(s.datoTexto)}</div>`)}
+function minuto(){const by=i=>D.noticias.find(n=>n.id===i);let x=(D.minuto||[]).map(m=>[by(m[0]),m[1]]).filter(m=>m[0]);
+ if(x.length<3)x=G.map(g=>D.noticias.find(n=>g[3].includes(n.cat)&&n.id!==D.portada)).filter(Boolean).map(s=>[s,s.titulo]);
+ $('min').innerHTML=`<h2>Hoy en 1 minuto</h2><ol>${x.map(([s,l])=>`<li><a href="#n-${esc(s.id)}"><span class="im">${ilustra(s.cat)}</span><b>${esc(N[s.cat])}</b><span>${esc(l)}</span></a></li>`).join('')}</ol>`}
 const get=u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()});
-Promise.all([get('noticias.json'),get('leyes.json').catch(()=>LX)]).then(([d,x])=>{D=d;LX=x;mine=mine.filter(i=>d.noticias.some(n=>n.id===i));
+Promise.all([get('noticias.json'),get('leyes.json').catch(()=>LX),get('imagenes.json').catch(()=>({}))]).then(([d,x,m])=>{D=d;LX=x;IM=m;mine=mine.filter(i=>d.noticias.some(n=>n.id===i));
  $('hoy').textContent=fd(d.actualizado,{weekday:'long',day:'numeric',month:'long',year:'numeric'}).replace(/^./,c=>c.toUpperCase());
- $('nums').innerHTML=(d.cifras||[]).map(i=>d.noticias.find(n=>n.id===i)).filter(Boolean).map(s=>`<a href="#n-${esc(s.id)}"><b>${esc(s.dato)}</b>${esc(s.datoTexto)}</a>`).join('');
- lead();route()}).catch(()=>{$('lead').innerHTML='<h1>No se pudieron cargar las noticias. Vuelve a abrir la página.</h1>'});
+ NUM='<div class="nums"><div class="in">'+(d.cifras||[]).map(i=>d.noticias.find(n=>n.id===i)).filter(Boolean).map(s=>`<a href="#n-${esc(s.id)}"><b>${esc(s.dato)}</b>${esc(s.datoTexto)}</a>`).join('')+'</div></div>';
+ lead();minuto();route()}).catch(()=>{$('lead').innerHTML='<h1>No se pudieron cargar las noticias. Vuelve a abrir la página.</h1>'});
 }
 </script></body></html>

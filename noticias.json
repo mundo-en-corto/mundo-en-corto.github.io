@@ -73,7 +73,8 @@
      "8:36 a. m.",
      "Cuba anuncia la ruptura de relaciones"
     ]
-   ]
+   ],
+   "imagen": "habana"
   },
   {
    "id": "seguros-medicos",
@@ -176,7 +177,8 @@
      "A quién afecta",
      "Gobiernos estatales, personal de salud y personas sin seguridad social"
     ]
-   ]
+   ],
+   "imagen": "hospital-b"
   },
   {
    "id": "derechos-autor-internet",
@@ -261,7 +263,8 @@
      "A quién afecta",
      "Aspirantes a la Presidencia, a gubernaturas y a la Jefatura de Gobierno"
     ]
-   ]
+   ],
+   "imagen": "palacio"
   },
   {
    "id": "ley-ambiental",
@@ -344,7 +347,8 @@
     "232",
     "61",
     "156"
-   ]
+   ],
+   "imagen": "senado"
   },
   {
    "id": "eleccion-judicial-2028",
@@ -417,7 +421,8 @@
    "leyes": [
     "1",
     "270"
-   ]
+   ],
+   "imagen": "corte"
   },
   {
    "id": "isr-2027",
@@ -465,7 +470,8 @@
      "A quién afecta",
      "Personas morales con ingresos de más de 50 millones de pesos y grupos de sociedades"
     ]
-   ]
+   ],
+   "imagen": "calculadora"
   },
   {
    "id": "resico-2027",
@@ -703,7 +709,8 @@
      "A quién afecta",
      "Trabajadores y empresas"
     ]
-   ]
+   ],
+   "imagen": "obra"
   },
   {
    "id": "salario-minimo-2027",
@@ -824,7 +831,8 @@
      "Quién debe actuar",
      "Administradores de servidores web"
     ]
-   ]
+   ],
+   "imagen": "servidores"
   },
   {
    "id": "parches-diciembre",
@@ -879,7 +887,8 @@
       15
      ]
     ]
-   }
+   },
+   "imagen": "codigo"
   },
   {
    "id": "nature-10",
@@ -958,7 +967,8 @@
     "## Nueva dirección",
     "Janet Murbatián Aguilar, bióloga que estudia el dolor neuropático, fue designada directora general el 9 de diciembre. Un día después participó en el Innovafest y el STS Forum Latam, en Xochitepec, Morelos, que reunieron a cerca de 4 mil asistentes.",
     "Ahí el Cinvestav mostró un automóvil y vehículos acuáticos que funcionan con energía solar o hidrógeno. José Luis Leyva Montiel, de su sede en Guadalajara, obtuvo una mención honorífica en el Premio a la Innovación Mexicana."
-   ]
+   ],
+   "imagen": "laboratorio"
   },
   {
    "id": "desi-unam",
@@ -978,7 +988,8 @@
     "Científicos mexicanos crearon FOLPS, un algoritmo que analiza la distribución de las galaxias y toma en cuenta la masa de los neutrinos. Alejandro Avilés, de la UNAM, explicó que incluir esa variable fue una de las mayores dificultades.",
     "## La pregunta abierta",
     "Gustavo Niz, de la Universidad de Guanajuato, señaló que algunos resultados de DESI no coinciden con los experimentos de física de partículas sobre neutrinos. Eso no demuestra que los neutrinos carezcan de masa."
-   ]
+   ],
+   "imagen": "observatorio"
   },
   {
    "id": "inflacion-diciembre",
@@ -1019,7 +1030,8 @@
       3.77
      ]
     ]
-   }
+   },
+   "imagen": "jitomate"
   },
   {
    "id": "cocaina-chiapas",
@@ -1036,7 +1048,8 @@
     "El embajador de Estados Unidos en México, Ronald Johnson, celebró la operación en redes sociales. Aseguró que, con ella, México rebasó las 100 toneladas métricas de cocaína decomisadas en el mar durante la administración actual. Esa cifra acumulada es la que dio el embajador.",
     "## Cooperación entre los dos países",
     "Johnson atribuyó parte de los resultados a la información que Estados Unidos comparte con México. También adelantó que las operaciones contra grupos criminales continuarán durante las fiestas de fin de año."
-   ]
+   ],
+   "imagen": "marina"
   },
   {
    "id": "dialisis-ice",
@@ -1053,7 +1066,8 @@
     "El Consulado General de México en San Antonio informó que está en contacto con él, con su familia y con sus representantes legales, y que hace gestiones para que la atención médica sea continua.",
     "## Un caso que ya seguía Amnistía Internacional",
     "El consulado no dio a conocer su identidad. De acuerdo con La Jornada, los datos coinciden con los de Salvador Torres Don, detenido desde el 5 de diciembre, para quien Amnistía Internacional pidió la liberación inmediata."
-   ]
+   ],
+   "imagen": "san-antonio"
   },
   {
    "id": "ecuador-nino",
@@ -1072,7 +1086,8 @@
     "## El tamaño del daño",
     "La secretaría de gestión de riesgos de Ecuador reporta 106 muertos, 90 heridos y más de 186 mil damnificados, aunque los conteos aún varían entre reportes. Hay 92,449 viviendas dañadas, 369 destruidas y 22 puentes colapsados, además de afectaciones en 143 centros de salud y 181 colegios.",
     "En Rioverde, provincia de Esmeraldas, la caída de un puente dejó incomunicadas a 17 comunidades. En toda América Latina, El Niño ha causado al menos 200 muertes, con mayor impacto en Paraguay, Ecuador y Bolivia."
-   ]
+   ],
+   "imagen": "guayaquil"
   },
   {
    "id": "remesas-centroamerica",
@@ -1109,7 +1124,8 @@
       9289.5
      ]
     ]
-   }
+   },
+   "imagen": "tegucigalpa"
   },
   {
    "id": "serbia-presidente",
@@ -1147,7 +1163,8 @@
       4
      ]
     ]
-   }
+   },
+   "imagen": "belgrado"
   },
   {
    "id": "banco-israel",
@@ -1164,7 +1181,8 @@
     "## Una advertencia sobre las cuentas públicas",
     "Yaron señaló que el costo financiero de la guerra podría acercarse a 500 mil millones de séqueles, unos 140 mil millones de euros. Pidió revisar el presupuesto, bajar el peso de la deuda en la economía y gastar con más eficiencia en defensa.",
     "También propuso cambios fiscales para sumar nuevos contribuyentes y crear un Consejo Fiscal. Además, alertó de que el aislamiento internacional podría derivar en sanciones y dañar la economía del país."
-   ]
+   ],
+   "imagen": "jerusalen"
   },
   {
    "id": "iran-nuclear",
@@ -1183,7 +1201,8 @@
     "## Lo que no se sabe",
     "Las autoridades iraníes y el Organismo Internacional de Energía Atómica (OIEA) coinciden en que la guerra dañó o destruyó las tres plantas de enriquecimiento que funcionaban.",
     "Antes de los ataques de junio de 2025, el OIEA calculaba que Irán tenía 440.9 kilos de uranio enriquecido al 60%. Su director, Rafael Grossi, dijo que la agencia no puede confirmar dónde está ni en qué condiciones, aunque cree que sigue en el país. Irán no ha informado cuánto se conservó."
-   ]
+   ],
+   "imagen": "isfahan"
   },
   {
    "id": "corea-submarino",
@@ -1202,7 +1221,8 @@
     "Los reactores usarían uranio enriquecido al 20% importado de Estados Unidos, y el combustible se fabricaría en Corea del Sur, según lo informado al organismo internacional de energía atómica.",
     "## El punto pendiente",
     "Washington respaldó el programa en 2025, pero las conversaciones técnicas sobre el uranio están detenidas desde junio. Ambos gobiernos acordaron retomarlas a comienzos de 2027. Mientras tanto, Kim Jong-un anunció nuevas medidas para reforzar las fuerzas nucleares de Corea del Norte."
-   ]
+   ],
+   "imagen": "submarino"
   },
   {
    "id": "dolar-nochebuena",
@@ -1221,7 +1241,8 @@
     "## Cuánto costaba en ventanilla",
     "Esa mañana el dólar se vendía en 20.37 pesos en Banamex, 20.20 en Banorte y 20.16 en BBVA.",
     "A pesar de la caída del día, el peso se encaminaba a ganar cerca de 1% en la semana, después de cinco semanas seguidas de pérdidas. Banamex y Monex, entre otras instituciones, prevén que el dólar termine el año en 20 pesos."
-   ]
+   ],
+   "imagen": "dolar"
   },
   {
    "id": "marketing-2027",
@@ -1327,7 +1348,8 @@
     "Capcom lanzó GTA 3 en Japón en 2003, dos años después de su estreno en Occidente. Más adelante también distribuyó allí Vice City y San Andreas.",
     "## Lo que vino después",
     "La llegada del juego se relaciona con el desarrollo de CERO, el sistema japonés que clasifica los videojuegos por edades. Capcom tuvo además otro vínculo con la historia de Rockstar: a finales de los noventa financió un juego de vaqueros de Angel Studios que terminó convertido en Red Dead Revolver."
-   ]
+   ],
+   "imagen": "control"
   },
   {
    "id": "estrenos-diciembre",
@@ -1366,7 +1388,8 @@
     "## Qué riesgo hay",
     "Las autoridades chinas identificaron 367 contactos y no encontraron nuevos casos entre quienes ya completaron la vigilancia. La OMS considera moderado el riesgo y no recomienda restringir viajes.",
     "Desde 2012 se han registrado 2,649 casos de MERS y 967 muertes en el mundo."
-   ]
+   ],
+   "imagen": "virus"
   },
   {
    "id": "glemway-fda",
@@ -1427,7 +1450,8 @@
     "El problema apareció el lunes en el circuito externo de enfriamiento. La NASA explicó que los siete astronautas a bordo no estaban en peligro, porque una segunda bomba mantiene regulada la temperatura interior.",
     "## Un arreglo por etapas",
     "En esta primera salida, la tarea era retirar conexiones de fluidos y cables eléctricos para dejar listo el lugar de la bomba de repuesto. Estaba prevista una segunda caminata para el sábado y, si hacía falta, una tercera para el martes."
-   ]
+   ],
+   "imagen": "caminata"
   },
   {
    "id": "totoaba-norma",
@@ -1481,7 +1505,8 @@
       33.8
      ]
     ]
-   }
+   },
+   "imagen": "eolico"
   },
   {
    "id": "sep-balance",
@@ -1519,7 +1544,8 @@
     "Peña ha jugado en Pachuca, Guadalajara y Cruz Azul. Con el equipo celeste ganó la liga en el Clausura 2021 y el Campeón de Campeones.",
     "## Una defensa renovada",
     "Su llegada se suma a la del uruguayo Mathías Laborda. El técnico Esteban Solari contará con ambos para la Liga y para los torneos de la Concacaf."
-   ]
+   ],
+   "imagen": "cu"
   },
   {
    "id": "bengals-colts",
@@ -1539,7 +1565,8 @@
     "## Los errores de Indianápolis",
     "Anthony Richardson lanzó para 203 yardas, pero sufrió cuatro intercepciones y perdió un balón suelto.",
     "Con marca de 10-5, los Bengals conservan el primer lugar de la división Norte de la Conferencia Americana."
-   ]
+   ],
+   "imagen": "cincinnati"
   },
   {
    "id": "dominio-publico",
@@ -1558,7 +1585,8 @@
     "## Qué más se libera",
     "La lista incluye Luces de la ciudad, de Charlie Chaplin; El enemigo público, con James Cagney, y El extraño caso del Dr. Jekyll y Mr. Hyde. En música entran las canciones All of Me y Mood Indigo, y en libros, La buena tierra y The Joy of Cooking.",
     "En otros países los plazos pueden ser distintos, así que conviene revisar la ley local antes de usar estas obras."
-   ]
+   ],
+   "imagen": "cine"
   }
  ],
  "cifras": [
@@ -1567,5 +1595,27 @@
   "energia-latam",
   "ia-costos",
   "remesas-centroamerica"
+ ],
+ "minuto": [
+  [
+   "cocaina-chiapas",
+   "La Marina aseguró más de 1.2 toneladas de cocaína frente a Chiapas."
+  ],
+  [
+   "jornada-40-horas",
+   "La jornada laboral baja a 46 horas semanales el 1 de enero."
+  ],
+  [
+   "inflacion-diciembre",
+   "La inflación llegó a 4.68% y el jitomate subió 58% en quince días."
+  ],
+  [
+   "caminata-espacial",
+   "Dos astronautas salieron en Nochebuena a reparar la Estación Espacial."
+  ],
+  [
+   "dominio-publico",
+   "Drácula y Frankenstein de 1931 pasarán al dominio público en Estados Unidos el 1 de enero."
+  ]
  ]
 }
