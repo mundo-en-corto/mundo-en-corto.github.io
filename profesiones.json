@@ -1,0 +1,370 @@
+[
+ {
+  "grupo": "Derecho y gobierno",
+  "profesiones": [
+   {
+    "id": "derecho",
+    "nombre": "Derecho",
+    "categorias": [
+     "reformas",
+     "congreso",
+     "corte",
+     "laboral",
+     "contabilidad"
+    ]
+   },
+   {
+    "id": "gobierno",
+    "nombre": "Gobierno y administración pública",
+    "categorias": [
+     "congreso",
+     "reformas",
+     "corte",
+     "mexico"
+    ]
+   },
+   {
+    "id": "internacional",
+    "nombre": "Relaciones internacionales",
+    "categorias": [
+     "america",
+     "mundo",
+     "medio-oriente",
+     "asia"
+    ]
+   },
+   {
+    "id": "seguridad",
+    "nombre": "Seguridad y fuerzas armadas",
+    "categorias": [
+     "mexico",
+     "america",
+     "medio-oriente"
+    ]
+   }
+  ]
+ },
+ {
+  "grupo": "Negocios y finanzas",
+  "profesiones": [
+   {
+    "id": "contabilidad",
+    "nombre": "Contabilidad y auditoría",
+    "categorias": [
+     "contabilidad",
+     "laboral",
+     "finanzas"
+    ]
+   },
+   {
+    "id": "finanzas",
+    "nombre": "Finanzas, banca y seguros",
+    "categorias": [
+     "finanzas",
+     "economia",
+     "contabilidad"
+    ]
+   },
+   {
+    "id": "economia",
+    "nombre": "Economía",
+    "categorias": [
+     "economia",
+     "finanzas",
+     "negocios"
+    ]
+   },
+   {
+    "id": "negocio-propio",
+    "nombre": "Administración y negocio propio",
+    "categorias": [
+     "negocios",
+     "contabilidad",
+     "laboral",
+     "finanzas"
+    ]
+   },
+   {
+    "id": "mercadotecnia",
+    "nombre": "Mercadotecnia y ventas",
+    "categorias": [
+     "negocios",
+     "ia",
+     "economia"
+    ]
+   },
+   {
+    "id": "recursos-humanos",
+    "nombre": "Recursos humanos",
+    "categorias": [
+     "laboral",
+     "contabilidad",
+     "educacion"
+    ]
+   },
+   {
+    "id": "comercio-exterior",
+    "nombre": "Comercio exterior y aduanas",
+    "categorias": [
+     "contabilidad",
+     "finanzas",
+     "economia"
+    ]
+   }
+  ]
+ },
+ {
+  "grupo": "Salud",
+  "profesiones": [
+   {
+    "id": "medicina",
+    "nombre": "Medicina y odontología",
+    "categorias": [
+     "salud",
+     "ciencia"
+    ]
+   },
+   {
+    "id": "enfermeria",
+    "nombre": "Enfermería",
+    "categorias": [
+     "salud",
+     "laboral"
+    ]
+   },
+   {
+    "id": "farmacia",
+    "nombre": "Farmacia y laboratorio",
+    "categorias": [
+     "salud",
+     "ciencia"
+    ]
+   },
+   {
+    "id": "nutricion",
+    "nombre": "Nutrición",
+    "categorias": [
+     "salud",
+     "ciencia"
+    ]
+   },
+   {
+    "id": "psicologia",
+    "nombre": "Psicología y trabajo social",
+    "categorias": [
+     "salud",
+     "educacion",
+     "laboral"
+    ]
+   },
+   {
+    "id": "veterinaria",
+    "nombre": "Veterinaria y biología",
+    "categorias": [
+     "ambiente",
+     "ciencia",
+     "salud"
+    ]
+   }
+  ]
+ },
+ {
+  "grupo": "Tecnología e ingeniería",
+  "profesiones": [
+   {
+    "id": "sistemas",
+    "nombre": "Programación y sistemas",
+    "categorias": [
+     "ia",
+     "ciberseguridad"
+    ]
+   },
+   {
+    "id": "ciberseguridad",
+    "nombre": "Ciberseguridad y redes",
+    "categorias": [
+     "ciberseguridad",
+     "ia"
+    ]
+   },
+   {
+    "id": "datos",
+    "nombre": "Ciencia de datos e inteligencia artificial",
+    "categorias": [
+     "ia",
+     "ciencia",
+     "ciberseguridad"
+    ]
+   },
+   {
+    "id": "industrial",
+    "nombre": "Ingeniería industrial y manufactura",
+    "categorias": [
+     "laboral",
+     "negocios",
+     "ia"
+    ]
+   },
+   {
+    "id": "mecanica",
+    "nombre": "Ingeniería mecánica, eléctrica y aeroespacial",
+    "categorias": [
+     "espacio",
+     "ambiente",
+     "ciencia"
+    ]
+   },
+   {
+    "id": "construccion",
+    "nombre": "Arquitectura y construcción",
+    "categorias": [
+     "ambiente",
+     "economia",
+     "laboral"
+    ]
+   },
+   {
+    "id": "energia",
+    "nombre": "Energía y medio ambiente",
+    "categorias": [
+     "ambiente",
+     "ciencia"
+    ]
+   }
+  ]
+ },
+ {
+  "grupo": "Ciencia y educación",
+  "profesiones": [
+   {
+    "id": "investigacion",
+    "nombre": "Investigación científica",
+    "categorias": [
+     "ciencia",
+     "espacio",
+     "salud",
+     "ambiente"
+    ]
+   },
+   {
+    "id": "docencia",
+    "nombre": "Docencia",
+    "categorias": [
+     "educacion",
+     "ciencia",
+     "espacio",
+     "cultura"
+    ]
+   },
+   {
+    "id": "estudiantes",
+    "nombre": "Estudiantes",
+    "categorias": [
+     "educacion",
+     "ciencia",
+     "espacio",
+     "videojuegos"
+    ]
+   }
+  ]
+ },
+ {
+  "grupo": "Campo, comercio y oficios",
+  "profesiones": [
+   {
+    "id": "campo",
+    "nombre": "Agricultura, ganadería y pesca",
+    "categorias": [
+     "ambiente",
+     "economia"
+    ]
+   },
+   {
+    "id": "gastronomia",
+    "nombre": "Restaurantes, gastronomía y turismo",
+    "categorias": [
+     "economia",
+     "laboral",
+     "negocios",
+     "finanzas"
+    ]
+   },
+   {
+    "id": "transporte",
+    "nombre": "Transporte y logística",
+    "categorias": [
+     "economia",
+     "laboral",
+     "contabilidad"
+    ]
+   },
+   {
+    "id": "comercio",
+    "nombre": "Comercio y tiendas",
+    "categorias": [
+     "economia",
+     "negocios",
+     "contabilidad"
+    ]
+   },
+   {
+    "id": "oficios",
+    "nombre": "Oficios y trabajo independiente",
+    "categorias": [
+     "contabilidad",
+     "laboral",
+     "economia"
+    ]
+   }
+  ]
+ },
+ {
+  "grupo": "Comunicación, arte y deporte",
+  "profesiones": [
+   {
+    "id": "periodismo",
+    "nombre": "Periodismo y comunicación",
+    "categorias": [
+     "mexico",
+     "america",
+     "mundo",
+     "ia"
+    ]
+   },
+   {
+    "id": "diseno",
+    "nombre": "Diseño, arte y fotografía",
+    "categorias": [
+     "cultura",
+     "ia",
+     "negocios"
+    ]
+   },
+   {
+    "id": "cine-musica",
+    "nombre": "Cine, música y espectáculos",
+    "categorias": [
+     "cultura",
+     "videojuegos"
+    ]
+   },
+   {
+    "id": "videojuegos",
+    "nombre": "Videojuegos",
+    "categorias": [
+     "videojuegos",
+     "ia",
+     "cultura"
+    ]
+   },
+   {
+    "id": "deporte",
+    "nombre": "Deporte y entrenamiento",
+    "categorias": [
+     "deportes",
+     "salud"
+    ]
+   }
+  ]
+ }
+]

@@ -74,7 +74,12 @@
      "Cuba anuncia la ruptura de relaciones"
     ]
    ],
-   "imagen": "habana"
+   "imagen": "habana",
+   "para": [
+    "internacional",
+    "seguridad",
+    "periodismo"
+   ]
   },
   {
    "id": "seguros-medicos",
@@ -131,6 +136,15 @@
      "Infobae México",
      "https://www.infobae.com/mexico/2026/12/10/diputados-avalan-reforma-para-regular-aseguradoras-pese-a-trabas-del-senado-dictamen-fue-enviado-con-modificaciones/"
     ]
+   ],
+   "para": [
+    "todas",
+    "derecho",
+    "finanzas",
+    "recursos-humanos",
+    "medicina",
+    "enfermeria",
+    "psicologia"
    ]
   },
   {
@@ -178,7 +192,15 @@
      "Gobiernos estatales, personal de salud y personas sin seguridad social"
     ]
    ],
-   "imagen": "hospital-b"
+   "imagen": "hospital-b",
+   "para": [
+    "derecho",
+    "gobierno",
+    "medicina",
+    "enfermeria",
+    "nutricion",
+    "psicologia"
+   ]
   },
   {
    "id": "derechos-autor-internet",
@@ -222,6 +244,14 @@
      "A quién afecta",
      "Plataformas, tiendas en línea, creadores y negocios que publican contenido"
     ]
+   ],
+   "para": [
+    "derecho",
+    "mercadotecnia",
+    "periodismo",
+    "diseno",
+    "cine-musica",
+    "videojuegos"
    ]
   },
   {
@@ -264,7 +294,11 @@
      "Aspirantes a la Presidencia, a gubernaturas y a la Jefatura de Gobierno"
     ]
    ],
-   "imagen": "palacio"
+   "imagen": "palacio",
+   "para": [
+    "derecho",
+    "gobierno"
+   ]
   },
   {
    "id": "ley-ambiental",
@@ -320,6 +354,14 @@
      "Ruptura 360",
      "https://ruptura360.mx/el-pais/ley-general-de-proteccion-ecologica/"
     ]
+   ],
+   "para": [
+    "derecho",
+    "gobierno",
+    "veterinaria",
+    "construccion",
+    "energia",
+    "campo"
    ]
   },
   {
@@ -348,7 +390,14 @@
     "61",
     "156"
    ],
-   "imagen": "senado"
+   "imagen": "senado",
+   "para": [
+    "derecho",
+    "gobierno",
+    "finanzas",
+    "veterinaria",
+    "construccion"
+   ]
   },
   {
    "id": "eleccion-judicial-2028",
@@ -390,6 +439,10 @@
      "Respaldo",
      "25 congresos estatales"
     ]
+   ],
+   "para": [
+    "derecho",
+    "gobierno"
    ]
   },
   {
@@ -422,7 +475,12 @@
     "1",
     "270"
    ],
-   "imagen": "corte"
+   "imagen": "corte",
+   "para": [
+    "derecho",
+    "gobierno",
+    "periodismo"
+   ]
   },
   {
    "id": "isr-2027",
@@ -471,7 +529,12 @@
      "Personas morales con ingresos de más de 50 millones de pesos y grupos de sociedades"
     ]
    ],
-   "imagen": "calculadora"
+   "imagen": "calculadora",
+   "para": [
+    "contabilidad",
+    "finanzas",
+    "negocio-propio"
+   ]
   },
   {
    "id": "resico-2027",
@@ -539,6 +602,13 @@
      "SW",
      "https://developers.sw.com.mx/knowledge-base/18-noviembre-2026-puntos-importantes-para-cfdi-del-paquete-fiscal-2027/"
     ]
+   ],
+   "para": [
+    "contabilidad",
+    "negocio-propio",
+    "gastronomia",
+    "comercio",
+    "oficios"
    ]
   },
   {
@@ -578,6 +648,13 @@
      "A quién afecta",
      "Vendedores en línea, librerías, transportistas y gasolineras"
     ]
+   ],
+   "para": [
+    "contabilidad",
+    "negocio-propio",
+    "transporte",
+    "comercio",
+    "oficios"
    ]
   },
   {
@@ -603,6 +680,12 @@
    ],
    "leyes": [
     "6"
+   ],
+   "para": [
+    "contabilidad",
+    "negocio-propio",
+    "comercio-exterior",
+    "oficios"
    ]
   },
   {
@@ -642,6 +725,9 @@
      "A quién afecta",
      "Contadores, auditores y empresas que aplican las NIF"
     ]
+   ],
+   "para": [
+    "contabilidad"
    ]
   },
   {
@@ -710,7 +796,17 @@
      "Trabajadores y empresas"
     ]
    ],
-   "imagen": "obra"
+   "imagen": "obra",
+   "para": [
+    "todas",
+    "contabilidad",
+    "negocio-propio",
+    "recursos-humanos",
+    "industrial",
+    "gastronomia",
+    "transporte",
+    "comercio"
+   ]
   },
   {
    "id": "salario-minimo-2027",
@@ -749,7 +845,13 @@
       440.87
      ]
     ]
-   }
+   },
+   "para": [
+    "todas",
+    "economia",
+    "negocio-propio",
+    "recursos-humanos"
+   ]
   },
   {
    "id": "ley-ia",
@@ -791,6 +893,13 @@
      "A quién afectaría",
      "Desarrolladores, bancos, hospitales, escuelas y gobierno"
     ]
+   ],
+   "para": [
+    "derecho",
+    "sistemas",
+    "ciberseguridad",
+    "datos",
+    "diseno"
    ]
   },
   {
@@ -832,7 +941,11 @@
      "Administradores de servidores web"
     ]
    ],
-   "imagen": "servidores"
+   "imagen": "servidores",
+   "para": [
+    "sistemas",
+    "ciberseguridad"
+   ]
   },
   {
    "id": "parches-diciembre",
@@ -888,7 +1001,11 @@
      ]
     ]
    },
-   "imagen": "codigo"
+   "imagen": "codigo",
+   "para": [
+    "sistemas",
+    "ciberseguridad"
+   ]
   },
   {
    "id": "nature-10",
@@ -928,7 +1045,14 @@
       6.7
      ]
     ]
-   }
+   },
+   "para": [
+    "medicina",
+    "farmacia",
+    "investigacion",
+    "docencia",
+    "estudiantes"
+   ]
   },
   {
    "id": "especies-2026",
@@ -947,6 +1071,11 @@
     "Microeledone galapagensis es un pulpo hallado a unos 1,800 metros de profundidad frente a las Galápagos. Según el estudio, lanza arena para desenterrar a sus presas.",
     "Dianjunus rex es un hongo del suroeste de China que puede medir 50 centímetros. Los científicos piden no comerlo, porque no está confirmado que sea seguro.",
     "En Australia se describió un pez pipa que imita a las algas y lleva el nombre de un personaje de Plaza Sésamo. Cuatro insectos recibieron nombres inspirados en Taylor Swift."
+   ],
+   "para": [
+    "veterinaria",
+    "investigacion",
+    "docencia"
    ]
   },
   {
@@ -968,7 +1097,13 @@
     "Janet Murbatián Aguilar, bióloga que estudia el dolor neuropático, fue designada directora general el 9 de diciembre. Un día después participó en el Innovafest y el STS Forum Latam, en Xochitepec, Morelos, que reunieron a cerca de 4 mil asistentes.",
     "Ahí el Cinvestav mostró un automóvil y vehículos acuáticos que funcionan con energía solar o hidrógeno. José Luis Leyva Montiel, de su sede en Guadalajara, obtuvo una mención honorífica en el Premio a la Innovación Mexicana."
    ],
-   "imagen": "laboratorio"
+   "imagen": "laboratorio",
+   "para": [
+    "farmacia",
+    "industrial",
+    "mecanica",
+    "investigacion"
+   ]
   },
   {
    "id": "desi-unam",
@@ -989,7 +1124,13 @@
     "## La pregunta abierta",
     "Gustavo Niz, de la Universidad de Guanajuato, señaló que algunos resultados de DESI no coinciden con los experimentos de física de partículas sobre neutrinos. Eso no demuestra que los neutrinos carezcan de masa."
    ],
-   "imagen": "observatorio"
+   "imagen": "observatorio",
+   "para": [
+    "sistemas",
+    "datos",
+    "investigacion",
+    "estudiantes"
+   ]
   },
   {
    "id": "inflacion-diciembre",
@@ -1031,7 +1172,16 @@
      ]
     ]
    },
-   "imagen": "jitomate"
+   "imagen": "jitomate",
+   "para": [
+    "todas",
+    "finanzas",
+    "economia",
+    "nutricion",
+    "campo",
+    "gastronomia",
+    "comercio"
+   ]
   },
   {
    "id": "cocaina-chiapas",
@@ -1049,7 +1199,10 @@
     "## Cooperación entre los dos países",
     "Johnson atribuyó parte de los resultados a la información que Estados Unidos comparte con México. También adelantó que las operaciones contra grupos criminales continuarán durante las fiestas de fin de año."
    ],
-   "imagen": "marina"
+   "imagen": "marina",
+   "para": [
+    "seguridad"
+   ]
   },
   {
    "id": "dialisis-ice",
@@ -1067,7 +1220,13 @@
     "## Un caso que ya seguía Amnistía Internacional",
     "El consulado no dio a conocer su identidad. De acuerdo con La Jornada, los datos coinciden con los de Salvador Torres Don, detenido desde el 5 de diciembre, para quien Amnistía Internacional pidió la liberación inmediata."
    ],
-   "imagen": "san-antonio"
+   "imagen": "san-antonio",
+   "para": [
+    "internacional",
+    "medicina",
+    "enfermeria",
+    "psicologia"
+   ]
   },
   {
    "id": "ecuador-nino",
@@ -1087,7 +1246,13 @@
     "La secretaría de gestión de riesgos de Ecuador reporta 106 muertos, 90 heridos y más de 186 mil damnificados, aunque los conteos aún varían entre reportes. Hay 92,449 viviendas dañadas, 369 destruidas y 22 puentes colapsados, además de afectaciones en 143 centros de salud y 181 colegios.",
     "En Rioverde, provincia de Esmeraldas, la caída de un puente dejó incomunicadas a 17 comunidades. En toda América Latina, El Niño ha causado al menos 200 muertes, con mayor impacto en Paraguay, Ecuador y Bolivia."
    ],
-   "imagen": "guayaquil"
+   "imagen": "guayaquil",
+   "para": [
+    "internacional",
+    "construccion",
+    "energia",
+    "campo"
+   ]
   },
   {
    "id": "remesas-centroamerica",
@@ -1125,7 +1290,11 @@
      ]
     ]
    },
-   "imagen": "tegucigalpa"
+   "imagen": "tegucigalpa",
+   "para": [
+    "finanzas",
+    "economia"
+   ]
   },
   {
    "id": "serbia-presidente",
@@ -1164,7 +1333,10 @@
      ]
     ]
    },
-   "imagen": "belgrado"
+   "imagen": "belgrado",
+   "para": [
+    "internacional"
+   ]
   },
   {
    "id": "banco-israel",
@@ -1182,7 +1354,12 @@
     "Yaron señaló que el costo financiero de la guerra podría acercarse a 500 mil millones de séqueles, unos 140 mil millones de euros. Pidió revisar el presupuesto, bajar el peso de la deuda en la economía y gastar con más eficiencia en defensa.",
     "También propuso cambios fiscales para sumar nuevos contribuyentes y crear un Consejo Fiscal. Además, alertó de que el aislamiento internacional podría derivar en sanciones y dañar la economía del país."
    ],
-   "imagen": "jerusalen"
+   "imagen": "jerusalen",
+   "para": [
+    "internacional",
+    "finanzas",
+    "economia"
+   ]
   },
   {
    "id": "iran-nuclear",
@@ -1202,7 +1379,12 @@
     "Las autoridades iraníes y el Organismo Internacional de Energía Atómica (OIEA) coinciden en que la guerra dañó o destruyó las tres plantas de enriquecimiento que funcionaban.",
     "Antes de los ataques de junio de 2025, el OIEA calculaba que Irán tenía 440.9 kilos de uranio enriquecido al 60%. Su director, Rafael Grossi, dijo que la agencia no puede confirmar dónde está ni en qué condiciones, aunque cree que sigue en el país. Irán no ha informado cuánto se conservó."
    ],
-   "imagen": "isfahan"
+   "imagen": "isfahan",
+   "para": [
+    "internacional",
+    "seguridad",
+    "energia"
+   ]
   },
   {
    "id": "corea-submarino",
@@ -1222,7 +1404,13 @@
     "## El punto pendiente",
     "Washington respaldó el programa en 2025, pero las conversaciones técnicas sobre el uranio están detenidas desde junio. Ambos gobiernos acordaron retomarlas a comienzos de 2027. Mientras tanto, Kim Jong-un anunció nuevas medidas para reforzar las fuerzas nucleares de Corea del Norte."
    ],
-   "imagen": "submarino"
+   "imagen": "submarino",
+   "para": [
+    "internacional",
+    "seguridad",
+    "industrial",
+    "mecanica"
+   ]
   },
   {
    "id": "dolar-nochebuena",
@@ -1242,7 +1430,13 @@
     "Esa mañana el dólar se vendía en 20.37 pesos en Banamex, 20.20 en Banorte y 20.16 en BBVA.",
     "A pesar de la caída del día, el peso se encaminaba a ganar cerca de 1% en la semana, después de cinco semanas seguidas de pérdidas. Banamex y Monex, entre otras instituciones, prevén que el dólar termine el año en 20 pesos."
    ],
-   "imagen": "dolar"
+   "imagen": "dolar",
+   "para": [
+    "finanzas",
+    "economia",
+    "comercio-exterior",
+    "gastronomia"
+   ]
   },
   {
    "id": "marketing-2027",
@@ -1261,6 +1455,15 @@
     "## Dónde se pierden ventas",
     "Más de la mitad de las conversaciones de compra que se abandonan tiene que ver con respuestas tardías o con información incompleta. Es un dato útil para negocios pequeños que atienden por mensaje.",
     "Casarin considera que el error más común es adoptar herramientas sueltas, sin pensar en todo el recorrido del cliente. También espera que en 2027 crezcan las compras en las que un asistente de inteligencia artificial trata directamente con otro."
+   ],
+   "para": [
+    "negocio-propio",
+    "mercadotecnia",
+    "datos",
+    "comercio",
+    "periodismo",
+    "diseno",
+    "cine-musica"
    ]
   },
   {
@@ -1291,6 +1494,13 @@
    ],
    "leyes": [
     "113"
+   ],
+   "para": [
+    "derecho",
+    "contabilidad",
+    "comercio-exterior",
+    "industrial",
+    "transporte"
    ]
   },
   {
@@ -1310,6 +1520,13 @@
     "## Qué piensan hacer",
     "Más de tres de cada cinco planean combinar varios modelos en los próximos 12 meses, y casi la misma proporción quiere usar más modelos de pesos abiertos, que se pueden descargar y operar por cuenta propia.",
     "El reto de fondo es demostrar que la inversión vale la pena: 57% lo considera su principal obstáculo. La encuesta se hizo en septiembre entre 500 altos ejecutivos de grandes organizaciones."
+   ],
+   "para": [
+    "negocio-propio",
+    "mercadotecnia",
+    "sistemas",
+    "datos",
+    "industrial"
    ]
   },
   {
@@ -1329,6 +1546,15 @@
     "## Qué frena a los demás",
     "Las principales barreras son la privacidad de los datos, los sesgos, la falta de capacitación, las dudas sobre la transparencia y no encontrarle una utilidad clara.",
     "La encuesta reunió a más de 70 mil personas en 62 países y se realizó junto con Google e Ipsos."
+   ],
+   "para": [
+    "mercadotecnia",
+    "recursos-humanos",
+    "sistemas",
+    "datos",
+    "docencia",
+    "estudiantes",
+    "periodismo"
    ]
   },
   {
@@ -1349,7 +1575,10 @@
     "## Lo que vino después",
     "La llegada del juego se relaciona con el desarrollo de CERO, el sistema japonés que clasifica los videojuegos por edades. Capcom tuvo además otro vínculo con la historia de Rockstar: a finales de los noventa financió un juego de vaqueros de Angel Studios que terminó convertido en Red Dead Revolver."
    ],
-   "imagen": "control"
+   "imagen": "control",
+   "para": [
+    "videojuegos"
+   ]
   },
   {
    "id": "estrenos-diciembre",
@@ -1368,6 +1597,9 @@
     "Guns of Eschaton pertenece al género soulslike, conocido por sus combates exigentes.",
     "Dragon Quest Monsters: El Reino Marchito es una historia derivada de la conocida saga japonesa de rol.",
     "Antes de comprar, revisa en la tienda de tu consola o computadora la fecha y las plataformas de cada uno."
+   ],
+   "para": [
+    "videojuegos"
    ]
   },
   {
@@ -1389,7 +1621,14 @@
     "Las autoridades chinas identificaron 367 contactos y no encontraron nuevos casos entre quienes ya completaron la vigilancia. La OMS considera moderado el riesgo y no recomienda restringir viajes.",
     "Desde 2012 se han registrado 2,649 casos de MERS y 967 muertes en el mundo."
    ],
-   "imagen": "virus"
+   "imagen": "virus",
+   "para": [
+    "medicina",
+    "enfermeria",
+    "farmacia",
+    "veterinaria",
+    "investigacion"
+   ]
   },
   {
    "id": "glemway-fda",
@@ -1432,7 +1671,14 @@
       3
      ]
     ]
-   }
+   },
+   "para": [
+    "medicina",
+    "enfermeria",
+    "farmacia",
+    "nutricion",
+    "deporte"
+   ]
   },
   {
    "id": "caminata-espacial",
@@ -1451,7 +1697,12 @@
     "## Un arreglo por etapas",
     "En esta primera salida, la tarea era retirar conexiones de fluidos y cables eléctricos para dejar listo el lugar de la bomba de repuesto. Estaba prevista una segunda caminata para el sábado y, si hacía falta, una tercera para el martes."
    ],
-   "imagen": "caminata"
+   "imagen": "caminata",
+   "para": [
+    "mecanica",
+    "investigacion",
+    "docencia"
+   ]
   },
   {
    "id": "totoaba-norma",
@@ -1470,6 +1721,11 @@
     "La pesca ilegal, la sobreexplotación y la captura accidental continúan como riesgos. La mayor presión viene de la demanda de su vejiga natatoria, conocida como buche, en mercados asiáticos. Es un animal que puede superar los dos metros y los 100 kilos.",
     "## Otras especies que cambian",
     "El bisonte americano pasa de peligro de extinción a protección especial. La ballena gris, en cambio, sube de protección especial a amenazada, es decir, a una categoría de mayor riesgo."
+   ],
+   "para": [
+    "veterinaria",
+    "energia",
+    "campo"
    ]
   },
   {
@@ -1506,7 +1762,12 @@
      ]
     ]
    },
-   "imagen": "eolico"
+   "imagen": "eolico",
+   "para": [
+    "economia",
+    "mecanica",
+    "energia"
+   ]
   },
   {
    "id": "sep-balance",
@@ -1526,6 +1787,12 @@
     "## Escuelas y docentes",
     "El programa La Escuela es Nuestra llegó a 73,443 planteles. Para el magisterio, la SEP informa de un aumento salarial de 9% y 200 mil plazas de base en esta administración.",
     "Todas estas cifras vienen del propio gobierno. La nota consultada no incluye una revisión independiente."
+   ],
+   "para": [
+    "gobierno",
+    "psicologia",
+    "docencia",
+    "estudiantes"
    ]
   },
   {
@@ -1545,7 +1812,10 @@
     "## Una defensa renovada",
     "Su llegada se suma a la del uruguayo Mathías Laborda. El técnico Esteban Solari contará con ambos para la Liga y para los torneos de la Concacaf."
    ],
-   "imagen": "cu"
+   "imagen": "cu",
+   "para": [
+    "deporte"
+   ]
   },
   {
    "id": "bengals-colts",
@@ -1566,7 +1836,10 @@
     "Anthony Richardson lanzó para 203 yardas, pero sufrió cuatro intercepciones y perdió un balón suelto.",
     "Con marca de 10-5, los Bengals conservan el primer lugar de la división Norte de la Conferencia Americana."
    ],
-   "imagen": "cincinnati"
+   "imagen": "cincinnati",
+   "para": [
+    "deporte"
+   ]
   },
   {
    "id": "dominio-publico",
@@ -1586,7 +1859,12 @@
     "La lista incluye Luces de la ciudad, de Charlie Chaplin; El enemigo público, con James Cagney, y El extraño caso del Dr. Jekyll y Mr. Hyde. En música entran las canciones All of Me y Mood Indigo, y en libros, La buena tierra y The Joy of Cooking.",
     "En otros países los plazos pueden ser distintos, así que conviene revisar la ley local antes de usar estas obras."
    ],
-   "imagen": "cine"
+   "imagen": "cine",
+   "para": [
+    "docencia",
+    "diseno",
+    "cine-musica"
+   ]
   }
  ],
  "cifras": [
