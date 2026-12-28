@@ -121,7 +121,7 @@ let D={noticias:[]},sel='',art=null,prev=null,mine=[];const pos={};
 try{mine=JSON.parse(localStorage.getItem('guardadas'))||[]}catch{}
 if('scrollRestoration' in history)history.scrollRestoration='manual';
 // En el sitio público se comparte el enlace a la nota dentro de la página; en la vista privada, la fuente.
-const PUB=/\.github\.io$|(^|\.)mundoencorto\.com$/.test(location.hostname),link=s=>location.origin+location.pathname+'#n-'+s.id;
+const PUB=/\.github\.io$|(^|\.)mundo-en-corto\.pages\.dev$|(^|\.)mundoencorto\.com$/.test(location.hostname),link=s=>location.origin+location.pathname+'#n-'+s.id;
 const txt=s=>`${s.titulo}\n\n${s.resumen}\n\n`+(PUB?`Lee la nota completa en Mundo en Corto:\n${link(s)}`:`Fuente: ${s.fuente}\n${s.url}`);
 const mins=s=>Math.max(1,Math.round([s.resumen,...(s.cuerpo||[])].join(' ').split(/\s+/).length/200))+' min de lectura';
 const day=s=>fd(s.fecha,{day:'numeric',month:'long'})+(s.hora?`, ${esc(s.hora)}`:'');

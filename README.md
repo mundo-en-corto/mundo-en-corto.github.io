@@ -2,4 +2,4 @@
 
 Noticias de México y el mundo en notas breves.
 
-Página: https://mundo-en-corto.github.io
+Página: https://mundo-en-corto.pages.dev
