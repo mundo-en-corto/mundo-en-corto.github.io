@@ -1,0 +1,1970 @@
+{
+"corte": "2026-12-18",
+"consulta": "2026-12-28",
+"url": "https://www.diputados.gob.mx/LeyesBiblio/index1.htm",
+"materias": {
+"G": "Gobierno y elecciones",
+"F": "Impuestos y presupuesto",
+"B": "Banca y finanzas",
+"N": "Comercio y empresas",
+"T": "Trabajo y pensiones",
+"S": "Salud",
+"P": "Penal y seguridad",
+"J": "Civil y justicia",
+"D": "Derechos y desarrollo social",
+"A": "Ambiente y campo",
+"R": "Energía, transporte y obra",
+"K": "Educación, ciencia y cultura"
+},
+"leyes": [
+{
+"n": "1",
+"t": "Constitución Política de los Estados Unidos Mexicanos",
+"f": "2026-10-07",
+"m": "G"
+},
+{
+"n": "2",
+"t": "Código Civil Federal",
+"f": "2025-11-14",
+"m": "J"
+},
+{
+"n": "3",
+"t": "Código de Comercio",
+"f": "2026-02-18",
+"m": "N"
+},
+{
+"n": "4",
+"t": "Código de Justicia Militar",
+"f": "2025-07-16",
+"m": "P"
+},
+{
+"n": "5",
+"t": "Código Federal de Procedimientos Civiles",
+"f": "2025-06-17",
+"m": "J",
+"s": "Notificación de sentencia de la Suprema Corte"
+},
+{
+"n": "6",
+"t": "Código Fiscal de la Federación",
+"f": "2026-04-09",
+"m": "F"
+},
+{
+"n": "7",
+"t": "Código Militar de Procedimientos Penales",
+"f": "2025-11-14",
+"m": "P"
+},
+{
+"n": "8",
+"t": "Código Nacional de Procedimientos Civiles y Familiares",
+"f": "2026-01-15",
+"m": "J"
+},
+{
+"n": "9",
+"t": "Código Nacional de Procedimientos Penales",
+"f": "2025-11-28",
+"m": "P"
+},
+{
+"n": "10",
+"t": "Código Penal Federal",
+"f": "2026-11-13",
+"m": "P"
+},
+{
+"n": "11",
+"t": "Estatuto de Gobierno del Distrito Federal",
+"f": "2014-06-27",
+"m": "G"
+},
+{
+"n": "12",
+"t": "Impuesto sobre Servicios Expresamente Declarados de Interés Público por Ley, en los que Intervengan Empresas Concesionarias de Bienes del Dominio Directo de la Nación",
+"f": null,
+"m": "F"
+},
+{
+"n": "13",
+"t": "Ley Aduanera",
+"f": "2026-10-23",
+"m": "N"
+},
+{
+"n": "14",
+"t": "Ley Agraria",
+"f": "2025-11-14",
+"m": "A"
+},
+{
+"n": "15",
+"t": "Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público",
+"f": null,
+"m": "G"
+},
+{
+"n": "16",
+"t": "Ley de Aeropuertos",
+"f": "2025-11-14",
+"m": "R"
+},
+{
+"n": "17",
+"t": "Ley de Aguas Nacionales",
+"f": "2025-12-11",
+"m": "A"
+},
+{
+"n": "18",
+"t": "Ley de Ahorro y Crédito Popular",
+"f": "2025-11-14",
+"m": "B"
+},
+{
+"n": "19",
+"t": "Ley de Amnistía (versión con reforma de 2024)",
+"f": "2024-06-14",
+"m": "P"
+},
+{
+"n": "20",
+"t": "Ley de Amnistía (versión sin reformas)",
+"f": null,
+"m": "P"
+},
+{
+"n": "21",
+"t": "Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución",
+"f": "2025-10-16",
+"m": "J"
+},
+{
+"n": "22",
+"t": "Ley de Ascensos de la Armada de México",
+"f": "2025-12-17",
+"m": "P"
+},
+{
+"n": "23",
+"t": "Ley de Ascensos y Recompensas del Ejército, Fuerza Aérea y Guardia Nacional",
+"f": "2025-07-16",
+"m": "P"
+},
+{
+"n": "24",
+"t": "Ley de Asistencia Social",
+"f": "2024-04-01",
+"m": "D"
+},
+{
+"n": "25",
+"t": "Ley de Asociaciones Público Privadas",
+"f": "2025-11-14",
+"m": "R"
+},
+{
+"n": "26",
+"t": "Ley de Asociaciones Religiosas y Culto Público",
+"f": "2025-11-14",
+"m": "D"
+},
+{
+"n": "27",
+"t": "Ley de Aviación Civil",
+"f": "2025-11-14",
+"m": "R"
+},
+{
+"n": "28",
+"t": "Ley de Ayuda Alimentaria para los Trabajadores",
+"f": null,
+"m": "T"
+},
+{
+"n": "29",
+"t": "Ley de Biocombustibles",
+"f": null,
+"m": "R"
+},
+{
+"n": "30",
+"t": "Ley de Bioseguridad de Organismos Genéticamente Modificados",
+"f": "2022-05-11",
+"m": "A"
+},
+{
+"n": "31",
+"t": "Ley de Cámaras Empresariales y sus Confederaciones",
+"f": "2019-04-12",
+"m": "N"
+},
+{
+"n": "32",
+"t": "Ley de Caminos, Puentes y Autotransporte Federal",
+"f": "2025-11-14",
+"m": "R"
+},
+{
+"n": "33",
+"t": "Ley de Capitalización del Procampo",
+"f": null,
+"m": "A"
+},
+{
+"n": "34",
+"t": "Ley de Carrera Judicial del Poder Judicial de la Federación",
+"f": null,
+"m": "J"
+},
+{
+"n": "35",
+"t": "Ley de Comercio Exterior",
+"f": "2026-05-01",
+"m": "N"
+},
+{
+"n": "36",
+"t": "Ley de Concursos Mercantiles",
+"f": "2026-01-16",
+"m": "N",
+"s": "Sentencia de la Suprema Corte"
+},
+{
+"n": "37",
+"t": "Ley de Contribución de Mejoras por Obras Públicas Federales de Infraestructura Hidráulica",
+"f": null,
+"m": "F"
+},
+{
+"n": "38",
+"t": "Ley de Cooperación Internacional para el Desarrollo",
+"f": "2020-11-06",
+"m": "G"
+},
+{
+"n": "39",
+"t": "Ley de Coordinación Fiscal",
+"f": "2024-01-03",
+"m": "F"
+},
+{
+"n": "40",
+"t": "Ley de Desarrollo Rural Sustentable",
+"f": "2024-06-07",
+"m": "A"
+},
+{
+"n": "41",
+"t": "Ley de Desarrollo Sustentable de la Cafeticultura",
+"f": null,
+"m": "A"
+},
+{
+"n": "42",
+"t": "Ley de Desarrollo Sustentable de la Caña de Azúcar",
+"f": "2025-11-14",
+"m": "A"
+},
+{
+"n": "43",
+"t": "Ley de Disciplina del Ejército, Fuerza Aérea y Guardia Nacional",
+"f": "2025-07-16",
+"m": "P"
+},
+{
+"n": "44",
+"t": "Ley de Disciplina Financiera de las Entidades Federativas y los Municipios",
+"f": "2022-05-10",
+"m": "F"
+},
+{
+"n": "45",
+"t": "Ley de Disciplina para el Personal de la Armada de México",
+"f": null,
+"m": "P"
+},
+{
+"n": "46",
+"t": "Ley de Economía Digital para Pagos Digitales y Electrónicos",
+"f": null,
+"m": "B",
+"nueva": "2026-11-04"
+},
+{
+"n": "47",
+"t": "Ley de Educación Militar del Ejército, Fuerza Aérea y Guardia Nacional",
+"f": "2025-07-16",
+"m": "P"
+},
+{
+"n": "48",
+"t": "Ley de Educación Naval",
+"f": "2023-03-24",
+"m": "P"
+},
+{
+"n": "49",
+"t": "Ley de Energía para el Campo",
+"f": "2012-12-28",
+"m": "A"
+},
+{
+"n": "50",
+"t": "Ley de Expropiación",
+"f": "2012-01-27",
+"m": "G"
+},
+{
+"n": "51",
+"t": "Ley de Extradición Internacional",
+"f": "2021-05-20",
+"m": "P"
+},
+{
+"n": "52",
+"t": "Ley de Firma Electrónica Avanzada",
+"f": "2025-11-14",
+"m": "N"
+},
+{
+"n": "53",
+"t": "Ley de Fiscalización y Rendición de Cuentas de la Federación",
+"f": "2026-05-15",
+"m": "F"
+},
+{
+"n": "54",
+"t": "Ley de Fomento a la Confianza Ciudadana",
+"f": null,
+"m": "N"
+},
+{
+"n": "55",
+"t": "Ley de Fomento a la Industria Vitivinícola",
+"f": null,
+"m": "N"
+},
+{
+"n": "56",
+"t": "Ley de Fomento para la Lectura y el Libro",
+"f": "2023-11-29",
+"m": "K"
+},
+{
+"n": "57",
+"t": "Ley de Fondos de Aseguramiento Agropecuario y Rural",
+"f": "2025-11-14",
+"m": "B"
+},
+{
+"n": "58",
+"t": "Ley de Fondos de Inversión",
+"f": "2025-11-14",
+"m": "B"
+},
+{
+"n": "59",
+"t": "Ley de Geotermia",
+"f": null,
+"m": "R"
+},
+{
+"n": "60",
+"t": "Ley de Infraestructura de la Calidad",
+"f": null,
+"m": "N"
+},
+{
+"n": "61",
+"t": "Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
+"f": null,
+"m": "F",
+"nueva": "2026-11-13"
+},
+{
+"n": "61A",
+"t": "Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
+"f": "2026-11-13",
+"m": "F",
+"aviso": "Corresponde al ejercicio 2026."
+},
+{
+"n": "62",
+"t": "Ley de Ingresos sobre Hidrocarburos",
+"f": "2025-12-28",
+"m": "F"
+},
+{
+"n": "63",
+"t": "Ley de Instituciones de Crédito",
+"f": "2025-11-14",
+"m": "B"
+},
+{
+"n": "64",
+"t": "Ley de Instituciones de Seguros y de Fianzas",
+"f": "2025-11-14",
+"m": "B",
+"prensa": "2026-12-23",
+"aviso": "Reformada también el 23 de diciembre de 2026, según la prensa. El índice oficial aún no lo muestra."
+},
+{
+"n": "65",
+"t": "Ley de Inversión Extranjera",
+"f": "2026-11-19",
+"m": "N"
+},
+{
+"n": "66",
+"t": "Ley de la Agencia Nacional de Seguridad Industrial y de Protección al Medio Ambiente del Sector Hidrocarburos",
+"f": "2022-05-11",
+"m": "R"
+},
+{
+"n": "67",
+"t": "Ley de la Casa de Moneda de México",
+"f": "2022-05-11",
+"m": "B"
+},
+{
+"n": "68",
+"t": "Ley de la Comisión Nacional Bancaria y de Valores",
+"f": "2022-05-11",
+"m": "B"
+},
+{
+"n": "69",
+"t": "Ley de la Comisión Nacional de Energía",
+"f": "2025-12-26",
+"m": "R",
+"s": "Sentencia de la Suprema Corte"
+},
+{
+"n": "70",
+"t": "Ley de la Comisión Nacional de los Derechos Humanos",
+"f": "2024-04-01",
+"m": "D"
+},
+{
+"n": "71",
+"t": "Ley de la Economía Social y Solidaria",
+"f": "2025-04-16",
+"m": "N"
+},
+{
+"n": "72",
+"t": "Ley de la Empresa Pública del Estado, Comisión Federal de Electricidad",
+"f": null,
+"m": "R"
+},
+{
+"n": "73",
+"t": "Ley de la Empresa Pública del Estado, Petróleos Mexicanos",
+"f": null,
+"m": "R"
+},
+{
+"n": "74",
+"t": "Ley de la Fiscalía General de la República",
+"f": "2025-11-14",
+"m": "P"
+},
+{
+"n": "75",
+"t": "Ley de la Guardia Nacional",
+"f": null,
+"m": "P"
+},
+{
+"n": "76",
+"t": "Ley de la Policía Federal",
+"f": "2025-11-14",
+"m": "P"
+},
+{
+"n": "77",
+"t": "Ley de los Derechos de las Personas Adultas Mayores",
+"f": "2024-06-14",
+"m": "D"
+},
+{
+"n": "78",
+"t": "Ley de los Husos Horarios en los Estados Unidos Mexicanos",
+"f": "2022-11-29",
+"m": "G"
+},
+{
+"n": "79",
+"t": "Ley de los Impuestos Generales de Importación y de Exportación",
+"f": "2026-10-13",
+"m": "N"
+},
+{
+"n": "80",
+"t": "Ley de los Institutos Nacionales de Salud",
+"f": "2022-05-11",
+"m": "S"
+},
+{
+"n": "81",
+"t": "Ley de los Sistemas de Ahorro para el Retiro",
+"f": "2025-11-14",
+"m": "T"
+},
+{
+"n": "82",
+"t": "Ley de Migración",
+"f": "2026-01-15",
+"m": "D"
+},
+{
+"n": "83",
+"t": "Ley de Minería",
+"f": "2023-05-08",
+"m": "R"
+},
+{
+"n": "84",
+"t": "Ley de Nacionalidad",
+"f": "2012-04-23",
+"m": "G"
+},
+{
+"n": "85",
+"t": "Ley de Navegación y Comercio Marítimos",
+"f": "2025-11-14",
+"m": "R"
+},
+{
+"n": "86",
+"t": "Ley de Obras Públicas y Servicios Relacionados con las Mismas",
+"f": "2025-11-14",
+"m": "R"
+},
+{
+"n": "87",
+"t": "Ley de Organizaciones Ganaderas",
+"f": "2012-04-09",
+"m": "A"
+},
+{
+"n": "88",
+"t": "Ley de Planeación",
+"f": "2026-01-15",
+"m": "G"
+},
+{
+"n": "89",
+"t": "Ley de Planeación y Transición Energética",
+"f": null,
+"m": "R"
+},
+{
+"n": "90",
+"t": "Ley de Premios, Estímulos y Recompensas Civiles",
+"f": "2024-04-01",
+"m": "G"
+},
+{
+"n": "91",
+"t": "Ley de Productos Orgánicos",
+"f": null,
+"m": "A"
+},
+{
+"n": "92",
+"t": "Ley de Protección al Ahorro Bancario",
+"f": "2022-05-11",
+"m": "B"
+},
+{
+"n": "93",
+"t": "Ley de Protección al Comercio y la Inversión de Normas Extranjeras que Contravengan el Derecho Internacional",
+"f": "2012-04-09",
+"m": "N"
+},
+{
+"n": "94",
+"t": "Ley de Protección del Espacio Aéreo Mexicano",
+"f": null,
+"m": "P"
+},
+{
+"n": "95",
+"t": "Ley de Protección y Defensa al Usuario de Servicios Financieros",
+"f": "2025-11-14",
+"m": "B",
+"prensa": "2026-12-23",
+"aviso": "Reformada también el 23 de diciembre de 2026, según la prensa. El índice oficial aún no lo muestra."
+},
+{
+"n": "96",
+"t": "Ley de Puertos",
+"f": "2020-12-07",
+"m": "R"
+},
+{
+"n": "97",
+"t": "Ley de Recompensas de la Armada de México",
+"f": "2021-11-22",
+"m": "P"
+},
+{
+"n": "98",
+"t": "Ley de Responsabilidad Civil por Daños Nucleares",
+"f": "2025-11-14",
+"m": "R"
+},
+{
+"n": "99",
+"t": "Ley de Seguridad Interior",
+"f": "2019-05-30",
+"m": "P",
+"s": "Sentencia de la Suprema Corte"
+},
+{
+"n": "100",
+"t": "Ley de Seguridad Nacional",
+"f": "2025-11-14",
+"m": "P"
+},
+{
+"n": "101",
+"t": "Ley de Sistemas de Pagos",
+"f": "2025-11-14",
+"m": "B"
+},
+{
+"n": "102",
+"t": "Ley de Sociedades de Responsabilidad Limitada de Interés Público",
+"f": "2012-04-09",
+"m": "N"
+},
+{
+"n": "103",
+"t": "Ley de Sociedades de Solidaridad Social",
+"f": "2018-04-24",
+"m": "N"
+},
+{
+"n": "104",
+"t": "Ley de Tesorería de la Federación",
+"f": null,
+"m": "F"
+},
+{
+"n": "105",
+"t": "Ley de Transparencia y de Fomento a la Competencia en el Crédito Garantizado",
+"f": "2014-01-10",
+"m": "B"
+},
+{
+"n": "106",
+"t": "Ley de Uniones de Crédito",
+"f": "2025-11-14",
+"m": "B"
+},
+{
+"n": "107",
+"t": "Ley de Vertimientos en las Zonas Marinas Mexicanas",
+"f": "2025-11-14",
+"m": "A"
+},
+{
+"n": "108",
+"t": "Ley de Vías Generales de Comunicación",
+"f": "2025-11-14",
+"m": "R"
+},
+{
+"n": "109",
+"t": "Ley de Vivienda",
+"f": "2026-04-29",
+"m": "D"
+},
+{
+"n": "110",
+"t": "Ley del Banco de México",
+"f": "2014-01-10",
+"m": "B"
+},
+{
+"n": "111",
+"t": "Ley del Diario Oficial de la Federación y Gacetas Gubernamentales",
+"f": "2019-06-10",
+"m": "G"
+},
+{
+"n": "112",
+"t": "Ley del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo",
+"f": "2025-03-18",
+"m": "F"
+},
+{
+"n": "113",
+"t": "Ley del Impuesto al Valor Agregado",
+"f": "2021-11-12",
+"m": "F"
+},
+{
+"n": "114",
+"t": "Ley del Impuesto Especial sobre Producción y Servicios",
+"f": "2025-12-22",
+"m": "F"
+},
+{
+"n": "115",
+"t": "Ley del Impuesto sobre la Renta",
+"f": "2026-11-13",
+"m": "F"
+},
+{
+"n": "116",
+"t": "Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas",
+"f": "2026-01-15",
+"m": "T",
+"s": "Notificación de sentencia de la Suprema Corte"
+},
+{
+"n": "117",
+"t": "Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado",
+"f": "2026-01-15",
+"m": "T"
+},
+{
+"n": "118",
+"t": "Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores",
+"f": "2025-02-21",
+"m": "T"
+},
+{
+"n": "119",
+"t": "Ley del Instituto del Fondo Nacional para el Consumo de los Trabajadores",
+"f": "2024-01-03",
+"m": "T"
+},
+{
+"n": "120",
+"t": "Ley del Instituto Mexicano de la Juventud",
+"f": "2024-04-01",
+"m": "D"
+},
+{
+"n": "121",
+"t": "Ley del Instituto Nacional de los Pueblos Indígenas",
+"f": "2023-12-29",
+"m": "D"
+},
+{
+"n": "122",
+"t": "Ley del Mercado de Valores",
+"f": "2025-11-14",
+"m": "B"
+},
+{
+"n": "123",
+"t": "Ley del Registro Público Vehicular",
+"f": "2021-05-20",
+"m": "P"
+},
+{
+"n": "124",
+"t": "Ley del Sector Eléctrico",
+"f": null,
+"m": "R"
+},
+{
+"n": "125",
+"t": "Ley del Sector Hidrocarburos",
+"f": null,
+"m": "R"
+},
+{
+"n": "126",
+"t": "Ley del Seguro Social",
+"f": "2026-01-15",
+"m": "T"
+},
+{
+"n": "127",
+"t": "Ley del Servicio de Administración Tributaria",
+"f": "2018-12-04",
+"m": "F"
+},
+{
+"n": "128",
+"t": "Ley del Servicio Exterior Mexicano",
+"f": "2018-04-19",
+"m": "G"
+},
+{
+"n": "129",
+"t": "Ley del Servicio Militar",
+"f": "2022-05-18",
+"m": "P"
+},
+{
+"n": "130",
+"t": "Ley del Servicio Postal Mexicano",
+"f": "2023-01-19",
+"m": "G"
+},
+{
+"n": "131",
+"t": "Ley del Servicio Profesional de Carrera en la Administración Pública Federal",
+"f": "2006-01-09",
+"m": "G"
+},
+{
+"n": "132",
+"t": "Ley del Sistema Nacional de Información Estadística y Geográfica",
+"f": "2025-11-14",
+"m": "G"
+},
+{
+"n": "133",
+"t": "Ley del Sistema Nacional de Investigación e Inteligencia en Materia de Seguridad Pública",
+"f": null,
+"m": "P"
+},
+{
+"n": "134",
+"t": "Ley del Sistema Público de Radiodifusión del Estado Mexicano",
+"f": "2025-11-14",
+"m": "K"
+},
+{
+"n": "135",
+"t": "Ley en Materia de Telecomunicaciones y Radiodifusión",
+"f": null,
+"m": "R"
+},
+{
+"n": "136",
+"t": "Ley Federal contra la Delincuencia Organizada",
+"f": "2025-11-28",
+"m": "P"
+},
+{
+"n": "137",
+"t": "Ley Federal de Armas de Fuego y Explosivos",
+"f": "2025-05-29",
+"m": "P"
+},
+{
+"n": "138",
+"t": "Ley Federal de Austeridad Republicana",
+"f": "2025-04-16",
+"m": "G"
+},
+{
+"n": "139",
+"t": "Ley Federal de Cine y el Audiovisual",
+"f": null,
+"m": "K",
+"nueva": "2026-05-22"
+},
+{
+"n": "140",
+"t": "Ley Federal de Competencia Económica",
+"f": "2025-11-14",
+"m": "N"
+},
+{
+"n": "141",
+"t": "Ley Federal de Consulta Popular",
+"f": "2021-05-19",
+"m": "G"
+},
+{
+"n": "142",
+"t": "Ley Federal de Correduría Pública",
+"f": "2012-04-09",
+"m": "N"
+},
+{
+"n": "143",
+"t": "Ley Federal de Declaración Especial de Ausencia para Personas Desaparecidas",
+"f": "2024-04-01",
+"m": "D"
+},
+{
+"n": "144",
+"t": "Ley Federal de Defensoría Pública",
+"f": "2024-04-01",
+"m": "J"
+},
+{
+"n": "145",
+"t": "Ley Federal de Derechos",
+"f": "2026-11-13",
+"m": "F"
+},
+{
+"n": "146",
+"t": "Ley Federal de Deuda Pública",
+"f": "2018-01-30",
+"m": "F"
+},
+{
+"n": "147",
+"t": "Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil",
+"f": "2024-04-01",
+"m": "D"
+},
+{
+"n": "148",
+"t": "Ley Federal de Juegos y Sorteos",
+"f": null,
+"m": "G"
+},
+{
+"n": "149",
+"t": "Ley Federal de las Entidades Paraestatales",
+"f": "2025-07-16",
+"m": "G"
+},
+{
+"n": "150",
+"t": "Ley Federal de los Derechos del Contribuyente",
+"f": null,
+"m": "F"
+},
+{
+"n": "151",
+"t": "Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional",
+"f": "2026-01-15",
+"m": "T"
+},
+{
+"n": "152",
+"t": "Ley Federal de Presupuesto y Responsabilidad Hacendaria",
+"f": "2026-04-09",
+"m": "F"
+},
+{
+"n": "153",
+"t": "Ley Federal de Procedimiento Administrativo",
+"f": "2025-11-14",
+"m": "J"
+},
+{
+"n": "154",
+"t": "Ley Federal de Procedimiento Contencioso Administrativo",
+"f": "2026-06-09",
+"m": "J"
+},
+{
+"n": "155",
+"t": "Ley Federal de Producción, Certificación y Comercio de Semillas",
+"f": "2018-05-11",
+"m": "A"
+},
+{
+"n": "156",
+"t": "Ley Federal de Protección a la Propiedad Industrial",
+"f": "2026-11-13",
+"m": "N"
+},
+{
+"n": "157",
+"t": "Ley Federal de Protección al Consumidor",
+"f": "2025-12-23",
+"m": "N",
+"prensa": "2026-12-23",
+"aviso": "Reformada también el 23 de diciembre de 2026, según la prensa. El índice oficial aún no lo muestra."
+},
+{
+"n": "158",
+"t": "Ley Federal de Protección de Datos Personales en Posesión de los Particulares",
+"f": "2025-11-14",
+"m": "D"
+},
+{
+"n": "159",
+"t": "Ley Federal de Protección del Patrimonio Cultural de los Pueblos y Comunidades Indígenas y Afromexicanas",
+"f": "2025-11-14",
+"m": "K"
+},
+{
+"n": "160",
+"t": "Ley Federal de Remuneraciones de los Servidores Públicos",
+"f": null,
+"m": "G"
+},
+{
+"n": "161",
+"t": "Ley Federal de Responsabilidad Ambiental",
+"f": "2025-11-14",
+"m": "A"
+},
+{
+"n": "162",
+"t": "Ley Federal de Responsabilidad Patrimonial del Estado",
+"f": "2023-12-29",
+"m": "J"
+},
+{
+"n": "163",
+"t": "Ley Federal de Responsabilidades de los Servidores Públicos",
+"f": "2024-04-01",
+"m": "G"
+},
+{
+"n": "164",
+"t": "Ley Federal de Revocación de Mandato",
+"f": "2022-09-26",
+"m": "G",
+"s": "Sentencia de la Suprema Corte"
+},
+{
+"n": "165",
+"t": "Ley Federal de Sanidad Animal",
+"f": "2024-05-21",
+"m": "A"
+},
+{
+"n": "166",
+"t": "Ley Federal de Sanidad Vegetal",
+"f": "2022-05-11",
+"m": "A"
+},
+{
+"n": "167",
+"t": "Ley Federal de Seguridad Privada",
+"f": "2011-10-17",
+"m": "P"
+},
+{
+"n": "168",
+"t": "Ley Federal de Variedades Vegetales",
+"f": "2022-05-11",
+"m": "A"
+},
+{
+"n": "169",
+"t": "Ley Federal de Zonas Económicas Especiales",
+"f": "2024-04-01",
+"m": "N"
+},
+{
+"n": "170",
+"t": "Ley Federal del Derecho de Autor",
+"f": "2026-12-18",
+"m": "K"
+},
+{
+"n": "171",
+"t": "Ley Federal del Impuesto sobre Automóviles Nuevos",
+"f": "2025-12-28",
+"m": "F"
+},
+{
+"n": "172",
+"t": "Ley Federal del Mar",
+"f": null,
+"m": "A"
+},
+{
+"n": "173",
+"t": "Ley Federal del Trabajo",
+"f": "2026-05-14",
+"m": "T"
+},
+{
+"n": "174",
+"t": "Ley Federal para el Control de Precursores Químicos, Productos Químicos Esenciales y Máquinas para Elaborar Cápsulas, Tabletas y/o Comprimidos",
+"f": "2023-05-03",
+"m": "P"
+},
+{
+"n": "175",
+"t": "Ley Federal para el Control de Sustancias Químicas Susceptibles de Desvío para la Fabricación de Armas Químicas",
+"f": "2025-11-14",
+"m": "P"
+},
+{
+"n": "176",
+"t": "Ley Federal para el Fomento de la Microindustria y la Actividad Artesanal",
+"f": "2023-03-27",
+"m": "N"
+},
+{
+"n": "177",
+"t": "Ley Federal para el Fomento y Protección del Maíz Nativo",
+"f": null,
+"m": "A"
+},
+{
+"n": "178",
+"t": "Ley Federal para la Administración y Enajenación de Bienes del Sector Público",
+"f": "2024-04-30",
+"m": "G"
+},
+{
+"n": "179",
+"t": "Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita",
+"f": "2025-07-16",
+"m": "P"
+},
+{
+"n": "180",
+"t": "Ley Federal para la Protección a Personas que Intervienen en el Procedimiento Penal",
+"f": "2021-05-20",
+"m": "P"
+},
+{
+"n": "181",
+"t": "Ley Federal para Prevenir y Eliminar la Discriminación",
+"f": "2025-11-14",
+"m": "D"
+},
+{
+"n": "182",
+"t": "Ley Federal para Prevenir y Sancionar los Delitos Cometidos en Materia de Hidrocarburos",
+"f": "2021-11-12",
+"m": "P"
+},
+{
+"n": "183",
+"t": "Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos",
+"f": "2025-11-14",
+"m": "K"
+},
+{
+"n": "184",
+"t": "Ley General de Acceso de las Mujeres a una Vida Libre de Violencias",
+"f": "2026-01-15",
+"m": "D"
+},
+{
+"n": "185",
+"t": "Ley General de Aguas",
+"f": null,
+"m": "A"
+},
+{
+"n": "186",
+"t": "Ley General de Archivos",
+"f": "2025-11-14",
+"m": "G"
+},
+{
+"n": "187",
+"t": "Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano",
+"f": "2024-04-01",
+"m": "R"
+},
+{
+"n": "188",
+"t": "Ley General de Bibliotecas",
+"f": "2023-11-29",
+"m": "K"
+},
+{
+"n": "189",
+"t": "Ley General de Bienes Nacionales",
+"f": "2025-11-14",
+"m": "G"
+},
+{
+"n": "190",
+"t": "Ley General de Cambio Climático",
+"f": "2024-04-01",
+"m": "A"
+},
+{
+"n": "191",
+"t": "Ley General de Comunicación Social",
+"f": "2024-04-01",
+"m": "G"
+},
+{
+"n": "192",
+"t": "Ley General de Contabilidad Gubernamental",
+"f": "2026-05-14",
+"m": "F"
+},
+{
+"n": "193",
+"t": "Ley General de Cultura Física y Deporte",
+"f": "2025-11-14",
+"m": "K"
+},
+{
+"n": "194",
+"t": "Ley General de Cultura y Derechos Culturales",
+"f": "2026-01-15",
+"m": "K"
+},
+{
+"n": "195",
+"t": "Ley General de Derechos Lingüísticos de los Pueblos Indígenas",
+"f": "2023-10-18",
+"m": "D"
+},
+{
+"n": "196",
+"t": "Ley General de Desarrollo Forestal Sustentable",
+"f": "2024-04-01",
+"m": "A"
+},
+{
+"n": "197",
+"t": "Ley General de Desarrollo Social",
+"f": "2026-01-15",
+"m": "D"
+},
+{
+"n": "198",
+"t": "Ley General de Economía Circular",
+"f": null,
+"m": "A",
+"nueva": "2026-01-19"
+},
+{
+"n": "199",
+"t": "Ley General de Educación",
+"f": "2026-01-15",
+"m": "K"
+},
+{
+"n": "200",
+"t": "Ley General de Educación Superior",
+"f": null,
+"m": "K"
+},
+{
+"n": "201",
+"t": "Ley General de Instituciones y Procedimientos Electorales",
+"f": "2026-06-02",
+"m": "G"
+},
+{
+"n": "202",
+"t": "Ley General de la Alimentación Adecuada y Sostenible",
+"f": null,
+"m": "S"
+},
+{
+"n": "203",
+"t": "Ley General de los Derechos de Niñas, Niños y Adolescentes",
+"f": "2026-01-15",
+"m": "D"
+},
+{
+"n": "204",
+"t": "Ley General de los Medios de Impugnación en Materia Electoral",
+"f": "2023-11-24",
+"m": "G",
+"s": "Sentencia de la Suprema Corte"
+},
+{
+"n": "205",
+"t": "Ley General de Mecanismos Alternativos de Solución de Controversias",
+"f": null,
+"m": "J"
+},
+{
+"n": "206",
+"t": "Ley General de Movilidad y Seguridad Vial",
+"f": "2023-12-29",
+"m": "R"
+},
+{
+"n": "207",
+"t": "Ley General de Organizaciones y Actividades Auxiliares del Crédito",
+"f": "2025-11-14",
+"m": "B"
+},
+{
+"n": "208",
+"t": "Ley General de Partidos Políticos",
+"f": "2023-11-24",
+"m": "G",
+"s": "Sentencia de la Suprema Corte"
+},
+{
+"n": "209",
+"t": "Ley General de Pesca y Acuacultura Sustentables",
+"f": "2024-04-01",
+"m": "A"
+},
+{
+"n": "210",
+"t": "Ley General de Población",
+"f": "2025-07-16",
+"m": "G"
+},
+{
+"n": "211",
+"t": "Ley General de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil",
+"f": "2024-04-01",
+"m": "D"
+},
+{
+"n": "212",
+"t": "Ley General de Protección Civil",
+"f": "2023-12-21",
+"m": "P"
+},
+{
+"n": "213",
+"t": "Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados",
+"f": "2025-11-14",
+"m": "D"
+},
+{
+"n": "214",
+"t": "Ley General de Responsabilidades Administrativas",
+"f": "2025-12-15",
+"m": "G"
+},
+{
+"n": "215",
+"t": "Ley General de Salud",
+"f": "2026-01-15",
+"m": "S",
+"prensa": "2026-12-23",
+"aviso": "Reformada también el 22 y el 23 de diciembre de 2026, según la prensa. El índice oficial aún no lo muestra."
+},
+{
+"n": "216",
+"t": "Ley General de Sociedades Cooperativas",
+"f": "2025-04-16",
+"m": "N"
+},
+{
+"n": "217",
+"t": "Ley General de Sociedades Mercantiles",
+"f": "2025-12-26",
+"m": "N"
+},
+{
+"n": "218",
+"t": "Ley General de Títulos y Operaciones de Crédito",
+"f": "2024-03-26",
+"m": "B"
+},
+{
+"n": "219",
+"t": "Ley General de Transparencia y Acceso a la Información Pública",
+"f": null,
+"m": "G"
+},
+{
+"n": "220",
+"t": "Ley General de Turismo",
+"f": "2026-11-13",
+"m": "N"
+},
+{
+"n": "221",
+"t": "Ley General de Víctimas",
+"f": "2024-04-01",
+"m": "D"
+},
+{
+"n": "222",
+"t": "Ley General de Vida Silvestre",
+"f": "2025-07-16",
+"m": "A"
+},
+{
+"n": "223",
+"t": "Ley General del Equilibrio Ecológico y la Protección al Ambiente",
+"f": "2026-01-19",
+"m": "A",
+"aviso": "El Congreso aprobó en diciembre de 2026 la ley que la sustituirá. No encontramos todavía su publicación."
+},
+{
+"n": "224",
+"t": "Ley General del Sistema de Medios de Impugnación en Materia Electoral",
+"f": "2025-11-14",
+"m": "G"
+},
+{
+"n": "225",
+"t": "Ley General del Sistema Nacional Anticorrupción",
+"f": "2021-05-20",
+"m": "G"
+},
+{
+"n": "226",
+"t": "Ley General del Sistema Nacional de Seguridad Pública",
+"f": null,
+"m": "P"
+},
+{
+"n": "227",
+"t": "Ley General del Sistema para la Carrera de las Maestras y los Maestros",
+"f": null,
+"m": "K"
+},
+{
+"n": "228",
+"t": "Ley General en Materia de Delitos Electorales",
+"f": "2021-05-20",
+"m": "P"
+},
+{
+"n": "229",
+"t": "Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas",
+"f": "2025-07-16",
+"m": "P"
+},
+{
+"n": "230",
+"t": "Ley General en materia de Humanidades, Ciencias, Tecnologías e Innovación",
+"f": null,
+"m": "K"
+},
+{
+"n": "231",
+"t": "Ley General para el Control del Tabaco",
+"f": "2022-02-17",
+"m": "S"
+},
+{
+"n": "232",
+"t": "Ley General para el Fortalecimiento y Armonización Catastral y Registral",
+"f": null,
+"m": "J",
+"nueva": "2026-10-23"
+},
+{
+"n": "233",
+"t": "Ley General para la Atención y Protección a Personas con la Condición del Espectro Autista",
+"f": "2016-05-27",
+"m": "S"
+},
+{
+"n": "234",
+"t": "Ley General para la Detección Oportuna del Cáncer en la Infancia y la Adolescencia",
+"f": null,
+"m": "S"
+},
+{
+"n": "235",
+"t": "Ley General para la Igualdad Sustantiva entre Mujeres y Hombres",
+"f": "2026-01-15",
+"m": "D"
+},
+{
+"n": "236",
+"t": "Ley General para la Inclusión de las Personas con Discapacidad",
+"f": "2024-06-14",
+"m": "D"
+},
+{
+"n": "237",
+"t": "Ley General para la Prevención Social de la Violencia y la Delincuencia",
+"f": "2021-05-04",
+"m": "P"
+},
+{
+"n": "238",
+"t": "Ley General para la Prevención y Gestión Integral de los Residuos",
+"f": "2026-01-19",
+"m": "A"
+},
+{
+"n": "239",
+"t": "Ley General para Prevenir, Investigar y Sancionar la Tortura y Otros Tratos o Penas Crueles, Inhumanos o Degradantes",
+"f": "2022-04-28",
+"m": "P"
+},
+{
+"n": "240",
+"t": "Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión",
+"f": null,
+"m": "P"
+},
+{
+"n": "241",
+"t": "Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos",
+"f": "2025-11-14",
+"m": "P"
+},
+{
+"n": "242",
+"t": "Ley General para Prevenir y Sancionar los Delitos en Materia de Secuestro",
+"f": "2021-05-20",
+"m": "P"
+},
+{
+"n": "243",
+"t": "Ley Monetaria de los Estados Unidos Mexicanos",
+"f": "2026-01-19",
+"m": "B"
+},
+{
+"n": "244",
+"t": "Ley Nacional de Ejecución Penal",
+"f": "2024-04-01",
+"m": "P"
+},
+{
+"n": "245",
+"t": "Ley Nacional de Extinción de Dominio",
+"f": "2025-11-28",
+"m": "P"
+},
+{
+"n": "246",
+"t": "Ley Nacional de Mecanismos Alternativos de Solución de Controversias en Materia Penal",
+"f": "2024-04-01",
+"m": "P"
+},
+{
+"n": "247",
+"t": "Ley Nacional del Registro de Detenciones",
+"f": null,
+"m": "P"
+},
+{
+"n": "248",
+"t": "Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes",
+"f": "2022-12-20",
+"m": "P"
+},
+{
+"n": "249",
+"t": "Ley Nacional para Eliminar Trámites Burocráticos",
+"f": null,
+"m": "G"
+},
+{
+"n": "250",
+"t": "Ley Nacional sobre el Uso de la Fuerza",
+"f": "2024-01-24",
+"m": "P"
+},
+{
+"n": "251",
+"t": "Ley Orgánica de la Administración Pública Federal",
+"f": "2026-05-07",
+"m": "G"
+},
+{
+"n": "252",
+"t": "Ley Orgánica de la Armada de México",
+"f": null,
+"m": "P"
+},
+{
+"n": "253",
+"t": "Ley Orgánica de la Procuraduría de la Defensa del Contribuyente",
+"f": "2022-05-11",
+"m": "F"
+},
+{
+"n": "254",
+"t": "Ley Orgánica de la Procuraduría General de Justicia del Distrito Federal",
+"f": "2012-02-24",
+"m": "P"
+},
+{
+"n": "255",
+"t": "Ley Orgánica de la Universidad Autónoma Agraria Antonio Narro",
+"f": null,
+"m": "K"
+},
+{
+"n": "256",
+"t": "Ley Orgánica de la Universidad Autónoma Metropolitana",
+"f": null,
+"m": "K"
+},
+{
+"n": "257",
+"t": "Ley Orgánica de la Universidad Nacional Autónoma de México",
+"f": null,
+"m": "K"
+},
+{
+"n": "258",
+"t": "Ley Orgánica de los Tribunales Agrarios",
+"f": "1998-01-23",
+"m": "A"
+},
+{
+"n": "259",
+"t": "Ley Orgánica de Nacional Financiera",
+"f": "2014-01-10",
+"m": "B"
+},
+{
+"n": "260",
+"t": "Ley Orgánica de Sociedad Hipotecaria Federal",
+"f": "2024-04-01",
+"m": "B"
+},
+{
+"n": "261",
+"t": "Ley Orgánica del Banco del Bienestar",
+"f": "2019-07-19",
+"m": "B"
+},
+{
+"n": "262",
+"t": "Ley Orgánica del Banco Nacional de Comercio Exterior",
+"f": "2024-04-01",
+"m": "B"
+},
+{
+"n": "263",
+"t": "Ley Orgánica del Banco Nacional de Obras y Servicios Públicos",
+"f": "2024-04-01",
+"m": "B"
+},
+{
+"n": "264",
+"t": "Ley Orgánica del Banco Nacional del Ejército, Fuerza Aérea y Armada",
+"f": "2014-01-10",
+"m": "B"
+},
+{
+"n": "265",
+"t": "Ley Orgánica del Centro Federal de Conciliación y Registro Laboral",
+"f": null,
+"m": "T"
+},
+{
+"n": "266",
+"t": "Ley Orgánica del Congreso General de los Estados Unidos Mexicanos",
+"f": "2025-07-07",
+"m": "G"
+},
+{
+"n": "267",
+"t": "Ley Orgánica del Ejército y Fuerza Aérea Mexicanos",
+"f": "2025-07-16",
+"m": "P"
+},
+{
+"n": "268",
+"t": "Ley Orgánica del Instituto Nacional de Antropología e Historia",
+"f": "2015-12-17",
+"m": "K"
+},
+{
+"n": "269",
+"t": "Ley Orgánica del Instituto Politécnico Nacional",
+"f": null,
+"m": "K"
+},
+{
+"n": "270",
+"t": "Ley Orgánica del Poder Judicial de la Federación",
+"f": "2025-11-28",
+"m": "J"
+},
+{
+"n": "271",
+"t": "Ley Orgánica del Seminario de Cultura Mexicana",
+"f": "2022-05-11",
+"m": "K"
+},
+{
+"n": "272",
+"t": "Ley Orgánica del Tribunal Federal de Justicia Administrativa",
+"f": "2025-10-16",
+"m": "J"
+},
+{
+"n": "273",
+"t": "Ley para Conservar la Neutralidad del País",
+"f": "2018-06-21",
+"m": "P"
+},
+{
+"n": "274",
+"t": "Ley para Determinar el Valor de la Unidad de Medida y Actualización",
+"f": null,
+"m": "F"
+},
+{
+"n": "275",
+"t": "Ley para el Desarrollo de la Competitividad de la Micro, Pequeña y Mediana Empresa",
+"f": "2023-10-20",
+"m": "N"
+},
+{
+"n": "276",
+"t": "Ley para el Diálogo, la Conciliación y la Paz Digna en Chiapas",
+"f": null,
+"m": "D"
+},
+{
+"n": "277",
+"t": "Ley para el Fomento de la Inversión en Infraestructura Estratégica para el Desarrollo con Bienestar",
+"f": null,
+"m": "R",
+"nueva": "2026-04-09"
+},
+{
+"n": "278",
+"t": "Ley para el Uso y Protección de la Denominación y del Emblema de la Cruz Roja",
+"f": null,
+"m": "S"
+},
+{
+"n": "279",
+"t": "Ley para Impulsar el Incremento Sostenido de la Productividad y la Competitividad de la Economía Nacional",
+"f": "2024-04-17",
+"m": "N"
+},
+{
+"n": "280",
+"t": "Ley para la Comprobación, Ajuste y Cómputo de Servicios de la Armada de México",
+"f": "2009-06-12",
+"m": "P"
+},
+{
+"n": "281",
+"t": "Ley para la Comprobación, Ajuste y Cómputo de Servicios en el Ejército y Fuerza Aérea Mexicanos",
+"f": "2024-05-03",
+"m": "P"
+},
+{
+"n": "282",
+"t": "Ley para la Protección de Personas Defensoras de Derechos Humanos y Periodistas",
+"f": "2022-04-28",
+"m": "D"
+},
+{
+"n": "283",
+"t": "Ley para la Transparencia, Prevención y Combate de Prácticas Indebidas en Materia de Contratación de Publicidad",
+"f": "2023-12-22",
+"m": "N",
+"s": "Sentencia de la Suprema Corte"
+},
+{
+"n": "284",
+"t": "Ley para la Transparencia y Ordenamiento de los Servicios Financieros",
+"f": "2025-11-14",
+"m": "B"
+},
+{
+"n": "285",
+"t": "Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo",
+"f": "2025-11-14",
+"m": "B"
+},
+{
+"n": "286",
+"t": "Ley para Regular las Agrupaciones Financieras",
+"f": "2025-11-14",
+"m": "B"
+},
+{
+"n": "287",
+"t": "Ley para Regular las Instituciones de Tecnología Financiera",
+"f": "2025-11-14",
+"m": "B"
+},
+{
+"n": "288",
+"t": "Ley para Regular las Sociedades de Información Crediticia",
+"f": "2024-01-24",
+"m": "B"
+},
+{
+"n": "289",
+"t": "Ley que Aprueba la Adhesión de México al Convenio Constitutivo del Banco de Desarrollo del Caribe y su Ejecución",
+"f": "2014-12-29",
+"m": "B"
+},
+{
+"n": "290",
+"t": "Ley que Crea el Fondo de Garantía y Fomento para la Agricultura, Ganadería y Avicultura",
+"f": "2012-04-09",
+"m": "A"
+},
+{
+"n": "291",
+"t": "Ley que Crea el Instituto Nacional de Bellas Artes y Literatura",
+"f": "2015-12-17",
+"m": "K"
+},
+{
+"n": "292",
+"t": "Ley que Crea la Agencia Espacial Mexicana",
+"f": null,
+"m": "K"
+},
+{
+"n": "293",
+"t": "Ley que Crea la Universidad Autónoma Chapingo",
+"f": "1977-12-30",
+"m": "K"
+},
+{
+"n": "294",
+"t": "Ley que Crea la Universidad del Ejército y Fuerza Aérea",
+"f": null,
+"m": "K"
+},
+{
+"n": "295",
+"t": "Ley que Declara Reservas Mineras Nacionales los Yacimientos de Uranio, Torio y las demás Substancias de las cuales se Obtengan Isótopos Hendibles que puedan Producir Energía Nuclear",
+"f": "1972-01-12",
+"m": "R"
+},
+{
+"n": "296",
+"t": "Ley que Establece Bases para la Ejecución en México, por el Poder Ejecutivo Federal, del Convenio Constitutivo de la Asociación Internacional de Fomento",
+"f": "2025-06-06",
+"m": "B"
+},
+{
+"n": "297",
+"t": "Ley que Establece Bases para la Ejecución en México, por el Poder Ejecutivo Federal, del Convenio Constitutivo del Banco Interamericano de Desarrollo",
+"f": "2014-12-29",
+"m": "B"
+},
+{
+"n": "298",
+"t": "Ley Reglamentaria de la Fracción V del Artículo 76 de la Constitución",
+"f": null,
+"m": "G"
+},
+{
+"n": "299",
+"t": "Ley Reglamentaria de la Fracción VI del Artículo 76 de la Constitución",
+"f": "2025-11-14",
+"m": "G"
+},
+{
+"n": "300",
+"t": "Ley Reglamentaria de la Fracción XIII Bis del Apartado B del Artículo 123 de la Constitución",
+"f": "2025-11-14",
+"m": "T"
+},
+{
+"n": "301",
+"t": "Ley Reglamentaria de la Fracción XVIII del Artículo 73 Constitucional, en lo que se Refiere a la Facultad del Congreso para Dictar Reglas para Determinar el Valor Relativo de la Moneda Extranjera",
+"f": null,
+"m": "B"
+},
+{
+"n": "302",
+"t": "Ley Reglamentaria de las Fracciones I y II del Artículo 105 de la Constitución",
+"f": "2025-11-14",
+"m": "J"
+},
+{
+"n": "303",
+"t": "Ley Reglamentaria del Artículo 27 Constitucional en Materia Nuclear",
+"f": "2012-04-09",
+"m": "R"
+},
+{
+"n": "304",
+"t": "Ley Reglamentaria del Artículo 3o. de la Constitución, en materia de Mejora Continua de la Educación",
+"f": null,
+"m": "K"
+},
+{
+"n": "305",
+"t": "Ley Reglamentaria del Artículo 5o. Constitucional, relativo al ejercicio de las profesiones en la Ciudad de México",
+"f": "2018-01-19",
+"m": "T"
+},
+{
+"n": "306",
+"t": "Ley Reglamentaria del Artículo 6o., párrafo primero, de la Constitución, en materia del Derecho de Réplica",
+"f": "2025-11-14",
+"m": "D"
+},
+{
+"n": "307",
+"t": "Ley Reglamentaria del Servicio Ferroviario",
+"f": "2025-11-14",
+"m": "R"
+},
+{
+"n": "308",
+"t": "Ley sobre Cámaras Agrícolas, que en lo sucesivo se denominarán Asociaciones Agrícolas",
+"f": "2012-04-09",
+"m": "A"
+},
+{
+"n": "309",
+"t": "Ley sobre el Contrato de Seguro",
+"f": "2013-04-04",
+"m": "B",
+"prensa": "2026-12-23",
+"aviso": "Reformada también el 23 de diciembre de 2026, según la prensa. El índice oficial aún no lo muestra."
+},
+{
+"n": "310",
+"t": "Ley sobre el Escudo, la Bandera y el Himno Nacionales",
+"f": "2025-07-21",
+"m": "G"
+},
+{
+"n": "311",
+"t": "Ley sobre la Aprobación de Tratados Internacionales en Materia Económica",
+"f": null,
+"m": "G"
+},
+{
+"n": "312",
+"t": "Ley sobre la Celebración de Tratados",
+"f": "2025-11-14",
+"m": "G"
+},
+{
+"n": "313",
+"t": "Ley sobre Refugiados, Protección Complementaria y Asilo Político",
+"f": "2022-02-18",
+"m": "D"
+},
+{
+"n": "314",
+"t": "Ordenanza General de la Armada",
+"f": "2000-10-19",
+"m": "P"
+},
+{
+"n": "315",
+"t": "Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2027",
+"f": null,
+"m": "F",
+"nueva": "2026-11-27"
+},
+{
+"n": "315A",
+"t": "Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2026",
+"f": "2026-11-27",
+"m": "F",
+"aviso": "Corresponde al ejercicio 2026."
+},
+{
+"n": "316",
+"t": "Reglamento de la Cámara de Diputados",
+"f": "2025-05-07",
+"m": "G"
+},
+{
+"n": "317",
+"t": "Reglamento del Senado de la República",
+"f": "2024-12-06",
+"m": "G"
+},
+{
+"n": "318",
+"t": "Reglamento para el Gobierno Interior del Congreso General de los Estados Unidos Mexicanos",
+"f": "2010-12-24",
+"m": "G"
+}
+]
+}
