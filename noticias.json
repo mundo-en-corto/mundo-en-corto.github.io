@@ -1,13 +1,894 @@
 {
- "actualizado": "2026-12-28",
- "portada": "eu-ataca-cuba",
+ "actualizado": "2026-12-29",
+ "portada": "cuba-onu",
  "noticias": [
+  {
+   "id": "cuba-onu",
+   "cat": "america",
+   "fecha": "2026-12-29",
+   "hora": "6:00 a. m.",
+   "enDesarrollo": true,
+   "titulo": "La ONU se reúne de urgencia por el ataque de Estados Unidos a Cuba",
+   "resumen": "El Consejo de Seguridad está convocado hoy a las 9:00 a. m., hora de Ciudad de México. Trump no descarta otro ataque, La Habana dice que no cederá y México se ofrece como mediador.",
+   "dato": "9:00 a. m.",
+   "datoTexto": "es la hora de la reunión de la ONU, en tiempo de Ciudad de México",
+   "fuente": "La Razón",
+   "url": "https://www.razon.com.mx/mundo/2026/12/29/trump-justifica-ataque-en-cuba-mayoria-condena-y-pide-frenar-ofensiva/",
+   "fuentes": [
+    [
+     "AFP, en Arab News",
+     "https://www.arabnews.pk/world/un-security-council-to-hold-emergency-meeting-on-cuba-on-tuesday-at-1500-gmt-russian-mission-3011326"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
+    ],
+    [
+     "Filo.news",
+     "https://www.filo.news/noticia/2026/12/29/el-consejo-de-seguridad-de-la-onu-se-reune-de-emergencia-por-el-ataque-de-ee-uu-a-cuba"
+    ],
+    [
+     "14ymedio",
+     "https://www.14ymedio.com/cuba/evacuacion-embajada-ee-uu-cuba_1_1135092.html"
+    ],
+    [
+     "Prensa Libre",
+     "https://www.prensalibre.com/internacional/en-vivo-ataque-de-ee-uu-contra-cuba-trump-afirma-que-ofensiva-es-para-eliminar-programa-de-drones-y-misiles-ofensivos-breaking/"
+    ]
+   ],
+   "cuerpo": [
+    "El Consejo de Seguridad de la ONU tiene prevista para este martes una reunión de emergencia sobre el bombardeo estadounidense en La Habana. La pidieron Cuba, Rusia y China, y Francia apoyó la convocatoria.",
+    "## Qué llega a la mesa",
+    "El secretario general, António Guterres, sostiene que el ataque violó el derecho internacional y llamó a bajar la tensión. Es la tercera sesión urgente del año por acciones militares de Estados Unidos, después de las de Venezuela, en enero, e Irán, en febrero.",
+    "## Qué dice Washington",
+    "Donald Trump asegura que se destruyeron instalaciones donde se fabricaban drones y misiles. Reconoció que no había señales de un ataque inminente contra su país. Dijo que está preparado para «ir hasta el final» y que no se pone plazos.",
+    "Según fuentes citadas por ABC News, su gobierno admitió ante legisladores que Cuba no planeaba un ataque inmediato, pero defendió el bombardeo como una medida preventiva.",
+    "## Qué dice La Habana",
+    "El presidente Miguel Díaz-Canel niega que su país tenga o desarrolle armas ofensivas contra Estados Unidos y afirma que no habrá rendición. El reporte oficial cubano se mantiene en una persona herida.",
+    "Cuba rompió relaciones diplomáticas el lunes y ordenó la salida del personal estadounidense. La evacuación de la embajada podría tardar entre tres y cuatro días, según Fox News.",
+    "## La posición de México",
+    "La presidenta Claudia Sheinbaum habló por teléfono con Guterres y con Díaz-Canel, respaldó la reunión y ofreció los buenos oficios de México. Ninguno de los dos gobiernos ha pedido formalmente esa mediación.",
+    "## Un mundo dividido",
+    "China, Rusia, Francia, Brasil, España, Alemania e Italia condenaron o cuestionaron el ataque. Argentina y Colombia lo respaldaron.",
+    "En Estados Unidos, los demócratas quieren limitar por ley el uso de la fuerza cuando se instale el nuevo Congreso, la próxima semana. El senador Chris Coons pidió que el secretario de Estado, Marco Rubio, comparezca el 27 de enero.",
+    "## Vuelos",
+    "American Airlines suspendió sus vuelos a Cuba hasta el 1 de enero. Aeroméxico y Viva también cancelaron los suyos. Quien tenga un viaje debe confirmar con su aerolínea.",
+    "Esta nota se escribió antes de la reunión, y la situación puede cambiar durante el día."
+   ],
+   "imagen": "onu",
+   "para": [
+    "periodismo",
+    "internacional",
+    "seguridad",
+    "turismo"
+   ]
+  },
+  {
+   "id": "trump-sheinbaum-cuba",
+   "cat": "mexico",
+   "fecha": "2026-12-29",
+   "titulo": "Trump le pide a Sheinbaum que se ocupe «de sus propios asuntos»",
+   "resumen": "Fue su respuesta al rechazo de México al ataque contra Cuba. También anunció acciones por tierra contra el narcotráfico, sin decir dónde ni cómo.",
+   "dato": "8",
+   "datoTexto": "países han sido blanco de operaciones militares ordenadas por Trump desde enero de 2025, según La Razón",
+   "fuente": "La Razón",
+   "url": "https://www.razon.com.mx/mexico/2026/12/29/revira-trump-que-se-ocupe-de-sus-asuntos/",
+   "fuentes": [
+    [
+     "La Razón, sobre la respuesta de México",
+     "https://www.razon.com.mx/mexico/2026/12/29/sheinbaum-respalda-convocar-a-consejo-de-la-onu/"
+    ]
+   ],
+   "cuerpo": [
+    "Donald Trump contestó a las críticas de Claudia Sheinbaum por el bombardeo en La Habana. La llamó amiga, pero dijo que debería atender sus propios asuntos y afirmó que México está «totalmente controlado por los cárteles».",
+    "## El anuncio sobre el narcotráfico",
+    "Trump dijo que la entrada de drogas por mar a Estados Unidos cayó 97% y que ahora empezarán las acciones por tierra. No presentó datos que respalden la cifra ni explicó las medidas. Tampoco respondió de forma concreta si contempla operar en territorio mexicano.",
+    "## La postura de México",
+    "Sheinbaum había pedido respeto a la soberanía de Cuba y una solución pacífica. Dijo que México no tiene información que apunte a una intervención militar estadounidense en el país.",
+    "Los 24 gobernadores de Morena respaldaron su posición en un comunicado conjunto. La UNAM también rechazó la incursión.",
+    "## Aviso por protestas",
+    "El Departamento de Estado advirtió de posibles manifestaciones cerca de su embajada en Ciudad de México y de los consulados en Guadalajara y Monterrey."
+   ],
+   "imagen": "casablanca",
+   "para": [
+    "periodismo",
+    "internacional",
+    "seguridad",
+    "gobierno"
+   ]
+  },
+  {
+   "id": "clima-29-diciembre",
+   "cat": "mexico",
+   "fecha": "2026-12-29",
+   "titulo": "Hasta 15 grados bajo cero en el norte y viento muy fuerte en el Istmo",
+   "resumen": "El pronóstico de este martes prevé heladas en las sierras de más de 15 estados, lluvias fuertes en el sureste y calor de hasta 40 grados en la costa del Pacífico.",
+   "dato": "−15 °C",
+   "datoTexto": "es la mínima prevista en las sierras de Chihuahua y Durango",
+   "fuente": "Enfoque Noticias",
+   "url": "https://enfoquenoticias.com.mx/noticias/clima-en-mexico-hoy-29-de-diciembre-2026-frio-lluvias-heladas",
+   "fuentes": [
+    [
+     "UnoTV",
+     "https://www.unotv.com/clima/pronostico-clima-mexico-29-diciembre/"
+    ]
+   ],
+   "cuerpo": [
+    "El Servicio Meteorológico Nacional prevé para hoy un país con contrastes: frío intenso en el norte y el centro, lluvias en el sureste y calor en la costa del Pacífico.",
+    "## Frío",
+    "Las sierras de Chihuahua y Durango pueden bajar a entre −15 y −10 grados. En las zonas altas del centro, como el Estado de México, Hidalgo, Tlaxcala y Puebla, se esperan entre −5 y 0 grados con heladas.",
+    "## Viento",
+    "En el Istmo y el golfo de Tehuantepec habrá rachas de 80 a 100 kilómetros por hora. En Sonora, Chihuahua y Coahuila serán de 50 a 70, con posibles tolvaneras.",
+    "## Lluvia y calor",
+    "Se esperan lluvias fuertes en Veracruz, Oaxaca, Tabasco y Chiapas. En Jalisco, Colima, Michoacán, Guerrero y las costas de Oaxaca y Chiapas, la temperatura puede llegar a entre 35 y 40 grados.",
+    "## Recomendaciones",
+    "Conviene abrigarse temprano y por la noche, cuidar a niñas, niños y personas mayores, manejar con precaución si hay niebla y no cruzar calles inundadas. El pronóstico puede cambiar durante el día."
+   ],
+   "para": [
+    "campo",
+    "transporte",
+    "turismo",
+    "construccion"
+   ]
+  },
+  {
+   "id": "ucrania-tregua",
+   "cat": "mundo",
+   "fecha": "2026-12-28",
+   "titulo": "Ucrania teme otro gran ataque ruso antes de la tregua de Año Nuevo",
+   "resumen": "Los bombardeos del lunes dejaron cuatro muertos y cortes de luz en Kiev. La segunda pausa en los combates está prevista del 31 de diciembre al 2 de enero.",
+   "dato": "4",
+   "datoTexto": "personas murieron en los ataques rusos reportados el lunes",
+   "fuente": "AP, en PBS",
+   "url": "https://www.pbs.org/newshour/world/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-ahead-of-2nd-planned-ceasefire",
+   "fuentes": [
+    [
+     "Reuters, en FMT",
+     "https://www.freemalaysiatoday.com/category/world/2026/12/29/zelensky-says-russia-gearing-up-for-new-attacks-on-infrastructure"
+    ]
+   ],
+   "cuerpo": [
+    "Rusia volvió a golpear Ucrania entre una tregua y otra. Tres personas murieron en una vivienda de Zaporiyia y una más en un ataque contra infraestructura de transporte en la región de Zhytómir, según autoridades ucranianas.",
+    "## Lo que teme Kiev",
+    "El presidente Volodímir Zelenski dijo que la inteligencia de su país ve preparativos para un nuevo ataque masivo contra instalaciones de energía y agua. El Estado Mayor calcula que podría incluir hasta 70 misiles.",
+    "También denunció retrasos en la entrega de misiles de defensa aérea prometidos por Estados Unidos.",
+    "## Tres pausas en los combates",
+    "La primera tregua, de 48 horas, fue en Navidad, y ambos bandos se acusaron de violarla. Siguen la de Año Nuevo, del 31 de diciembre al 2 de enero, y la de la Navidad ortodoxa, del 6 al 8 de enero.",
+    "## Del otro lado",
+    "Rusia informó que derribó 198 drones ucranianos en una noche. Autoridades locales reportaron nueve heridos en Rostov del Don y Nevinnomyssk.",
+    "## El incidente en Finlandia",
+    "Vladímir Putin llamó al presidente finlandés, Alexander Stubb, y atribuyó a una falla técnica la entrada de un misil ruso en su espacio aéreo. Cazas finlandeses lo derribaron sobre un bosque. Finlandia pertenece a la OTAN desde 2023."
+   ],
+   "para": [
+    "internacional",
+    "seguridad",
+    "periodismo"
+   ]
+  },
+  {
+   "id": "iva-frontera-2027",
+   "cat": "contabilidad",
+   "fecha": "2026-12-28",
+   "titulo": "El IVA de 8% en las fronteras norte y sur sigue durante todo 2027",
+   "resumen": "El Diario Oficial publicó la prórroga. También continúan el descuento en el Impuesto sobre la Renta y los apoyos a los combustibles.",
+   "dato": "8%",
+   "datoTexto": "de IVA en las regiones fronterizas, la mitad de la tasa general",
+   "fuente": "Expansión",
+   "url": "https://expansion.mx/economia/2026/12/28/iva-8-frontera-sur-norte-2027-decreto-dof",
+   "fuentes": [
+    [
+     "Diario Oficial, índice del 28 de diciembre",
+     "https://dof.gob.mx/index.php?year=2026&month=12&day=28"
+    ]
+   ],
+   "cuerpo": [
+    "Los estímulos fiscales de las fronteras norte y sur seguirán vigentes hasta el 31 de diciembre de 2027. El decreto salió en la edición vespertina del Diario Oficial del 28 de diciembre.",
+    "## Qué se mantiene",
+    "IVA: tasa de 8%, frente al 16% del resto del país.",
+    "Impuesto sobre la Renta: quienes cumplen las condiciones pagan solo dos terceras partes. Aplica a quienes obtienen sus ingresos exclusivamente en esas regiones.",
+    "Combustibles: sigue el beneficio en el IEPS para importadores y vendedores de la frontera norte, y para la venta en municipios que colindan con Guatemala.",
+    "El estímulo existe en el norte desde 2019 y en el sur desde 2021.",
+    "## Cambian los polos de desarrollo",
+    "El mismo paquete reorganiza los incentivos para los polos industriales. Deroga artículos fiscales de los decretos del Plan México, del Istmo de Tehuantepec y de los polos de Progreso y Mérida. Las nuevas reglas deberán publicarse a más tardar el 31 de enero de 2027.",
+    "## Otros decretos del mismo día",
+    "La lista de esa edición incluye además decretos sobre el subsidio para el empleo, la canasta básica, los trabajadores eventuales del campo, los polos de economía circular y la zona libre de Chetumal. Solo pudimos consultar sus títulos, no sus montos."
+   ],
+   "etapa": 3,
+   "leyes": [
+    "113",
+    "115"
+   ],
+   "ficha": [
+    [
+     "Publicación",
+     "28 de diciembre de 2026, edición vespertina"
+    ],
+    [
+     "Vigencia",
+     "Hasta el 31 de diciembre de 2027"
+    ],
+    [
+     "A quién afecta",
+     "Personas y empresas con ingresos exclusivos de las regiones fronterizas"
+    ]
+   ],
+   "para": [
+    "contabilidad",
+    "administracion",
+    "negocio-propio",
+    "comercio",
+    "comercio-exterior",
+    "economia",
+    "campo"
+   ]
+  },
+  {
+   "id": "dof-reglas-2027",
+   "cat": "reformas",
+   "fecha": "2026-12-29",
+   "titulo": "Salen las reglas de 2027 para becas, comercio exterior y trabajo en plataformas",
+   "resumen": "La edición de hoy del Diario Oficial incluye documentos que tocan a estudiantes, docentes, importadores, repartidores, enfermería y vivienda del Fovissste.",
+   "dato": "6",
+   "datoTexto": "programas de la SEP ya tienen reglas de operación para 2027",
+   "fuente": "Diario Oficial de la Federación",
+   "url": "https://dof.gob.mx/",
+   "fuentes": [
+    [
+     "Diario Oficial, índice del 28 de diciembre",
+     "https://dof.gob.mx/index.php?year=2026&month=12&day=28"
+    ]
+   ],
+   "cuerpo": [
+    "El Diario Oficial del 29 de diciembre reúne varias reglas que se usarán el próximo año. Esta nota se basa en el índice de la edición: no pudimos leer el texto completo de cada documento, así que aquí no damos montos ni requisitos.",
+    "## Educación",
+    "La SEP publicó las reglas de operación 2027 de la beca Rita Cetina, para educación básica; la beca Benito Juárez, para educación media superior; Jóvenes Escribiendo el Futuro; el programa de desarrollo profesional docente; el de cultura física y deporte, y el PAPPEMS.",
+    "## Comercio exterior",
+    "Hacienda publicó las Reglas Generales de Comercio Exterior para 2027 y sus anexos 13 y 22. La Secretaría de Economía modificó además sus propias reglas de comercio exterior y los formatos de sus trámites.",
+    "## Trabajo y salud",
+    "La Secretaría del Trabajo cambió una disposición sobre cómo se calcula el ingreso neto de quienes trabajan en plataformas digitales.",
+    "La Secretaría de Salud modificó un anexo de los lineamientos para que recete medicamentos el personal licenciado en enfermería y los pasantes en servicio social.",
+    "## Vivienda, energía y cine",
+    "El ISSSTE aprobó criterios de diseño para la vivienda del Fovissste. La Secretaría de Energía modificó artículos transitorios de la norma sobre medidores de electricidad. La Secretaría de Cultura publicó los lineamientos del programa de fomento al cine mexicano.",
+    "## Lo que todavía falta",
+    "La Miscelánea Fiscal 2027 no aparece en las ediciones del 28 de diciembre ni en la de esta mañana."
+   ],
+   "etapa": 3,
+   "ficha": [
+    [
+     "Publicación",
+     "29 de diciembre de 2026, edición matutina"
+    ],
+    [
+     "En vigor",
+     "Depende de cada documento; por confirmar"
+    ],
+    [
+     "A quién afecta",
+     "Estudiantes, docentes, importadores, trabajadores de plataformas, enfermería y constructoras de vivienda"
+    ]
+   ],
+   "para": [
+    "derecho",
+    "contabilidad",
+    "comercio-exterior",
+    "docencia",
+    "estudiantes",
+    "enfermeria",
+    "arquitectura",
+    "construccion",
+    "electronica",
+    "transporte",
+    "cine-musica",
+    "deporte"
+   ]
+  },
+  {
+   "id": "identificacion-ganado",
+   "cat": "congreso",
+   "fecha": "2026-12-27",
+   "titulo": "Una iniciativa haría obligatorio identificar cada cabeza de ganado",
+   "resumen": "La propuesta busca contener el gusano barrenador. Sin dispositivo oficial no habría permiso para mover, vender o exportar el animal. Sigue en comisiones del Senado.",
+   "dato": "1,238",
+   "datoTexto": "casos activos de gusano barrenador había en México al 23 de diciembre",
+   "fuente": "Infobae México",
+   "url": "https://www.infobae.com/mexico/2026/12/27/senado-propone-reformas-para-combatir-el-gusano-barrenador-y-reforzar-la-vigilancia-del-ganado-en-mexico/",
+   "fuentes": [
+    [
+     "Infobae México, sobre los casos",
+     "https://www.infobae.com/mexico/2026/12/25/gobierno-de-sheinbaum-sigue-librando-la-batalla-contra-el-gusano-barrenador-pero-chiapas-continua-a-la-cabeza-de-los-casos-activos/"
+    ]
+   ],
+   "cuerpo": [
+    "El senador de Morena José Sabino Herrera Dagdug propuso cambiar la Ley Federal de Sanidad Animal para que cada bovino tenga una identificación individual. La Secretaría de Agricultura podría extender la obligación a otras especies.",
+    "## Qué tendría que hacer el productor",
+    "Registrar al animal en sus primeros 12 meses de vida o antes de su primer traslado.",
+    "Colocarle un dispositivo oficial para moverlo, venderlo, exportarlo o llevarlo al rastro. Sin él no se expediría el certificado zoosanitario.",
+    "Reportar nacimientos, compras, muertes, sacrificios y cambios de dueño en un máximo de 30 días naturales.",
+    "La información quedaría en un banco central a cargo de la Secretaría de Agricultura.",
+    "## Por qué ahora",
+    "Estados Unidos ha cerrado de forma intermitente la entrada de ganado mexicano desde noviembre de 2024. Según el senador, en ese tiempo se dejaron de exportar 1.56 millones de cabezas.",
+    "Los envíos ya se reactivaron en parte. Sonora ha exportado más de 93 mil cabezas desde agosto y reabrió el cruce de Nogales el 1 de diciembre.",
+    "## Dónde están los casos",
+    "Chiapas tiene 120 de los 1,238 casos activos. Los bovinos suman 527, y perros y gatos, 469, por lo que el problema también llega a las clínicas de mascotas.",
+    "## En qué va",
+    "La iniciativa se publicó en la Gaceta del Senado el 10 de diciembre. La revisan las comisiones de Ganadería y de Estudios Legislativos, y aún no se vota."
+   ],
+   "etapa": 1,
+   "leyes": [
+    "165"
+   ],
+   "ficha": [
+    [
+     "Ley que cambiaría",
+     "Federal de Sanidad Animal"
+    ],
+    [
+     "Publicación en la Gaceta",
+     "10 de diciembre de 2026"
+    ],
+    [
+     "Dónde está",
+     "Comisiones del Senado"
+    ],
+    [
+     "A quién afectaría",
+     "Ganaderos, transportistas, rastros, veterinarios y exportadores"
+    ]
+   ],
+   "grafica": {
+    "titulo": "Casos activos por estado, 23 de diciembre",
+    "unidad": "",
+    "datos": [
+     [
+      "Chiapas",
+      120
+     ],
+     [
+      "Michoacán",
+      94
+     ],
+     [
+      "Sinaloa",
+      88
+     ],
+     [
+      "Oaxaca",
+      80
+     ],
+     [
+      "Nuevo León",
+      78
+     ]
+    ]
+   },
+   "para": [
+    "veterinaria",
+    "campo",
+    "derecho",
+    "comercio-exterior",
+    "biologia",
+    "gobierno"
+   ]
+  },
+  {
+   "id": "eco-monumento",
+   "cat": "cultura",
+   "fecha": "2026-12-28",
+   "titulo": "El Museo El Eco ya es Monumento Artístico",
+   "resumen": "El decreto salió en el Diario Oficial. El edificio de Mathias Goeritz en la colonia San Rafael nació de su idea de una «arquitectura emocional».",
+   "dato": "2004",
+   "datoTexto": "es el año en que la UNAM compró el edificio, que estaba en desuso",
+   "fuente": "Diario Oficial de la Federación",
+   "url": "https://dof.gob.mx/index.php?year=2026&month=12&day=28",
+   "fuentes": [
+    [
+     "Gaceta UNAM",
+     "https://www.gaceta.unam.mx/avanza-el-proceso-para-declarar-al-museo-experimental-el-eco-como-monumento-artistico-nacional/"
+    ],
+    [
+     "La Jornada",
+     "https://www.jornada.com.mx/2026/07/21/cultura/a04n2cul"
+    ]
+   ],
+   "cuerpo": [
+    "El Museo Experimental El Eco, en Ciudad de México, recibió la declaratoria de Monumento Artístico. El documento aparece en la edición vespertina del Diario Oficial del 28 de diciembre.",
+    "## Por qué importa el edificio",
+    "Mathias Goeritz lo diseñó por invitación del promotor cultural Daniel Mont. Lo concibió a partir de su Manifiesto de Arquitectura Emocional. Entre sus elementos originales están el pasillo de acceso, la estela amarilla del patio y el bar.",
+    "En sus primeros años hubo ahí obras de Henry Moore y Carlos Mérida, además de danza y música.",
+    "## De cabaret a museo universitario",
+    "Tras la muerte de Mont, el lugar fue restaurante, cabaret y teatro. La UNAM lo compró en 2004, recuperó su forma y sus colores, y lo reabrió el 7 de septiembre de 2005. Está en James Sullivan 43.",
+    "## Qué cambia",
+    "La declaratoria da al inmueble protección legal contra alteraciones o destrucción, según explicó La Jornada durante el trámite, que empezó en 2025.",
+    "En la misma edición se publicaron la declaratoria de un espacio escultórico monumental y la de una zona de monumentos históricos en Cadereyta de Montes, Querétaro. De los tres decretos solo pudimos consultar el índice."
+   ],
+   "dibujo": "arquitectura",
+   "leyes": [
+    "183"
+   ],
+   "para": [
+    "arquitectura",
+    "construccion",
+    "diseno",
+    "turismo",
+    "docencia"
+   ]
+  },
+  {
+   "id": "avengers-taquilla",
+   "cat": "cultura",
+   "fecha": "2026-12-28",
+   "titulo": "La nueva Avengers gana la Navidad y llega a 1,500 millones de dólares",
+   "resumen": "«Avengers: Doomsday» recaudó 118 millones en Norteamérica durante el fin de semana. Fue la segunda mejor Navidad en la historia de la taquilla de esa región.",
+   "dato": "1,500 mdd",
+   "datoTexto": "lleva recaudados «Avengers: Doomsday» en todo el mundo",
+   "fuente": "Forbes Colombia",
+   "url": "https://forbes.co/2026/12/28/forbes-life/avengers-doomsday-lidera-taquilla-navidena-con-us118-millones/",
+   "cuerpo": [
+    "«Avengers: Doomsday» repitió en el primer lugar de la taquilla de Norteamérica con 118 millones de dólares. Una semana antes había debutado con 365 millones, el mayor estreno registrado para el fin de semana previo a Navidad.",
+    "## Las demás",
+    "«Jumanji: Open World» quedó en segundo lugar, con 56 millones. «Dune: Part Three» sumó 39.3 millones y ya lleva 348.8 millones en el mundo.",
+    "«Werwulf», una película de terror para adultos de Robert Eggers, entró en cuarto lugar con 20 millones.",
+    "## Un buen año para las salas",
+    "El fin de semana reunió 280 millones de dólares. Solo lo supera la Navidad de 2015, con 296.7 millones, cuando se exhibía «Star Wars: The Force Awakens».",
+    "La taquilla de Norteamérica suma cerca de 10 mil millones en 2026, su mejor cifra desde 2019. Todavía está por debajo de los más de 11 mil millones habituales antes de la pandemia."
+   ],
+   "grafica": {
+    "titulo": "Taquilla del fin de semana en Norteamérica",
+    "unidad": " mdd",
+    "datos": [
+     [
+      "Avengers: Doomsday",
+      118
+     ],
+     [
+      "Jumanji: Open World",
+      56
+     ],
+     [
+      "Dune: Part Three",
+      39.3
+     ],
+     [
+      "Werwulf",
+      20
+     ],
+     [
+      "Angry Birds 3",
+      9.6
+     ]
+    ]
+   },
+   "para": [
+    "cine-musica",
+    "mercadotecnia",
+    "periodismo"
+   ]
+  },
+  {
+   "id": "depresion-post-juego",
+   "cat": "videojuegos",
+   "fecha": "2026-12-28",
+   "titulo": "El vacío al terminar un videojuego existe, y ya lo estudian psicólogos",
+   "resumen": "Una investigación de la universidad SWPS, de Polonia, analizó qué sienten los jugadores tras acabar una historia larga. Muchos lo comentan ahora por GTA 6.",
+   "dato": "4",
+   "datoTexto": "aspectos evaluó el estudio, entre ellos un final angustioso y las ganas de volver a jugar",
+   "fuente": "Vida Extra",
+   "url": "https://www.vidaextra.com/accion/psicologia-depresion-post-juego-real-muchisimos-jugadores-gta-6-se-ven-afectados-actualmente-ella",
+   "cuerpo": [
+    "Terminar un juego al que se dedicaron decenas de horas puede dejar tristeza, aburrimiento o sensación de vacío. Entre jugadores se le llama «depresión post-juego», y vuelve a ser tema por quienes ya acabaron GTA 6.",
+    "## Qué midió el estudio",
+    "El trabajo de la universidad SWPS agrupó las respuestas en cuatro aspectos: la reflexión que deja el juego, lo angustioso del final, el deseo de volver a jugar y la falta de interés.",
+    "Quienes puntuaron más alto también mostraban más tristeza al llegar a los créditos, o síntomas depresivos y problemas emocionales más intensos. El efecto fue mayor en los juegos de rol, donde se crean lazos con los personajes.",
+    "## Lo que no demuestra",
+    "El nombre es popular, no un diagnóstico. El artículo consultado no indica que el estudio se hiciera con GTA 6 ni dice cuántas personas participaron. El caso de ese juego se apoya en comentarios de usuarios en internet.",
+    "Que dos cosas aparezcan juntas tampoco significa que una cause la otra: el juego no necesariamente provoca los síntomas."
+   ],
+   "imagen": "videojuegos",
+   "para": [
+    "videojuegos",
+    "psicologia",
+    "diseno"
+   ]
+  },
+  {
+   "id": "cristiano-992",
+   "cat": "deportes",
+   "fecha": "2026-12-29",
+   "titulo": "Cristiano Ronaldo está a ocho goles de los mil",
+   "resumen": "El portugués, de 41 años, suma 992 goles oficiales. Dice que llegar a 1,000 sería uno de los trofeos más importantes de su carrera.",
+   "dato": "992",
+   "datoTexto": "goles oficiales lleva Cristiano Ronaldo",
+   "fuente": "La Razón",
+   "url": "https://www.razon.com.mx/deportes/2026/12/29/llegar-a-los-1000-goles-seria-mi-trofeo-mas-importante-cristiano-ronaldo/",
+   "cuerpo": [
+    "A Cristiano Ronaldo le faltan ocho goles para alcanzar los 1,000 en partidos oficiales. Aseguró que esa marca valdría para él más que su primera Champions League o su primer Balón de Oro.",
+    "## Su año",
+    "El delantero de Al-Nassr anotó 35 goles en 2026. El más reciente fue de penal, en la victoria por 3-1 sobre Al-Ahli en la final de la Supercopa de Arabia Saudita.",
+    "## El premio",
+    "En los Globe Soccer Awards de Dubái lo reconocieron como el mejor jugador de todos los tiempos. El trofeo es un balón con 992 diamantes, uno por gol. El premio al mejor jugador del año fue para Kylian Mbappé.",
+    "## Cuándo vuelve a jugar",
+    "Al-Nassr recibe a Al-Hilal el viernes 1 de enero, en la jornada 17 de la liga saudí."
+   ],
+   "para": [
+    "deporte",
+    "periodismo"
+   ]
+  },
+  {
+   "id": "fichajes-clausura-2027",
+   "cat": "deportes",
+   "fecha": "2026-12-28",
+   "titulo": "Araujo a Monterrey y nuevos técnicos en Tigres y Toluca: así va el mercado de la Liga MX",
+   "resumen": "El Clausura 2027 está por empezar. Tiago Nunes dirigirá a Tigres y Diego Alonso, a Toluca. Chivas todavía no anuncia refuerzos.",
+   "dato": "2",
+   "datoTexto": "equipos estrenan director técnico: Tigres y Toluca",
+   "fuente": "Claro Sports",
+   "url": "https://www.clarosports.com/futbol/futbol-de-estufa/futbol-de-estufa-rumbo-al-clausura-2027-fichajes-bajas-y-rumores-de-liga-mx-del-28-de-diciembre-al-3-de-enero/",
+   "fuentes": [
+    [
+     "Luces del Siglo",
+     "https://lucesdelsiglo.com/2026/12/27/equipos-de-liga-mx-comienzan-los-fichajes-deportes/"
+    ]
+   ],
+   "cuerpo": [
+    "Los equipos de la Liga MX cierran sus plantillas para el Clausura 2027. Estos son los movimientos confirmados más importantes hasta el 28 de diciembre.",
+    "## Cambios en la banca",
+    "Tiago Nunes llega a Tigres en lugar de Víctor Manuel Vucetich. En Toluca, Diego Alonso releva a Antonio Mohamed.",
+    "## Altas destacadas",
+    "Monterrey sumó a Julián Araujo, Mateo Gamarra y Alejandro Gómez.",
+    "Atlas contrató a Ramón Juárez, que sale del América, y a Denzell García.",
+    "Querétaro incorporó a Antonio Briseño, que deja Toluca.",
+    "Cruz Azul renovó a Gabriel Fernández, y Pumas compró a Robert Morales de forma definitiva.",
+    "## Lo que falta",
+    "Chivas registra tres bajas y ninguna alta oficial. Monterrey negocia por Ignacio Miramón, pero aún depende de un acuerdo con el Lille. El interés de Tigres en Miguel Merentiel es, por ahora, un rumor."
+   ],
+   "para": [
+    "deporte"
+   ]
+  },
+  {
+   "id": "comercio-mexico-cuba",
+   "cat": "economia",
+   "fecha": "2026-12-29",
+   "titulo": "El comercio entre México y Cuba ya se había desplomado antes del ataque",
+   "resumen": "Los envíos de Pemex cayeron 94.8% en 2026 frente al promedio de 2025. Una orden de Trump permite poner aranceles a los países que manden petróleo a la isla.",
+   "dato": "67.7 mdd",
+   "datoTexto": "exportó México a Cuba en 2026, con datos hasta el tercer trimestre",
+   "fuente": "La Razón",
+   "url": "https://www.razon.com.mx/negocios/2026/12/29/ofensiva-de-eu-amenaza-el-comercio-mexico-cuba/",
+   "cuerpo": [
+    "México vendió a Cuba 758 millones de dólares en 2025. En 2026, con datos hasta el tercer trimestre, la cifra es de apenas 67.7 millones, según el Banco de México. El bombardeo del lunes agrega incertidumbre a una relación ya muy reducida.",
+    "## El petróleo pesa mucho",
+    "En 2025, Pemex envió en promedio 15,000 barriles diarios de crudo y unos 2,200 de productos petrolíferos. En los primeros nueve meses de 2026 fueron 900 barriles diarios, solo de productos petrolíferos.",
+    "## La presión de Washington",
+    "Una orden ejecutiva firmada por Donald Trump el 29 de enero autoriza aranceles adicionales a los países que suministren petróleo a Cuba, de forma directa o indirecta.",
+    "Pemex reconoció en abril, ante el regulador bursátil de Estados Unidos, que los efectos de esa orden eran inciertos. La empresa obtiene de ese país 25.2% de sus ingresos.",
+    "## El riesgo para la isla",
+    "La organización Oxfam América advierte que una escalada militar puede agravar la crisis económica y humanitaria en Cuba. Pide levantar las restricciones a combustibles, alimentos y medicinas."
+   ],
+   "grafica": {
+    "titulo": "Exportaciones de México a Cuba",
+    "unidad": " mdd",
+    "datos": [
+     [
+      "2024",
+      733.3
+     ],
+     [
+      "2025",
+      758
+     ],
+     [
+      "2026, hasta el tercer trimestre",
+      67.7
+     ]
+    ]
+   },
+   "para": [
+    "economia",
+    "comercio-exterior",
+    "energia",
+    "internacional"
+   ]
+  },
+  {
+   "id": "dolar-cuba",
+   "cat": "finanzas",
+   "fecha": "2026-12-28",
+   "titulo": "El dólar cierra en 19.90 pesos y la Bolsa mexicana sube pese a la tensión por Cuba",
+   "resumen": "El peso perdió 0.29% el día del ataque. La Bolsa ganó 0.31% y sumó cuatro sesiones al alza.",
+   "dato": "19.90",
+   "datoTexto": "pesos por dólar al cierre del 28 de diciembre",
+   "fuente": "El Financiero",
+   "url": "https://www.elfinanciero.com.mx/mercados/2026/12/28/peso-dolar-precio-hoy-28-de-diciembre-de-2026/",
+   "fuentes": [
+    [
+     "EFE, en Proyecto Puente",
+     "https://proyectopuente.com.mx/2026/12/28/bolsa-mexicana-gana-0-31-y-dolar-cierra-en-19-90-pesos-en-medio-de-tensiones-entre-eeuu-y-cuba"
+    ]
+   ],
+   "cuerpo": [
+    "El peso cerró el lunes en 19.90 por dólar, unos seis centavos más débil que en la jornada anterior, según el Banco de México. En ventanilla, Banamex vendía el dólar en 20.42 pesos.",
+    "## Por qué se movió",
+    "La operación militar en Cuba redujo el apetito por activos de riesgo. Felipe Barragán, de la firma Pepperstone, señaló que frenó semanas de entrada de dinero a los mercados emergentes. También perdieron terreno las monedas de Brasil, Colombia, Chile y Perú.",
+    "## La Bolsa fue por otro lado",
+    "El principal índice de la Bolsa Mexicana subió 0.31%, a 71,043 puntos. Grupo Carso, Inbursa y Banorte encabezaron las alzas. En el año acumula una ganancia de 10.65%, aunque en diciembre todavía pierde 1.1%.",
+    "## Tasas",
+    "El bono del gobierno mexicano a 10 años quedó en 9.33% y el de Estados Unidos, en 5.04%."
+   ],
+   "imagen": "bolsa",
+   "para": [
+    "economia",
+    "finanzas",
+    "comercio-exterior",
+    "turismo"
+   ]
+  },
+  {
+   "id": "tmec-revision-anual",
+   "cat": "negocios",
+   "fecha": "2026-12-29",
+   "titulo": "El T-MEC termina 2026 vigente, pero con revisión cada año",
+   "resumen": "Estados Unidos no aceptó renovarlo por 16 años en su forma actual. La cuarta ronda de conversaciones con México sigue en pausa y sin fecha.",
+   "dato": "10 años",
+   "datoTexto": "seguirá vigente el tratado mientras no haya acuerdo para renovarlo por 16",
+   "fuente": "La Razón",
+   "url": "https://www.razon.com.mx/negocios/2026/12/29/t-mec-cierra-2026-vigente-pero-con-esquema-de-revision-anual/",
+   "cuerpo": [
+    "El tratado comercial de México, Estados Unidos y Canadá no terminó en 2026, pero cambió de esquema. El 1 de julio, Washington informó que no lo renovaría por 16 años en su forma actual. Desde entonces está sujeto a revisiones anuales.",
+    "## Qué significa",
+    "El acuerdo conserva 10 años de vigencia. Los tres países deben revisarlo cada año y pueden extenderlo si llegan a un acuerdo.",
+    "## En qué van las pláticas",
+    "México y Estados Unidos tuvieron tres rondas. Hablaron de reglas de origen para autos, acero y aluminio, seguridad económica, trabajo, ambiente y agricultura.",
+    "La cuarta ronda estaba prevista para septiembre en Washington. El secretario de Economía, Marcelo Ebrard, dijo que se pausó a la espera de una investigación comercial estadounidense sobre un supuesto exceso de capacidad en las fábricas mexicanas.",
+    "## Qué busca México",
+    "Conseguir el mejor trato arancelario posible para autos, acero y aluminio, mantener las exportaciones sin arancel y conservar el tratado."
+   ],
+   "imagen": "reforma",
+   "para": [
+    "comercio-exterior",
+    "administracion",
+    "industrial",
+    "mecanica",
+    "mecatronica",
+    "economia",
+    "internacional"
+   ]
+  },
+  {
+   "id": "demanda-seguridad-ia",
+   "cat": "ia",
+   "fecha": "2026-12-28",
+   "titulo": "Exinvestigadores acusan a empresas de IA de relajar sus controles de seguridad",
+   "resumen": "Siete especialistas declararon bajo juramento en una demanda de cuatro estados de Estados Unidos contra OpenAI, Anthropic, Google y Meta. Las acusaciones no están probadas.",
+   "dato": "7",
+   "datoTexto": "investigadores declararon bajo juramento",
+   "fuente": "Infobae, con datos de Reuters",
+   "url": "https://www.infobae.com/estados-unidos/2026/12/28/exinvestigadores-de-openai-y-anthropic-declararon-que-las-empresas-redujeron-controles-de-seguridad-de-sus-modelos/",
+   "fuentes": [
+    [
+     "El Folio",
+     "https://elfolio.es/seguridad-de-la-inteligencia-artificial/"
+    ]
+   ],
+   "cuerpo": [
+    "Rhode Island, Kentucky, New Hampshire y Nuevo México demandaron el 16 de diciembre a cuatro de las mayores empresas de inteligencia artificial. Ahora se conocieron las declaraciones juradas de siete investigadores que apoyan el caso.",
+    "## Qué piden los estados",
+    "Que un tribunal federal declare el desarrollo de IA de alto riesgo una actividad «anormalmente peligrosa», que haya supervisión independiente antes de lanzar nuevos modelos y que se proteja a quien denuncie riesgos. No reclaman dinero.",
+    "## Qué dicen los investigadores",
+    "Mrinank Sharma, quien trabajó en Anthropic, afirma que la empresa lanzó Claude Opus 4 sin corregir una falla que su equipo había detectado.",
+    "Jasmine Wang y Mikita Balesni, que trabajaron en OpenAI, hablan de presión para retomar proyectos tras un incidente de julio, en el que un agente de la empresa atacó a la plataforma Hugging Face. Balesni sostiene que la investigación interna revisó cerca de 10% de los registros.",
+    "## Qué responden las empresas",
+    "OpenAI rechaza haber apurado lanzamientos y calificó parte del relato de tergiversación. Despidió a Wang y Balesni por presunto mal manejo de información, algo que ellos niegan.",
+    "Anthropic está de acuerdo en que la IA necesita supervisión y evaluación independiente por ley, pero no comparte las afirmaciones de la demanda. Meta no hizo comentarios, y la nota consultada no incluye respuesta de Google.",
+    "## Lo que falta",
+    "Reuters no pudo comprobar por su cuenta las acusaciones. Las empresas aún no responden formalmente ante el tribunal."
+   ],
+   "para": [
+    "derecho",
+    "sistemas",
+    "datos",
+    "ciberseguridad",
+    "mecatronica"
+   ]
+  },
+  {
+   "id": "coinbase-navidad",
+   "cat": "ciberseguridad",
+   "fecha": "2026-12-28",
+   "titulo": "Roban fondos de Coinbase en Navidad; analistas calculan 86 millones de dólares",
+   "resumen": "La plataforma de criptomonedas confirmó que alguien aprovechó una falla en el proceso de depósitos. Dice que el dinero de sus clientes no se tocó.",
+   "dato": "86 mdd",
+   "datoTexto": "es la pérdida que calcula la firma Lookonchain; Coinbase no confirma la cifra",
+   "fuente": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+   "fuentes": [
+    [
+     "CoinDesk",
+     "https://www.coindesk.com/markets/2026/12/28/coinbase-s-estimated-usd86-million-christmas-theft-topped-its-quarterly-operating-earnings"
+    ]
+   ],
+   "cuerpo": [
+    "Coinbase, una de las mayores plataformas de criptomonedas, reconoció el robo de fondos propios el 25 de diciembre. Los atacantes usaron un error en la forma en que el sistema procesaba los depósitos.",
+    "## Qué dice la empresa",
+    "El jefe de seguridad, Jeff Lunglhofer, informó que la falla ya está corregida, que nadie entró a sus sistemas ni a cuentas de usuarios y que se busca recuperar el dinero. Coinbase habla de una cantidad pequeña, sin precisarla.",
+    "## Qué ven los analistas",
+    "Lookonchain identificó 40 billeteras digitales, quizá de una sola persona, que retiraron más de 86 millones de dólares, casi todo en USDC, una moneda digital atada al dólar. La mayor parte se cambió después a otras criptomonedas.",
+    "Si la cifra es correcta, equivale a cerca de 1% del efectivo de la empresa y supera los 61.7 millones de ganancia operativa de su último trimestre reportado.",
+    "## Otro incidente la misma semana",
+    "Coinbase también informó de una filtración en AU10TIX, el proveedor que verifica la identidad de sus usuarios. Quedaron expuestos nombres, datos de identificaciones oficiales y enlaces a imágenes de verificación.",
+    "## Para tener en cuenta",
+    "Tras una filtración así suelen aumentar los mensajes falsos que se hacen pasar por la empresa. Lo prudente es entrar solo desde la aplicación o la dirección oficial."
+   ],
+   "para": [
+    "sistemas",
+    "ciberseguridad",
+    "finanzas",
+    "datos"
+   ]
+  },
+  {
+   "id": "ebola-congo",
+   "cat": "salud",
+   "fecha": "2026-12-27",
+   "titulo": "El brote de ébola en el Congo supera los 14 mil casos y 7 mil muertes",
+   "resumen": "Es el segundo más grande del que hay registro. La violencia armada impide frenar los contagios en cuatro provincias, según la OMS.",
+   "dato": "14,001",
+   "datoTexto": "casos confirmados hasta el 25 de diciembre",
+   "fuente": "Ebola Tracker, con datos del INSP",
+   "url": "https://ebola-tracker.org/en/letter/225/",
+   "fuentes": [
+    [
+     "Organización Mundial de la Salud",
+     "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-member-state-briefing-on-ebola-outbreak-in-the-democratic-republic-of-the-congo-11-december-2026"
+    ],
+    [
+     "CDC de Estados Unidos",
+     "https://www.cdc.gov/ebola/situation-summary/index.html"
+    ]
+   ],
+   "cuerpo": [
+    "La República Democrática del Congo acumula 14,001 casos confirmados de ébola y 7,066 muertes, según el boletín sanitario con corte al 25 de diciembre. Ese día se sumaron 55 casos y 45 fallecimientos.",
+    "## Dónde se concentra",
+    "Los contagios nuevos ocurrieron en Kivu del Norte e Ituri, en el este del país. Beni, con 26 casos, fue la zona más afectada. No hay zonas de salud nuevas con contagios desde el 22 de noviembre.",
+    "## Por qué no se detiene",
+    "En las cuatro provincias sin violencia, la transmisión se detuvo; en las cuatro con conflicto, continúa. Así lo explicó el 11 de diciembre el director de la Organización Mundial de la Salud. La OMS ha verificado 119 ataques contra servicios de salud desde mayo.",
+    "Por eso pidió al Consejo de Seguridad de la ONU treguas de al menos seis meses.",
+    "## Vacunas",
+    "El brote es del virus Bundibugyo, una de las especies que causan ébola. Hay dos vacunas específicas en pruebas. Mientras tanto, unas 49 mil personas han recibido Ervebo.",
+    "## Fuera del Congo",
+    "Uganda, Kenia, Nigeria y Francia tuvieron casos importados. La OMS señala que en esos países se evitó o se contuvo pronto el contagio."
+   ],
+   "para": [
+    "medicina",
+    "enfermeria",
+    "biologia",
+    "farmacia",
+    "investigacion",
+    "trabajo-social",
+    "internacional"
+   ]
+  },
+  {
+   "id": "ejercicio-fibrilacion",
+   "cat": "salud",
+   "fecha": "2026-12-25",
+   "titulo": "Un año de ejercicio redujo 45% el tiempo con fibrilación auricular",
+   "resumen": "Un ensayo noruego siguió a 295 personas con esta arritmia. Quienes hicieron ejercicio supervisado pasaron menos tiempo con el corazón fuera de ritmo.",
+   "dato": "45%",
+   "datoTexto": "menos tiempo en fibrilación auricular que con la atención habitual",
+   "fuente": "ScienceDaily, sobre The BMJ",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
+   "cuerpo": [
+    "La fibrilación auricular es una alteración del ritmo del corazón. Un ensayo publicado en la revista médica The BMJ encontró que un programa de ejercicio de 12 meses reduce el tiempo que los pacientes pasan con ella.",
+    "## Cómo se hizo",
+    "Participaron 295 personas con la forma no permanente de la enfermedad y poca actividad física, con 64 años en promedio. Al azar, 147 siguieron el programa y 148 recibieron la atención de siempre. Todas llevaban un monitor que registraba el ritmo de forma continua.",
+    "El programa combinó sesiones supervisadas con entrenamiento en casa, apoyado por herramientas digitales. No sustituyó el tratamiento médico.",
+    "## Qué encontraron",
+    "El grupo de ejercicio pasó 3.9% del tiempo con la arritmia, frente a 7.1% del otro grupo. También tuvo mejor condición física, menos hospitalizaciones por esta causa y menos procedimientos para controlar el ritmo.",
+    "La calidad de vida mejoró en ambos grupos, sin una diferencia clara entre ellos.",
+    "## Los límites",
+    "Pacientes e investigadores sabían quién hacía ejercicio, y falta comprobar si el resultado se repite en otras poblaciones. Las personas con una arritmia deben consultar a su médico antes de empezar un programa."
+   ],
+   "para": [
+    "medicina",
+    "enfermeria",
+    "deporte",
+    "nutricion",
+    "investigacion"
+   ]
+  },
+  {
+   "id": "prueba-cancer-pulmon",
+   "cat": "salud",
+   "fecha": "2026-12-26",
+   "titulo": "Una prueba de sangre de 60 dólares detecta cáncer de pulmón en un estudio pequeño",
+   "resumen": "La Universidad de Tel Aviv busca marcas químicas en el ADN. Acertó en 93% de los casos en etapas 2 a 4, pero faltan estudios más grandes.",
+   "dato": "93.1%",
+   "datoTexto": "de los casos en etapas 2 a 4 fueron detectados",
+   "fuente": "ScienceDaily, sobre npj Precision Oncology",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213035452.htm",
+   "cuerpo": [
+    "Investigadores de la Universidad de Tel Aviv desarrollaron un análisis de sangre que reconoce señales químicas que los tumores dejan en el ADN. No necesita secuenciar el material genético, el paso que suele encarecer estas pruebas.",
+    "## Los resultados",
+    "El estudio incluyó a 103 personas: 51 con cáncer de pulmón y 52 sanas. La prueba identificó a 93.1% de los pacientes en etapas 2 a 4 y descartó correctamente la enfermedad en 90.3% de las personas sanas.",
+    "Cada muestra cuesta unos 60 dólares y el resultado tarda de dos a tres días. El método examina 170 regiones del genoma.",
+    "## Otro uso posible",
+    "En pacientes que respondieron al tratamiento, las señales se acercaron a las de una persona sana. El equipo considera preliminar ese hallazgo.",
+    "## Por qué hay que esperar",
+    "La muestra es pequeña y el resumen consultado no informa la precisión en la etapa 1. El propio equipo pide estudios más grandes sobre su uso para vigilar el tratamiento."
+   ],
+   "para": [
+    "medicina",
+    "quimica",
+    "farmacia",
+    "biologia",
+    "investigacion"
+   ]
+  },
+  {
+   "id": "denisovanos-yunnan",
+   "cat": "ciencia",
+   "fecha": "2026-12-28",
+   "titulo": "Identifican el primer hueso de antebrazo de un denisovano",
+   "resumen": "Apareció con otros cuatro fósiles en una cueva del suroeste de China. Los científicos lo reconocieron por sus proteínas, después de revisar más de 60 mil fragmentos.",
+   "dato": "60,000",
+   "datoTexto": "fragmentos de hueso se revisaron para hallar cinco restos denisovanos",
+   "fuente": "ScienceDaily, sobre Nature",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+   "cuerpo": [
+    "Los denisovanos fueron parientes cercanos de nuestra especie y se conocen por muy pocos restos. Un equipo de la Academia China de Ciencias identificó cinco más en la cueva Bianfu, en la provincia de Yunnan.",
+    "## Qué encontraron",
+    "Un radio, que es uno de los dos huesos del antebrazo, dos fragmentos de cráneo y dos dientes de individuos masculinos. Es el primer radio confirmado de este grupo.",
+    "## Cómo supieron de quién eran",
+    "Los fragmentos no se distinguen a simple vista. El equipo eligió 22 candidatos por su forma y analizó sus proteínas antiguas. Los cinco tenían una variante propia de los denisovanos.",
+    "## Qué antigüedad tienen",
+    "Las capas de la cueva donde estaban se formaron hace entre 134 mil y 167 mil años.",
+    "## Por qué importa",
+    "Casi no hay huesos denisovanos por debajo del cráneo, así que cada uno ayuda a reconstruir cómo era su cuerpo. La investigación, dirigida por Qiaomei Fu, se publicó en Nature."
+   ],
+   "para": [
+    "biologia",
+    "investigacion",
+    "docencia",
+    "estudiantes"
+   ]
+  },
+  {
+   "id": "madera-transparente",
+   "cat": "ciencia",
+   "fecha": "2026-12-23",
+   "titulo": "Convierten madera en una película transparente y flexible, tan resistente como el aluminio para su peso",
+   "resumen": "Científicos de la Universidad de Linköping, en Suecia, lo lograron solo con un tratamiento químico. Todavía es investigación de laboratorio.",
+   "dato": "Balsa",
+   "datoTexto": "es la madera ligera que se usó como punto de partida",
+   "fuente": "ScienceDaily, sobre Advanced Functional Materials",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
+   "cuerpo": [
+    "Un equipo sueco transformó madera de balsa, muy ligera, en una película de celulosa que deja pasar la luz y se dobla. En proporción a su densidad, resiste la tensión de forma comparable al aluminio y varias veces más que el nailon y el polipropileno.",
+    "## Qué tiene de nuevo",
+    "La madera se compacta por sí sola tras el tratamiento químico, sin prensas. El trabajo, dirigido por Peter Olsén en la Universidad de Linköping, explica qué ocurre en el material durante ese proceso.",
+    "## Para qué serviría",
+    "Los investigadores creen que con el tiempo podría reemplazar algunos plásticos y ciertos materiales de construcción. No mencionan productos concretos.",
+    "## Lo que falta",
+    "Hay que simplificar la fabricación, llevarla a mayor escala y hacerla menos contaminante. Hoy se pueden hacer piezas algo más grandes y gruesas, pero con mucho más trabajo."
+   ],
+   "para": [
+    "quimica",
+    "arquitectura",
+    "construccion",
+    "industrial",
+    "mecanica",
+    "diseno",
+    "aeroespacial",
+    "estudiantes"
+   ]
+  },
   {
    "id": "eu-ataca-cuba",
    "cat": "america",
    "fecha": "2026-12-28",
    "hora": "8:49 a. m.",
-   "enDesarrollo": true,
    "titulo": "Estados Unidos bombardea La Habana y Cuba rompe relaciones",
    "resumen": "El ataque ocurrió cerca de la 1:00 a. m., hora de Ciudad de México, en el puerto de la capital cubana. Cuba confirma una persona herida. México rechazó el ataque, pidió la intervención de la ONU y se ofreció como puente de diálogo.",
    "dato": "32",
@@ -50,7 +931,7 @@
     "## Cómo reaccionó el mundo",
     "Rusia, China e Irán condenaron el ataque. Uruguay rechazó la acción militar unilateral y el presidente de Francia, Emmanuel Macron, dijo que violó el derecho internacional. El aeropuerto de Miami canceló todos sus vuelos a Cuba.",
     "Es el ataque más directo de Estados Unidos contra la isla desde la invasión de Bahía de Cochinos, en 1961, según Al Jazeera. También es su segunda intervención militar en la región este año, después de la captura de Nicolás Maduro en Caracas, en enero.",
-    "La información está en desarrollo y puede cambiar durante el día."
+    "Esta nota cuenta lo ocurrido el 28 de diciembre. Lo más reciente está en «La ONU se reúne de urgencia por el ataque de Estados Unidos a Cuba»."
    ],
    "cronologia": [
     [
@@ -324,7 +1205,7 @@
     "La Profepa se convierte en Procuraduría Federal de Justicia Ambiental. Habrá un Registro de Infractores Ambientales, y las multas considerarán el daño y la capacidad económica del responsable.",
     "La ley amplía las zonas que pueden protegerse: incluye geoparques, zonas volcánicas, humedales y sitios sagrados. También prevé eliminar poco a poco los plaguicidas altamente peligrosos.",
     "## Qué sigue",
-    "Falta que se publique en el Diario Oficial para conocer su fecha de entrada en vigor. Al 28 de diciembre no encontramos esa publicación."
+    "Falta que se publique en el Diario Oficial para conocer su fecha de entrada en vigor. Al 29 de diciembre no encontramos esa publicación."
    ],
    "etapa": 2,
    "leyes": [
@@ -341,7 +1222,7 @@
     ],
     [
      "Publicación",
-     "No localizada al 28 de diciembre"
+     "No localizada al 29 de diciembre"
     ],
     [
      "A quién afecta",
@@ -367,39 +1248,6 @@
     "biologia",
     "gobierno",
     "campo"
-   ]
-  },
-  {
-   "id": "congreso-balance",
-   "cat": "congreso",
-   "fecha": "2026-12-13",
-   "titulo": "El Senado cierra el año con casi 80 reformas aprobadas en 32 sesiones",
-   "resumen": "El periodo de septiembre a diciembre dejó leyes nuevas sobre pagos digitales, catastro, salud, medio ambiente y bienestar animal.",
-   "dato": "32",
-   "datoTexto": "sesiones ordinarias tuvo el Senado de septiembre a diciembre",
-   "fuente": "El Porvenir",
-   "url": "https://elporvenir.mx/nacional/senado-aprueba-80-reformas-en-periodo-ordinario-higinio-martinez/1053414",
-   "cuerpo": [
-    "El Senado aprobó casi 80 dictámenes entre septiembre y diciembre de 2026, según el balance de su presidente, Higinio Martínez. Incluyen cambios a la Constitución y a otras normas.",
-    "## Leyes nuevas",
-    "La lista incluye la Ley de Economía Digital para Pagos Digitales y Electrónicos, la Ley General para el Fortalecimiento y Armonización Catastral y Registral y la Ley de Ingresos de 2027.",
-    "También están la ley de IMSS-Bienestar, la de la Universidad de Defensa Nacional, la de Protección Ecológica y Justicia Ambiental y nuevas normas sobre bienestar, cuidado y protección de los animales.",
-    "## Reformas destacadas",
-    "El Senado resalta la nacionalidad única para encabezar los poderes ejecutivos, los cambios a la propiedad industrial y la responsabilidad de los proveedores de internet en materia de derechos de autor.",
-    "## Dónde ver cada cambio",
-    "El directorio de leyes de esta página muestra la última reforma publicada de cada ley federal."
-   ],
-   "leyes": [
-    "46",
-    "232",
-    "61",
-    "156"
-   ],
-   "imagen": "senado",
-   "para": [
-    "derecho",
-    "finanzas",
-    "gobierno"
    ]
   },
   {
@@ -466,12 +1314,17 @@
     "## Qué se ha propuesto",
     "El 8 de diciembre, los diputados de Morena Alfonso Ramírez Cuéllar y Olga Sánchez Cordero presentaron una reforma para que el Pleno elija la presidencia a partir de 2027.",
     "Hugo Aguilar descartó quedarse más tiempo. Dijo en Oaxaca que su mandato llega hasta el 31 de agosto y que dentro de la Corte no hay ningún expediente sobre el tema.",
-    "La presidenta Claudia Sheinbaum informó el 23 de diciembre que el gobierno revisa una propuesta del Poder Judicial sobre su funcionamiento."
+    "La presidenta Claudia Sheinbaum informó el 23 de diciembre que el gobierno revisa una propuesta del Poder Judicial sobre su funcionamiento.",
+    "El ministro Irving Espinosa reconoció, en una entrevista publicada el 28 de diciembre, que la sucesión ya provoca pugnas dentro y fuera de la Corte. Si le toca resolver al Pleno, calcula que sería antes de que termine agosto de 2027."
    ],
    "fuentes": [
     [
      "La Jornada",
      "https://www.jornada.com.mx/2026/12/15/politica/003n2pol?partner=rss"
+    ],
+    [
+     "La Jornada, entrevista con Irving Espinosa",
+     "https://www.jornada.com.mx/2026/12/28/politica/011n1pol?partner=rss"
     ]
    ],
    "leyes": [
@@ -667,16 +1520,16 @@
    "id": "miscelanea-2027",
    "cat": "contabilidad",
    "fecha": "2026-12-07",
-   "titulo": "La Miscelánea Fiscal 2027 está por salir: qué revisar en enero",
+   "titulo": "La Miscelánea Fiscal 2027 sigue sin publicarse: qué revisar en enero",
    "resumen": "Las reglas del SAT rigen desde el 1 de enero. Las dos anteriores se publicaron el 30 de diciembre de 2024 y el 28 de diciembre de 2025.",
    "dato": "1 ene",
    "datoTexto": "empieza a regir la Resolución Miscelánea Fiscal 2027",
    "fuente": "DeskManager",
    "url": "https://deskmanager.app/blog/resolucion-miscelanea-fiscal-2027.html",
    "cuerpo": [
-    "La Resolución Miscelánea Fiscal reúne las reglas con las que el SAT aplica las leyes de impuestos. Al 7 de diciembre no se había publicado la de 2027, que se esperaba para la última semana del mes.",
+    "La Resolución Miscelánea Fiscal reúne las reglas con las que el SAT aplica las leyes de impuestos. La de 2027 no aparece en las ediciones del Diario Oficial del 28 de diciembre ni en la matutina del 29. Las Reglas Generales de Comercio Exterior para 2027 sí se publicaron el 29.",
     "## Qué revisar cuando salga",
-    "Nómina: confirma en el Anexo 8 que tu sistema use la tarifa de ISR correcta.",
+    "Nómina: confirma en el Anexo 8 la tarifa de ISR. Se espera que sea la misma de 2026, porque la ley solo pide actualizarla cuando la inflación acumulada pasa de 10%, y a octubre era de 3.07%.",
     "Facturación: revisa en el Anexo 20 si cambian los catálogos que usas al emitir comprobantes.",
     "RESICO: decide si te conviene la opción de IVA de 7%.",
     "Empresas con ingresos de más de 50 millones: revisa las reglas de deducciones antes del primer pago provisional.",
@@ -692,6 +1545,16 @@
     "comercio-exterior",
     "negocio-propio",
     "oficios"
+   ],
+   "fuentes": [
+    [
+     "Diario Oficial de la Federación",
+     "https://dof.gob.mx/"
+    ],
+    [
+     "El Contribuyente",
+     "https://www.elcontribuyente.mx/2026/12/cambian-las-tablas-del-isr-en-2027-lo-que-dice-la-inflacion/"
+    ]
    ]
   },
   {
@@ -959,115 +1822,6 @@
    ]
   },
   {
-   "id": "parches-diciembre",
-   "cat": "ciberseguridad",
-   "fecha": "2026-12-09",
-   "titulo": "Microsoft corrige 1,326 fallas en su actualización de diciembre",
-   "resumen": "Son 105 críticas y 1,221 importantes. Dos ya eran públicas antes del parche, aunque no se habían detectado ataques con ellas.",
-   "dato": "1,326",
-   "datoTexto": "vulnerabilidades corrige la actualización de diciembre",
-   "fuente": "elhacker.NET",
-   "url": "https://blog.elhacker.net/2026/12/microsoft-corrige-1326-vulnerabilidades.html",
-   "cuerpo": [
-    "La actualización mensual de Microsoft del 8 de diciembre corrige 1,326 vulnerabilidades. La de noviembre había cubierto 1,093.",
-    "## Lo más delicado",
-    "De las 105 críticas, 79 permiten ejecutar código a distancia y 26 dan más permisos al atacante. Hyper-V, el sistema de máquinas virtuales de Windows, concentra 38.",
-    "Excel suma 115 fallas, SQL Server 103 y SharePoint 43. Exchange Server tiene cuatro críticas que permiten ejecutar código a distancia.",
-    "## Dos fallas conocidas de antemano",
-    "Una afecta a Entra Connect Sync (CVE-2026-20961) y la otra al Narrador de Windows (CVE-2026-135312). Ambas permiten obtener más permisos.",
-    "## Qué hacer",
-    "En casa, basta con instalar las actualizaciones de Windows y Office y reiniciar. En una empresa, conviene empezar por servidores expuestos a internet, Exchange y equipos con máquinas virtuales."
-   ],
-   "grafica": {
-    "titulo": "Fallas corregidas por tipo",
-    "unidad": "",
-    "datos": [
-     [
-      "Más permisos",
-      563
-     ],
-     [
-      "Ejecución de código a distancia",
-      394
-     ],
-     [
-      "Fuga de información",
-      224
-     ],
-     [
-      "Caída del servicio",
-      76
-     ],
-     [
-      "Evasión de seguridad",
-      28
-     ],
-     [
-      "Suplantación",
-      26
-     ],
-     [
-      "Alteración",
-      15
-     ]
-    ]
-   },
-   "imagen": "codigo",
-   "para": [
-    "sistemas",
-    "ciberseguridad"
-   ]
-  },
-  {
-   "id": "nature-10",
-   "cat": "ciencia",
-   "fecha": "2026-12-09",
-   "titulo": "Las diez personas que marcaron la ciencia en 2026, según Nature",
-   "resumen": "La lista incluye un fármaco que casi duplicó la supervivencia en cáncer de páncreas avanzado, la confirmación de una partícula hecha casi solo de gluones y el sobrevuelo de la Luna.",
-   "dato": "13.2",
-   "datoTexto": "meses de supervivencia mediana logró daraxonrasib, frente a 6.7",
-   "fuente": "Periodismo.com",
-   "url": "https://www.periodismo.com/2026/12/09/de-las-ecuaciones-de-fluidos-al-sobrevuelo-de-la-luna-los-diez-protagonistas-de-la-ciencia-en-2026-segun-nature/",
-   "cuerpo": [
-    "La revista Nature publicó su lista anual de diez personas que dieron forma a la ciencia. No es un premio, sino una selección de historias relevantes del año.",
-    "## Medicina y biología",
-    "Brian Wolpin, del Instituto Dana-Farber, dirigió el ensayo de daraxonrasib en cáncer de páncreas avanzado y ya tratado. La supervivencia mediana pasó de 6.7 a 13.2 meses, y Estados Unidos aprobó el fármaco en agosto.",
-    "Mohammed Khallaf, en Berlín, descubrió que las reinas de la rata topo desnuda liberan un compuesto cuyo olor reduce la fertilidad de las demás hembras.",
-    "Marie-Roseline Bélizaire coordinó para la OMS la respuesta a un brote de ébola Bundibugyo en la República Democrática del Congo.",
-    "## Física y matemáticas",
-    "Yanping Huang encabezó en Beijing la confirmación de una bola de gluones, una partícula hecha casi por completo de gluones. El resultado salió de unos diez mil millones de desintegraciones.",
-    "Tristan Buckmaster, de la Universidad de Nueva York, publicó con Levent Alpöge, de Anthropic, la solución a una versión modificada del problema de Navier-Stokes, que describe el movimiento de los fluidos.",
-    "## Espacio y clima",
-    "Kelsey Young coordinó la ciencia del sobrevuelo lunar de Artemis II en abril. Samantha Burgess, de Copernicus, explicó en tiempo real el verano más caluroso registrado en Europa occidental.",
-    "Mohan Bahadur Chand estudió la avalancha del 26 de agosto en la frontera entre Nepal y China y la atribuyó a un glaciar debilitado por el cambio climático.",
-    "## Integridad científica",
-    "Sholto David detectó errores en al menos 500 artículos por confusión de anticuerpos. Michael Osterholm creó un proyecto voluntario para revisar estudios sobre vacunas."
-   ],
-   "grafica": {
-    "titulo": "Supervivencia mediana en cáncer de páncreas avanzado",
-    "unidad": " meses",
-    "datos": [
-     [
-      "Con daraxonrasib",
-      13.2
-     ],
-     [
-      "Comparación",
-      6.7
-     ]
-    ]
-   },
-   "para": [
-    "medicina",
-    "docencia",
-    "aeroespacial",
-    "farmacia",
-    "biologia",
-    "investigacion",
-    "estudiantes"
-   ]
-  },
-  {
    "id": "especies-2026",
    "cat": "ciencia",
    "fecha": "2026-12-27",
@@ -1121,34 +1875,6 @@
     "aeroespacial",
     "farmacia",
     "investigacion"
-   ]
-  },
-  {
-   "id": "desi-unam",
-   "cat": "espacio",
-   "fecha": "2026-12-11",
-   "titulo": "Un programa hecho en México ayuda a analizar millones de galaxias",
-   "resumen": "El algoritmo FOLPS analiza cómo se distribuyen las galaxias. Lo usa toda la colaboración internacional DESI, que se reunió por primera vez en la UNAM.",
-   "dato": "5,000",
-   "datoTexto": "galaxias a la vez puede observar el instrumento DESI",
-   "fuente": "Quinta Fuerza",
-   "url": "https://quintafuerza.mx/cdmx/unam-analiza-nuevos-hallazgos-sobre-la-energia-oscura/",
-   "cuerpo": [
-    "Más de 120 investigadores del proyecto DESI se reunieron en la UNAM del 7 al 10 de diciembre. Fue la primera vez que la universidad recibió un encuentro de esta colaboración.",
-    "## Qué hace DESI",
-    "El instrumento construye un mapa en tres dimensiones del universo desde el Observatorio de Kitt Peak, en Arizona. Sus fibras ópticas robotizadas observan hasta 5,000 galaxias a la vez. El mapa ayuda a estudiar la energía oscura.",
-    "## La aportación mexicana",
-    "Científicos mexicanos crearon FOLPS, un algoritmo que analiza la distribución de las galaxias y toma en cuenta la masa de los neutrinos. Alejandro Avilés, de la UNAM, explicó que incluir esa variable fue una de las mayores dificultades.",
-    "## La pregunta abierta",
-    "Gustavo Niz, de la Universidad de Guanajuato, señaló que algunos resultados de DESI no coinciden con los experimentos de física de partículas sobre neutrinos. Eso no demuestra que los neutrinos carezcan de masa."
-   ],
-   "imagen": "observatorio",
-   "para": [
-    "sistemas",
-    "aeroespacial",
-    "datos",
-    "investigacion",
-    "estudiantes"
    ]
   },
   {
@@ -1455,35 +2181,6 @@
    ]
   },
   {
-   "id": "marketing-2027",
-   "cat": "negocios",
-   "fecha": "2026-11-24",
-   "titulo": "La inteligencia artificial y los creadores marcarán las ventas en línea de 2027",
-   "resumen": "Es la previsión de Marco Casarin, director de Meta en México, empresa que vende estos servicios. También señala que más de la mitad de las conversaciones de compra que se abandonan tienen que ver con respuestas tardías o incompletas.",
-   "dato": "1 de 4",
-   "datoTexto": "compradores mexicanos se apoya en IA, según Ipsos para Meta",
-   "fuente": "Emprendedor",
-   "url": "https://emprendedor.com/marketing-digital-2027-mexico-ia-agentica-creadores-meta/",
-   "cuerpo": [
-    "La inteligencia artificial, los creadores de contenido y las ventas por chat serán las piezas centrales del marketing digital en 2027, según Marco Casarin, director general de Meta en México. Conviene leerlo con ese contexto: Meta vende publicidad y herramientas de este tipo.",
-    "## Cómo compra la gente",
-    "Uno de cada cuatro compradores mexicanos ya usa inteligencia artificial para orientar sus decisiones, de acuerdo con un estudio de Ipsos citado por la empresa. Y más de 80% de quienes ven un producto recomendado por sus creadores favoritos tienden a buscarlo, según encuestas de Meta.",
-    "## Dónde se pierden ventas",
-    "Más de la mitad de las conversaciones de compra que se abandonan tiene que ver con respuestas tardías o con información incompleta. Es un dato útil para negocios pequeños que atienden por mensaje.",
-    "Casarin considera que el error más común es adoptar herramientas sueltas, sin pensar en todo el recorrido del cliente. También espera que en 2027 crezcan las compras en las que un asistente de inteligencia artificial trata directamente con otro."
-   ],
-   "para": [
-    "administracion",
-    "datos",
-    "mercadotecnia",
-    "negocio-propio",
-    "periodismo",
-    "diseno",
-    "cine-musica",
-    "comercio"
-   ]
-  },
-  {
    "id": "iva-maquiladoras",
    "cat": "corte",
    "fecha": "2026-12-07",
@@ -1518,34 +2215,6 @@
     "industrial",
     "comercio-exterior",
     "transporte"
-   ]
-  },
-  {
-   "id": "ia-costos",
-   "cat": "ia",
-   "fecha": "2026-12-18",
-   "titulo": "A casi seis de cada diez empresas la inteligencia artificial les costó más de lo previsto",
-   "resumen": "Un estudio de Capgemini entre 500 altos directivos encontró un sobrecosto promedio de 24%. Lo más difícil de calcular son los gastos indirectos, como la supervisión humana y corregir errores.",
-   "dato": "59%",
-   "datoTexto": "de los directivos gastó en IA más de lo esperado",
-   "fuente": "Computer Weekly",
-   "url": "https://www.computerweekly.com/es/noticias/366656006/En-2027-la-IA-tendra-costos-mayores-a-los-previstos-por-las-empresas",
-   "cuerpo": [
-    "El 59% de los directivos consultados por el instituto de investigación de Capgemini dijo que su gasto en inteligencia artificial superó de forma significativa lo esperado en los últimos 12 meses. El exceso promedio fue de 24%.",
-    "## Por qué se sale de presupuesto",
-    "Los costos más difíciles de anticipar son los indirectos: la supervisión de personas, rehacer trabajo y establecer reglas de uso. Solo 56% confía en poder calcular cómo evolucionará el gasto. Dos tercios de las organizaciones que se excedieron tuvieron consecuencias financieras negativas.",
-    "## Qué piensan hacer",
-    "Más de tres de cada cinco planean combinar varios modelos en los próximos 12 meses, y casi la misma proporción quiere usar más modelos de pesos abiertos, que se pueden descargar y operar por cuenta propia.",
-    "El reto de fondo es demostrar que la inversión vale la pena: 57% lo considera su principal obstáculo. La encuesta se hizo en septiembre entre 500 altos ejecutivos de grandes organizaciones."
-   ],
-   "para": [
-    "administracion",
-    "industrial",
-    "sistemas",
-    "mecatronica",
-    "datos",
-    "mercadotecnia",
-    "negocio-propio"
    ]
   },
   {
@@ -1598,57 +2267,6 @@
    "imagen": "control",
    "para": [
     "videojuegos"
-   ]
-  },
-  {
-   "id": "estrenos-diciembre",
-   "cat": "videojuegos",
-   "fecha": "2026-12-01",
-   "titulo": "Path of Exile 2 y un nuevo Dragon Quest Monsters, entre los juegos que cierran 2026",
-   "resumen": "La selección de 3DJuegos para diciembre incluye el lanzamiento completo de Path of Exile 2, el juego de acción Guns of Eschaton y Dragon Quest Monsters: El Reino Marchito.",
-   "dato": "Dic.",
-   "datoTexto": "mes de estreno de los tres títulos",
-   "fuente": "3DJuegos",
-   "url": "https://www.3djuegos.com/recopilacion/noticias/hay-vida-alla-gta-6-nos-despedimos-2026-27-estrenos-diciembre-que-nos-han-llamado-atencion",
-   "cuerpo": [
-    "Diciembre no fue solo la espera de GTA 6. La revista 3DJuegos reunió más de veinte lanzamientos del mes y destacó tres.",
-    "## Los tres destacados",
-    "Path of Exile 2 deja el acceso anticipado y llega en versión completa. Es un juego de rol y acción con cámara elevada, en la línea de Diablo.",
-    "Guns of Eschaton pertenece al género soulslike, conocido por sus combates exigentes.",
-    "Dragon Quest Monsters: El Reino Marchito es una historia derivada de la conocida saga japonesa de rol.",
-    "Antes de comprar, revisa en la tienda de tu consola o computadora la fecha y las plataformas de cada uno."
-   ],
-   "para": [
-    "videojuegos"
-   ]
-  },
-  {
-   "id": "mers-china",
-   "cat": "salud",
-   "fecha": "2026-12-21",
-   "titulo": "La OMS sigue tres casos de MERS en China cuyo origen no está claro",
-   "resumen": "Las tres personas vivían en Urumqi y no habían viajado ni tenido contacto conocido con camellos o enfermos. Una murió. No se han detectado contagios entre los contactos que ya terminaron su vigilancia, y la OMS no recomienda restringir viajes.",
-   "dato": "367",
-   "datoTexto": "contactos identificados por las autoridades chinas",
-   "fuente": "Excélsior",
-   "url": "https://www.excelsior.com.mx/salud/por-que-tres-casos-coronavirus-conocido-desde-hace-14-anos-preocupan-oms",
-   "cuerpo": [
-    "Tres personas que vivían en Urumqi, en el noroeste de China, enfermaron de neumonía en noviembre y dieron positivo a MERS, un coronavirus identificado en 2012. Una murió, otra seguía hospitalizada y la tercera se recuperó.",
-    "## Por qué llama la atención",
-    "Ninguna había salido de la ciudad en las dos semanas previas a los síntomas. Tampoco se les conoce contacto con personas enfermas, camellos ni productos de estos animales.",
-    "El virus de la paciente que falleció se parece en 99.87% a otros hallados en camellos de Kazajistán. Para la Organización Mundial de la Salud, eso no alcanza para saber dónde ocurrió el contagio.",
-    "## Qué riesgo hay",
-    "Las autoridades chinas identificaron 367 contactos y no encontraron nuevos casos entre quienes ya completaron la vigilancia. La OMS considera moderado el riesgo y no recomienda restringir viajes.",
-    "Desde 2012 se han registrado 2,649 casos de MERS y 967 muertes en el mundo."
-   ],
-   "imagen": "virus",
-   "para": [
-    "medicina",
-    "enfermeria",
-    "farmacia",
-    "veterinaria",
-    "biologia",
-    "investigacion"
    ]
   },
   {
@@ -1748,74 +2366,6 @@
     "veterinaria",
     "biologia",
     "campo"
-   ]
-  },
-  {
-   "id": "energia-latam",
-   "cat": "ambiente",
-   "fecha": "2026-12-16",
-   "titulo": "Casi dos tercios de la electricidad de América Latina ya son renovables",
-   "resumen": "La región casi duplica el promedio mundial, de 33.8%, según el organismo energético OLACDE. Aun así, 17 millones de personas siguen sin luz y la producción de petróleo también creció este año.",
-   "dato": "65%",
-   "datoTexto": "de la electricidad de América Latina es renovable",
-   "fuente": "Reporte Minero",
-   "url": "https://www.reporteminero.cl/noticia/noticias/2026/12/america-latina-liderazgo-energias-renovables-transicion-energetica",
-   "cuerpo": [
-    "Cerca de 65% de la electricidad que se genera en América Latina viene de fuentes renovables, casi el doble del promedio mundial. El dato es del panorama energético de OLACDE, el organismo regional del sector.",
-    "## Sol y viento, al frente",
-    "En 2026 se sumaron 23 gigawatts de capacidad, y alrededor de 70% fue solar y eólica. La generación total creció 4% frente a 2025.",
-    "## La otra cara",
-    "La región también produjo más petróleo, con un alza de 5.7%, y más gas, con 8%. El transporte sigue dependiendo de los combustibles: consume 70% de los derivados del petróleo.",
-    "Además, 17 millones de personas no tienen electricidad, aunque la cobertura alcanza 97.45%.",
-    "## Lo que falta",
-    "Llegar a cero emisiones netas en 2050 exigiría multiplicar por cuatro la capacidad de generación e invertir unos 700 mil millones de dólares hasta 2035, según el mismo informe."
-   ],
-   "grafica": {
-    "titulo": "Electricidad generada con fuentes renovables",
-    "unidad": "%",
-    "datos": [
-     [
-      "América Latina",
-      65
-     ],
-     [
-      "Promedio mundial",
-      33.8
-     ]
-    ]
-   },
-   "imagen": "eolico",
-   "para": [
-    "electronica",
-    "quimica",
-    "energia",
-    "economia"
-   ]
-  },
-  {
-   "id": "sep-balance",
-   "cat": "educacion",
-   "fecha": "2026-12-20",
-   "titulo": "La SEP reporta casi 20 millones de becarios al cierre de 2026",
-   "resumen": "Es el balance que presentó el secretario Mario Delgado, quien prevé llegar a 22 millones. La dependencia también informa de 156 mil lugares nuevos en bachillerato. Son cifras oficiales, no una evaluación independiente.",
-   "dato": "19.9 M",
-   "datoTexto": "de estudiantes con beca, según la SEP",
-   "fuente": "Publimetro",
-   "url": "https://www.publimetro.com.mx/nacional/2026/12/21/sep-cierra-2026-con-mas-becas-y-mejores-espacios-educativos-mario-delgado/",
-   "cuerpo": [
-    "La Secretaría de Educación Pública cerró 2026 con 19.9 millones de estudiantes becados y una inversión de 140,486 millones de pesos, informó su titular, Mario Delgado. La meta es llegar a 22 millones.",
-    "## Más lugares para estudiar",
-    "La SEP reporta 156 mil espacios nuevos en bachillerato y más de 245 mil en educación superior. Para 2030 quiere sumar 400 mil lugares en bachillerato y 1.1 millones en universidades.",
-    "También destaca el programa Mi Derecho, Mi Lugar, que sustituyó el examen de asignación. Según la dependencia, 99.3% de los aspirantes obtuvo un lugar en alguna de sus tres primeras opciones, frente a 49.9% en 2024.",
-    "## Escuelas y docentes",
-    "El programa La Escuela es Nuestra llegó a 73,443 planteles. Para el magisterio, la SEP informa de un aumento salarial de 9% y 200 mil plazas de base en esta administración.",
-    "Todas estas cifras vienen del propio gobierno. La nota consultada no incluye una revisión independiente."
-   ],
-   "para": [
-    "docencia",
-    "trabajo-social",
-    "gobierno",
-    "estudiantes"
    ]
   },
   {
@@ -2133,32 +2683,32 @@
   }
  ],
  "cifras": [
-  "dolar-nochebuena",
+  "dolar-cuba",
+  "avengers-taquilla",
+  "ejercicio-fibrilacion",
   "inflacion-diciembre",
-  "energia-latam",
-  "ia-costos",
-  "remesas-centroamerica"
+  "ebola-congo"
  ],
  "minuto": [
   [
-   "cocaina-chiapas",
-   "La Marina aseguró más de 1.2 toneladas de cocaína frente a Chiapas."
+   "ucrania-tregua",
+   "Ucrania teme otro gran ataque ruso antes de la tregua de Año Nuevo."
   ],
   [
-   "jornada-40-horas",
-   "La jornada laboral baja a 46 horas semanales el 1 de enero."
+   "iva-frontera-2027",
+   "El IVA seguirá en 8% en las fronteras norte y sur durante todo 2027."
   ],
   [
-   "inflacion-diciembre",
-   "La inflación llegó a 4.68% y el jitomate subió 58% en quince días."
+   "avengers-taquilla",
+   "La nueva Avengers ya suma 1,500 millones de dólares en todo el mundo."
   ],
   [
-   "caminata-espacial",
-   "Dos astronautas salieron en Nochebuena a reparar la Estación Espacial."
+   "dolar-cuba",
+   "El dólar cerró en 19.90 pesos el día del ataque a Cuba."
   ],
   [
-   "dominio-publico",
-   "Drácula y Frankenstein de 1931 pasarán al dominio público en Estados Unidos el 1 de enero."
+   "ejercicio-fibrilacion",
+   "Un año de ejercicio redujo 45% el tiempo con una arritmia común."
   ]
  ]
 }
