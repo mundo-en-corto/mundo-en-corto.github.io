@@ -14,6 +14,18 @@
    "url": "https://www.infobae.com/estados-unidos/2026/12/30/trump-advirtio-que-eeuu-se-reserva-todas-las-opciones-frente-a-cuba-nuestra-paciencia-no-es-ilimitada/",
    "fuentes": [
     [
+     "CBS News",
+     "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+    ],
+    [
+     "CBS News, sobre los drones",
+     "https://www.cbsnews.com/news/cuba-drone-strike-weapons-destroyed-abilities/"
+    ],
+    [
+     "AP, en PBS NewsHour",
+     "https://www.pbs.org/newshour/world/in-havana-neighborhood-doors-are-pocked-by-shrapnel-after-u-s-strike"
+    ],
+    [
      "La Razón",
      "https://www.razon.com.mx/mundo/2026/12/30/ante-aliados-de-al-trump-amaga-con-mas-acciones-en-cuba/"
     ],
@@ -43,6 +55,11 @@
     "El embajador de Cuba ante la ONU, Ernesto Soberón, llamó al ataque una agresión cobarde y negó que la isla tenga armas ofensivas contra Estados Unidos. El reporte oficial cubano se mantiene en una persona herida.",
     "## Dudas en Washington",
     "Dieciocho senadores demócratas exigieron frenar las operaciones y explicar la del 28 de diciembre. Sostienen que el Congreso no la autorizó y que no hay pruebas creíbles que la justifiquen.",
+    "## Qué tan peligrosas eran las armas",
+    "Trump dice que los drones destruidos podían llegar a territorio estadounidense. Aaron MacLean, analista de seguridad de CBS News, lo considera poco probable: a su juicio, las fotos difundidas no muestran una amenaza muy avanzada.",
+    "En Casablanca, el barrio de La Habana junto al astillero atacado, la agencia AP encontró puertas marcadas por la metralla. Al día siguiente la ciudad estaba en calma y los negocios abrieron como siempre.",
+    "## El mundo, dividido",
+    "El Reino Unido dijo que no puede apoyar la acción y Francia la consideró contraria al derecho internacional. Argentina y Colombia la respaldaron. El papa León XIV pidió este miércoles un diálogo sincero y constructivo.",
     "## Qué hace México",
     "La presidenta Claudia Sheinbaum reiteró el rechazo a cualquier intervención militar. En la ONU, el embajador Héctor Vasconcelos propuso un mecanismo para enviar combustible a la isla por razones humanitarias y ofreció facilitar el diálogo junto con la ONU, la región y el Vaticano.",
     "Según Reuters, citada por La Razón, México estaría dispuesto a dar refugio a funcionarios cubanos si eso ayuda a una salida pacífica. No ha recibido ninguna solicitud.",
@@ -115,6 +132,10 @@
    "url": "https://abcnews.com/International/russia-bombards-kyiv-missiles-hours-2nd-holiday-ceasefire/story?id=139255932",
    "fuentes": [
     [
+     "Euronews",
+     "https://es.euronews.com/2026/12/30/rusia-lanza-misiles-contra-kiev-antes-de-la-tregua-de-ano-nuevo"
+    ],
+    [
      "The Kyiv Independent",
      "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
     ],
@@ -128,6 +149,7 @@
     "## Los daños",
     "Una persona murió en la región de Kiev y al menos cinco resultaron heridas entre la capital y sus alrededores. El presidente Volodímir Zelenski dijo que los blancos principales fueron la energía, la calefacción y el agua.",
     "En Krivói Rog, el apagón dejó a 223 mineros bajo tierra. Todos fueron rescatados.",
+    "La red eléctrica ya venía muy dañada: en algunas viviendas de Kiev los cortes llegan a 21 horas al día, según Euronews.",
     "## La versión rusa",
     "El Ministerio de Defensa ruso afirma que atacó objetivos militares, industriales y energéticos en Kiev y Leópolis. También informó que derribó al menos 69 drones ucranianos.",
     "## La tregua",
@@ -138,6 +160,38 @@
    ],
    "para": [
     "internacional",
+    "seguridad",
+    "periodismo"
+   ],
+   "enDesarrollo": true
+  },
+  {
+   "id": "leverkusen-derrumbe",
+   "cat": "mundo",
+   "fecha": "2026-12-30",
+   "titulo": "Sube a ocho la cifra de muertos por el derrumbe de un edificio en Alemania",
+   "resumen": "El inmueble de Leverkusen cayó la madrugada del lunes. La policía investiga una posible explosión provocada, pero la causa no está confirmada.",
+   "dato": "8",
+   "datoTexto": "personas murieron en el derrumbe",
+   "fuente": "Euronews",
+   "url": "https://es.euronews.com/2026/12/30/el-derrumbe-de-leverkusen-deja-ya-8-victimas-mortales",
+   "fuentes": [
+    [
+     "ZDF, televisión pública alemana",
+     "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html"
+    ]
+   ],
+   "cuerpo": [
+    "Los equipos de rescate localizaron este miércoles a la octava víctima mortal del derrumbe de un edificio de viviendas en Leverkusen, en el oeste de Alemania.",
+    "## Qué pasó",
+    "El inmueble, de cuatro pisos y ocho departamentos, se vino abajo el lunes hacia las 3:30 de la madrugada, hora local. Los vecinos escucharon un fuerte estruendo. Una persona salió por su cuenta y otras tres fueron rescatadas con vida y llevadas al hospital.",
+    "## El rescate",
+    "Unas 250 personas trabajaron en el lugar con excavadoras, perros, drones, micrófonos y cámaras. Encontraron material con asbesto, por lo que usaron mascarillas y pidieron a los vecinos cerrar puertas y ventanas.",
+    "## La investigación",
+    "La policía y la fiscalía investigan a un residente de 56 años por la sospecha de que provocó una explosión. Está hospitalizado, grave, y no ha podido declarar. Las autoridades recuerdan que rige la presunción de inocencia y que siguen abiertas todas las líneas."
+   ],
+   "para": [
+    "construccion",
     "seguridad",
     "periodismo"
    ],
@@ -165,6 +219,10 @@
     [
      "La Razón, sobre el petróleo",
      "https://www.razon.com.mx/negocios/2026/12/30/petroleo-cae-por-baja-actividad-pese-a-ormuz/"
+    ],
+    [
+     "Reuters, en gCaptain",
+     "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/"
     ]
    ],
    "cuerpo": [
@@ -175,6 +233,7 @@
     "La naviera catarí Nakilat confirmó un caso distinto. Su buque de gas natural licuado Bu Samra fue alcanzado el lunes por objetos no identificados. Tuvo daños, pero la tripulación está a salvo. La empresa revisa si hubo contaminación.",
     "## La versión de Estados Unidos",
     "El Comando Central informó que el lunes destruyó una embarcación iraní sin tripulantes que, según sospecha, iba a colocar minas en la zona.",
+    "Washington ya había rechazado un anuncio parecido. El 13 de diciembre, cuando Irán habló de cinco petroleros dañados, el Comando Central respondió que ningún barco ha chocado con minas en las rutas reconocidas internacionalmente.",
     "## Negociación detenida",
     "Teherán condiciona el diálogo con Washington a que se levanten las sanciones y termine el bloqueo naval. La propuesta estadounidense no incluye ninguno de los dos puntos.",
     "## El petróleo no subió",
@@ -341,6 +400,36 @@
     "ciberseguridad",
     "sistemas",
     "turismo"
+   ]
+  },
+  {
+   "id": "taiwan-chips-trump",
+   "cat": "asia",
+   "fecha": "2026-12-29",
+   "titulo": "Taiwán responde a Trump, que sugirió que la isla es parte de China",
+   "resumen": "El gobierno taiwanés llamó erróneos esos comentarios. En el fondo está la fabricación de los chips que mueven la inteligencia artificial.",
+   "dato": "78%",
+   "datoTexto": "crecieron las ventas de Taiwán a Estados Unidos en 2025",
+   "fuente": "AP, en PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/world/taiwan-pushes-back-against-trumps-suggestions-the-island-is-part-of-china",
+   "cuerpo": [
+    "El Ministerio de Exteriores de Taiwán rechazó el martes las declaraciones recientes de Donald Trump que presentan a la isla como parte de China. Su portavoz, Hsiao Kuang-wei, dijo que no ayudan a la cooperación entre ambos en la industria de los chips.",
+    "## Qué dijo Trump",
+    "Al menos dos veces en los últimos días sugirió que Taiwán pertenece a China. Una de ellas fue el domingo, en un mensaje sobre una ley de control de exportaciones, al hablar de dónde se fabrican los chips.",
+    "## Por qué importa",
+    "Taiwán se gobierna por su cuenta, pero Pekín lo considera territorio suyo. Estados Unidos reconoce que esa es la postura china, sin respaldarla de forma expresa. Por eso cada palabra de un presidente estadounidense se revisa con cuidado.",
+    "## La respuesta de la isla",
+    "El presidente Lai Ching-te recibió el martes a la congresista estadounidense Young Kim e insistió en que Taiwán es Taiwán. Un día antes, su canciller había recordado que los planes de Estados Unidos en inteligencia artificial necesitan a la isla.",
+    "## El peso de los chips",
+    "Las exportaciones taiwanesas subieron casi 35% en 2025, y las dirigidas a Estados Unidos, 78%. Las impulsó la demanda de inteligencia artificial, con empresas como TSMC y Foxconn al frente.",
+    "## El antecedente",
+    "Este mes, tras una cena de Trump con Xi Jinping en Florida, China aseguró que el estadounidense no apoyaba las posturas del líder taiwanés. El Departamento de Estado calificó esa versión de inexacta y dijo que su política no ha cambiado."
+   ],
+   "para": [
+    "internacional",
+    "electronica",
+    "comercio-exterior",
+    "periodismo"
    ]
   },
   {
@@ -806,6 +895,34 @@
    ]
   },
   {
+   "id": "dolar-anual-2026",
+   "cat": "finanzas",
+   "fecha": "2026-12-29",
+   "titulo": "El dólar va camino a su mejor año desde 2024",
+   "resumen": "Un índice que lo compara con otras monedas sube más de 5%. La Reserva Federal elevó su tasa dos veces y el mercado espera más alzas.",
+   "dato": "5%",
+   "datoTexto": "o más sube en 2026 el índice del dólar de Bloomberg",
+   "fuente": "Bloomberg Línea",
+   "url": "https://www.bloomberglinea.com/mercados/dolar-se-encamina-a-cerrar-su-mejor-ano-desde-2024-y-los-inversores-apuestan-por-nuevas-alzas-de-tasas/",
+   "cuerpo": [
+    "El dólar está por cerrar 2026 con una ganancia de más de 5% frente a un grupo de monedas, según el índice de Bloomberg. Casi todas las divisas principales perdieron terreno; el euro y el franco suizo fueron las más golpeadas.",
+    "## Por qué subió",
+    "El año empezó con un dólar débil. La tendencia cambió a finales de febrero, tras el ataque de Estados Unidos a Irán, que encareció el petróleo y aumentó la expectativa de tasas de interés más altas.",
+    "La Reserva Federal, el banco central estadounidense, terminó subiendo su tasa dos veces. Una tasa mayor suele atraer dinero hacia inversiones en dólares.",
+    "## Qué espera el mercado",
+    "Los inversionistas dan por probables otras dos alzas en 2027. Los fondos especulativos llevan 41 semanas seguidas apostando a favor del dólar, la racha más larga desde 2022.",
+    "## La cautela",
+    "No todos ven el camino libre. Tracy Chen, de Franklin Templeton, advierte que hay demasiadas apuestas en la misma dirección y que podría venir un retroceso a corto plazo."
+   ],
+   "para": [
+    "economia",
+    "finanzas",
+    "comercio-exterior",
+    "administracion",
+    "turismo"
+   ]
+  },
+  {
    "id": "google-gemini-robo",
    "cat": "ciberseguridad",
    "fecha": "2026-12-29",
@@ -855,6 +972,42 @@
      "Por aclarar",
      "Si se robaron los pesos de los modelos y quién fue"
     ]
+   ]
+  },
+  {
+   "id": "corea-norte-cripto",
+   "cat": "ciberseguridad",
+   "fecha": "2026-12-30",
+   "titulo": "Seúl calcula que Corea del Norte robó 7 mil millones de dólares en criptomonedas en 2026",
+   "resumen": "Sería su mayor botín hasta ahora. Casi todo salió de un solo golpe, el de Binance en octubre. Pyongyang lo niega.",
+   "dato": "7 mil millones",
+   "datoTexto": "de dólares en criptomonedas, según la inteligencia surcoreana",
+   "fuente": "Al Jazeera, con información de AFP y Reuters",
+   "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says",
+   "fuentes": [
+    [
+     "Yonhap, en Korea JoongAng Daily",
+     "https://www.koreajoongangdaily.com/korea/north-korea-drove-83-of-crypto-theft-in-2026-report-says/13025063"
+    ]
+   ],
+   "cuerpo": [
+    "El Servicio Nacional de Inteligencia de Corea del Sur atribuye a Corea del Norte el robo de unos 7 mil millones de dólares en criptomonedas durante 2026, una cifra récord. Lo informó en su balance anual de amenazas digitales.",
+    "## El golpe a Binance",
+    "La mayor parte corresponde al ataque contra la plataforma Binance, que en octubre reportó la pérdida de unos 6,300 millones. El FBI responsabilizó a hackers ligados a Pyongyang. La empresa prometió cubrir todas las pérdidas.",
+    "Una primera investigación apunta a que el intruso entró por la computadora portátil de un ingeniero.",
+    "## Otra medición",
+    "La firma de análisis TRM Labs llegó a una cifra parecida: 7,410 millones hasta el 7 de diciembre, 83% de todo lo robado en el mundo mediante hackeos de criptomonedas. También calcula que en noviembre ya se habían recuperado casi 3 mil millones de lo sustraído a Binance.",
+    "## La respuesta de Pyongyang",
+    "Corea del Norte rechaza las acusaciones. Kim Yo-jong, hermana del líder Kim Jong-un, las llamó absurdas.",
+    "## Cómo atacan ahora",
+    "Según la agencia surcoreana, los atacantes dependen menos del correo electrónico y más de fallas en programas, equipos de seguridad y proveedores con poca protección. Para 2027 espera que la inteligencia artificial haga más grandes y encadenados los daños."
+   ],
+   "para": [
+    "ciberseguridad",
+    "sistemas",
+    "finanzas",
+    "seguridad",
+    "internacional"
    ]
   },
   {
