@@ -1,59 +1,99 @@
 {
- "actualizado": "2026-12-29",
- "portada": "cuba-onu",
+ "actualizado": "2026-12-30",
+ "portada": "cuba-opciones",
  "noticias": [
+  {
+   "id": "cuba-opciones",
+   "cat": "america",
+   "fecha": "2026-12-30",
+   "titulo": "Trump avisa a Cuba que su paciencia «no es ilimitada» mientras Rubio habla con La Habana",
+   "resumen": "Estados Unidos no descarta otro ataque, aunque dice que las conversaciones van bien. México ofrece ayudar al diálogo y propone llevar combustible a la isla con apoyo de la ONU.",
+   "dato": "32",
+   "datoTexto": "bombas lanzó Estados Unidos sobre el puerto de La Habana, según Trump",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/trump-advirtio-que-eeuu-se-reserva-todas-las-opciones-frente-a-cuba-nuestra-paciencia-no-es-ilimitada/",
+   "fuentes": [
+    [
+     "La Razón",
+     "https://www.razon.com.mx/mundo/2026/12/30/ante-aliados-de-al-trump-amaga-con-mas-acciones-en-cuba/"
+    ],
+    [
+     "El Dínamo",
+     "https://eldinamo.cl/mundo/2026/12/30/tras-bombardeo-en-cuba-trump-valoro-contactos-de-rubio-pero-se-resevo-todas-las-opciones"
+    ],
+    [
+     "Público",
+     "https://www.publico.es/internacional/america-latina/ultima-hora-ataque-eeuu-cuba-directo.html"
+    ],
+    [
+     "La Razón, sobre México en la ONU",
+     "https://www.razon.com.mx/mexico/2026/12/30/mexico-defiende-en-la-onu-soberania-de-cuba/"
+    ],
+    [
+     "La Razón, sobre los vuelos",
+     "https://www.razon.com.mx/negocios/2026/12/30/faa-flexibiliza-restricciones-aereas-en-cuba/"
+    ]
+   ],
+   "cuerpo": [
+    "Tras el bombardeo del lunes en La Habana, Donald Trump combinó la amenaza con la negociación. El martes, ante aliados latinoamericanos reunidos en Mar-a-Lago, dijo que su país se reserva todas las opciones frente a Cuba y que su paciencia «no es ilimitada».",
+    "## Hay conversaciones",
+    "Trump aseguró que el secretario de Estado, Marco Rubio, habla a diario con representantes cubanos para transmitir las condiciones de Washington. Calificó esos contactos de muy buenos.",
+    "The New York Times, citado por el diario español Público, informó de una llamada breve de Rubio con un nieto de Raúl Castro. En ella habría repetido que puede haber más acciones militares si no hay avances.",
+    "## La respuesta cubana",
+    "El embajador de Cuba ante la ONU, Ernesto Soberón, llamó al ataque una agresión cobarde y negó que la isla tenga armas ofensivas contra Estados Unidos. El reporte oficial cubano se mantiene en una persona herida.",
+    "## Dudas en Washington",
+    "Dieciocho senadores demócratas exigieron frenar las operaciones y explicar la del 28 de diciembre. Sostienen que el Congreso no la autorizó y que no hay pruebas creíbles que la justifiquen.",
+    "## Qué hace México",
+    "La presidenta Claudia Sheinbaum reiteró el rechazo a cualquier intervención militar. En la ONU, el embajador Héctor Vasconcelos propuso un mecanismo para enviar combustible a la isla por razones humanitarias y ofreció facilitar el diálogo junto con la ONU, la región y el Vaticano.",
+    "Según Reuters, citada por La Razón, México estaría dispuesto a dar refugio a funcionarios cubanos si eso ayuda a una salida pacífica. No ha recibido ninguna solicitud.",
+    "Morena convocó a una concentración en solidaridad con Cuba el domingo 3 de enero, a las 11:00 a. m., en el Monumento a la Revolución.",
+    "## Vuelos",
+    "Estados Unidos redujo la zona aérea restringida: ahora abarca partes del oriente de Cuba, hasta la 1:00 p. m. de este miércoles, hora de Ciudad de México. Viva calcula reanudar vuelos el 2 de enero si hay condiciones. Aeroméxico extendió hasta el 3 de enero los cambios sin penalización para ciertos boletos."
+   ],
+   "para": [
+    "periodismo",
+    "internacional",
+    "seguridad",
+    "turismo"
+   ],
+   "hora": "6:00 a. m.",
+   "enDesarrollo": true,
+   "imagen": "habana-calle"
+  },
   {
    "id": "cuba-onu",
    "cat": "america",
    "fecha": "2026-12-29",
-   "hora": "6:00 a. m.",
-   "enDesarrollo": true,
-   "titulo": "La ONU se reúne de urgencia por el ataque de Estados Unidos a Cuba",
-   "resumen": "El Consejo de Seguridad está convocado hoy a las 9:00 a. m., hora de Ciudad de México. Trump no descarta otro ataque, La Habana dice que no cederá y México se ofrece como mediador.",
-   "dato": "9:00 a. m.",
-   "datoTexto": "es la hora de la reunión de la ONU, en tiempo de Ciudad de México",
-   "fuente": "La Razón",
-   "url": "https://www.razon.com.mx/mundo/2026/12/29/trump-justifica-ataque-en-cuba-mayoria-condena-y-pide-frenar-ofensiva/",
+   "titulo": "La ONU cierra sin votar su reunión de urgencia sobre el ataque a Cuba",
+   "resumen": "Más de 30 países hablaron durante tres horas. La mayoría rechazó el bombardeo, pero no hubo resolución ni declaración conjunta.",
+   "dato": "0",
+   "datoTexto": "resoluciones se votaron en el Consejo de Seguridad",
+   "fuente": "Estrella Digital",
+   "url": "https://www.estrelladigital.es/mundo/consejo-seguridad-onu-cuba-sin-votacion-guterres-waltz-ataque-estados-unidos/20261229213000456016.html",
    "fuentes": [
     [
-     "AFP, en Arab News",
-     "https://www.arabnews.pk/world/un-security-council-to-hold-emergency-meeting-on-cuba-on-tuesday-at-1500-gmt-russian-mission-3011326"
+     "La Razón",
+     "https://www.razon.com.mx/mexico/2026/12/30/mexico-defiende-en-la-onu-soberania-de-cuba/"
     ],
     [
-     "ABC News",
-     "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
-    ],
-    [
-     "Filo.news",
-     "https://www.filo.news/noticia/2026/12/29/el-consejo-de-seguridad-de-la-onu-se-reune-de-emergencia-por-el-ataque-de-ee-uu-a-cuba"
-    ],
-    [
-     "14ymedio",
-     "https://www.14ymedio.com/cuba/evacuacion-embajada-ee-uu-cuba_1_1135092.html"
-    ],
-    [
-     "Prensa Libre",
-     "https://www.prensalibre.com/internacional/en-vivo-ataque-de-ee-uu-contra-cuba-trump-afirma-que-ofensiva-es-para-eliminar-programa-de-drones-y-misiles-ofensivos-breaking/"
+     "Público",
+     "https://www.publico.es/internacional/america-latina/ultima-hora-ataque-eeuu-cuba-directo.html"
     ]
    ],
    "cuerpo": [
-    "El Consejo de Seguridad de la ONU tiene prevista para este martes una reunión de emergencia sobre el bombardeo estadounidense en La Habana. La pidieron Cuba, Rusia y China, y Francia apoyó la convocatoria.",
-    "## Qué llega a la mesa",
-    "El secretario general, António Guterres, sostiene que el ataque violó el derecho internacional y llamó a bajar la tensión. Es la tercera sesión urgente del año por acciones militares de Estados Unidos, después de las de Venezuela, en enero, e Irán, en febrero.",
-    "## Qué dice Washington",
-    "Donald Trump asegura que se destruyeron instalaciones donde se fabricaban drones y misiles. Reconoció que no había señales de un ataque inminente contra su país. Dijo que está preparado para «ir hasta el final» y que no se pone plazos.",
-    "Según fuentes citadas por ABC News, su gobierno admitió ante legisladores que Cuba no planeaba un ataque inmediato, pero defendió el bombardeo como una medida preventiva.",
-    "## Qué dice La Habana",
-    "El presidente Miguel Díaz-Canel niega que su país tenga o desarrolle armas ofensivas contra Estados Unidos y afirma que no habrá rendición. El reporte oficial cubano se mantiene en una persona herida.",
-    "Cuba rompió relaciones diplomáticas el lunes y ordenó la salida del personal estadounidense. La evacuación de la embajada podría tardar entre tres y cuatro días, según Fox News.",
-    "## La posición de México",
-    "La presidenta Claudia Sheinbaum habló por teléfono con Guterres y con Díaz-Canel, respaldó la reunión y ofreció los buenos oficios de México. Ninguno de los dos gobiernos ha pedido formalmente esa mediación.",
-    "## Un mundo dividido",
-    "China, Rusia, Francia, Brasil, España, Alemania e Italia condenaron o cuestionaron el ataque. Argentina y Colombia lo respaldaron.",
-    "En Estados Unidos, los demócratas quieren limitar por ley el uso de la fuerza cuando se instale el nuevo Congreso, la próxima semana. El senador Chris Coons pidió que el secretario de Estado, Marco Rubio, comparezca el 27 de enero.",
-    "## Vuelos",
-    "American Airlines suspendió sus vuelos a Cuba hasta el 1 de enero. Aeroméxico y Viva también cancelaron los suyos. Quien tenga un viaje debe confirmar con su aerolínea.",
-    "Esta nota se escribió antes de la reunión, y la situación puede cambiar durante el día."
+    "El Consejo de Seguridad de la ONU terminó el martes su sesión de emergencia sobre Cuba sin poner a votación ningún texto. La reunión la pidió La Habana, con apoyo de Rusia y China.",
+    "## Guterres: fue ilegal",
+    "El secretario general, António Guterres, afirmó que el ataque viola la Carta de la ONU, que prohíbe usar la fuerza contra otro país. Pidió no emprender más acciones militares y asegurar comida, medicinas y energía para la población cubana.",
+    "## Lo que mostró Estados Unidos",
+    "El embajador Mike Waltz presentó imágenes de embarcaciones y sumergibles sin tripulación que, según dijo, se fabricaban en la isla y amenazaban la navegación y bases militares.",
+    "## Lo que respondió Cuba",
+    "El embajador Ernesto Soberón calificó esa versión de falsa. Sostuvo que las bombas cayeron en una instalación militar dentro de una zona muy poblada, y que el ejército está listo para defenderse.",
+    "## Las posturas",
+    "Rusia y China fueron los países más críticos y exigieron levantar el embargo. Brasil y Uruguay condenaron la operación. Colombia respondió que la soberanía «no es un cheque en blanco». Panamá ofreció su territorio para que ambos gobiernos dialoguen.",
+    "## México",
+    "El embajador Héctor Vasconcelos exigió respeto absoluto a la soberanía cubana y propuso facilitar el envío de combustible por razones humanitarias. México no forma parte del Consejo en este momento.",
+    "## Qué podría seguir",
+    "El economista Jeffrey Sachs, invitado a la sesión, sugirió votar una condena y, si Estados Unidos la veta, llevar el tema a la Asamblea General. Hasta el cierre de la reunión no había una votación convocada."
    ],
    "imagen": "onu",
    "para": [
@@ -61,6 +101,976 @@
     "internacional",
     "seguridad",
     "turismo"
+   ]
+  },
+  {
+   "id": "ucrania-tregua",
+   "cat": "mundo",
+   "fecha": "2026-12-30",
+   "titulo": "Rusia lanza un ataque masivo contra Ucrania horas antes de la tregua de Año Nuevo",
+   "resumen": "Murió una persona cerca de Kiev y unas 420 mil familias se quedaron sin luz. La pausa de 48 horas empieza hoy a las 3:01 p. m., hora de Ciudad de México.",
+   "dato": "420 mil",
+   "datoTexto": "familias se quedaron sin electricidad",
+   "fuente": "ABC News",
+   "url": "https://abcnews.com/International/russia-bombards-kyiv-missiles-hours-2nd-holiday-ceasefire/story?id=139255932",
+   "fuentes": [
+    [
+     "The Kyiv Independent",
+     "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
+    ],
+    [
+     "Infobae, con información de AFP",
+     "https://www.infobae.com/america/mundo/2026/12/30/rusia-lanzo-nuevos-ataques-con-misiles-contra-kiev-horas-antes-de-tregua-de-ano-nuevo/"
+    ]
+   ],
+   "cuerpo": [
+    "El ataque que Ucrania esperaba llegó la madrugada de este miércoles. Rusia lanzó 55 misiles y 350 drones, según la fuerza aérea ucraniana, que dice haber detenido la mayoría.",
+    "## Los daños",
+    "Una persona murió en la región de Kiev y al menos cinco resultaron heridas entre la capital y sus alrededores. El presidente Volodímir Zelenski dijo que los blancos principales fueron la energía, la calefacción y el agua.",
+    "En Krivói Rog, el apagón dejó a 223 mineros bajo tierra. Todos fueron rescatados.",
+    "## La versión rusa",
+    "El Ministerio de Defensa ruso afirma que atacó objetivos militares, industriales y energéticos en Kiev y Leópolis. También informó que derribó al menos 69 drones ucranianos.",
+    "## La tregua",
+    "La pausa dura 48 horas, fue mediada por Estados Unidos y empieza a las 11:01 de la noche en Kiev. Es la segunda de tres; la última está prevista para la Navidad ortodoxa, a principios de enero.",
+    "En la primera, en Navidad, bajó la intensidad de los combates, aunque los misiles volvieron a Kiev cerca de una hora después de que terminó.",
+    "## Canje de prisioneros",
+    "Entre hoy y mañana está previsto un intercambio de 1,400 prisioneros en Bielorrusia, 700 de cada lado. Trump lo describió como el mayor desde que empezó la guerra, en 2022."
+   ],
+   "para": [
+    "internacional",
+    "seguridad",
+    "periodismo"
+   ],
+   "enDesarrollo": true
+  },
+  {
+   "id": "ormuz-petroleros",
+   "cat": "medio-oriente",
+   "fecha": "2026-12-29",
+   "titulo": "Irán afirma que tres petroleros chocaron con minas en el estrecho de Ormuz",
+   "resumen": "La versión viene de la Guardia Revolucionaria y no tiene confirmación independiente. Una empresa de Catar sí confirmó daños en uno de sus barcos de gas.",
+   "dato": "25%",
+   "datoTexto": "del comercio mundial de petróleo pasa por el estrecho, según La Razón",
+   "fuente": "Asharq Al-Awsat",
+   "url": "https://english.aawsat.com/world/5358062-iran-says-3-oil-tankers-struck-mines-strait-hormuz",
+   "fuentes": [
+    [
+     "La Razón",
+     "https://www.razon.com.mx/mundo/2026/12/30/arde-el-estrecho-de-ormuz-se-incendian-tres-petroleros/"
+    ],
+    [
+     "Arab Times",
+     "https://www.arabtimesonline.com/news/three-tankers-hit-by-iranian-mines-qatar-lng-vessel-damaged/"
+    ],
+    [
+     "La Razón, sobre el petróleo",
+     "https://www.razon.com.mx/negocios/2026/12/30/petroleo-cae-por-baja-actividad-pese-a-ormuz/"
+    ]
+   ],
+   "cuerpo": [
+    "La fuerza naval de la Guardia Revolucionaria de Irán informó el martes que tres buques petroleros se incendiaron al tocar minas en el estrecho de Ormuz. Dijo que intentaban pasar por rutas no autorizadas y que llevaban protección aérea de Estados Unidos.",
+    "## Lo que se sabe y lo que no",
+    "Irán ubicó un barco al norte del puerto omaní de Jasab y dos en la parte occidental del estrecho. No dio los nombres de los buques ni informó si hubo víctimas.",
+    "## El barco de Catar",
+    "La naviera catarí Nakilat confirmó un caso distinto. Su buque de gas natural licuado Bu Samra fue alcanzado el lunes por objetos no identificados. Tuvo daños, pero la tripulación está a salvo. La empresa revisa si hubo contaminación.",
+    "## La versión de Estados Unidos",
+    "El Comando Central informó que el lunes destruyó una embarcación iraní sin tripulantes que, según sospecha, iba a colocar minas en la zona.",
+    "## Negociación detenida",
+    "Teherán condiciona el diálogo con Washington a que se levanten las sanciones y termine el bloqueo naval. La propuesta estadounidense no incluye ninguno de los dos puntos.",
+    "## El petróleo no subió",
+    "A pesar de los incidentes, el barril de Brent bajó 1.02% el martes, a 87.09 dólares, en una jornada con pocas operaciones."
+   ],
+   "para": [
+    "internacional",
+    "seguridad",
+    "energia",
+    "transporte",
+    "periodismo",
+    "comercio-exterior"
+   ],
+   "enDesarrollo": true
+  },
+  {
+   "id": "rentas-cdmx",
+   "cat": "mexico",
+   "fecha": "2026-12-30",
+   "titulo": "Así funcionará el registro de rentas de Ciudad de México",
+   "resumen": "La nueva ley local entra en vigor en junio. El inquilino podrá saber cuánto pagaba el anterior y habrá multas por aumentos indebidos.",
+   "dato": "19 jun",
+   "datoTexto": "de 2027 entra en vigor la Ley de Rentas Justas",
+   "fuente": "La Razón",
+   "url": "https://www.razon.com.mx/ciudad/2026/12/30/apuestan-por-registro-digital-para-evitar-alzas-abusivas-en-las-rentas/",
+   "fuentes": [
+    [
+     "La Razón, balance del gobierno local",
+     "https://www.razon.com.mx/ciudad/2026/12/30/cierra-cdmx-el-ano-con-menos-homicidios-en-2-decadas-brugada-2/"
+    ]
+   ],
+   "cuerpo": [
+    "Los contratos de renta de vivienda en la capital tendrán que inscribirse en un registro digital. El secretario de Vivienda, Inti Muñoz Santini, explicó a La Razón cómo operará la Ley de Rentas Justas, publicada el 21 de diciembre en la Gaceta Oficial.",
+    "## Qué cambia para quien renta",
+    "Quien llegue a una vivienda podrá conocer la renta que pagaba el ocupante anterior. El propietario deberá registrar el contrato y entregar una constancia.",
+    "Una Defensoría Inquilinaria dará asesoría gratuita, mediará en conflictos y revisará los aumentos extraordinarios.",
+    "## Cuánto puede subir la renta",
+    "El límite anual es la inflación. Podrá autorizarse hasta dos puntos porcentuales más si el dueño demuestra obras de mejora por al menos 4% del valor catastral, y solo una vez cada cuatro años.",
+    "## Multas",
+    "No registrar a tiempo o no dar la constancia costará de uno a tres meses de renta. Aumentar por encima de lo permitido, entre 100 y 400 UMA.",
+    "## Las fechas",
+    "El gobierno tendrá un plazo de 90 días para emitir el reglamento, crear la Defensoría y poner en marcha la plataforma. Los contratos vigentes deberán inscribirse en los 30 días siguientes a que empiece a funcionar.",
+    "## El debate",
+    "La oposición sostiene que la ley ataca la propiedad privada. El secretario lo niega y descarta congelar las rentas. Según los datos que citó el diario, los alquileres han subido 62.3% desde 2021."
+   ],
+   "para": [
+    "derecho",
+    "arquitectura",
+    "construccion",
+    "trabajo-social",
+    "gobierno",
+    "economia"
+   ],
+   "ficha": [
+    [
+     "Publicación",
+     "21 de diciembre de 2026, Gaceta Oficial de la Ciudad de México"
+    ],
+    [
+     "En vigor",
+     "19 de junio de 2027"
+    ],
+    [
+     "A quién afecta",
+     "Inquilinos y propietarios de vivienda en Ciudad de México"
+    ]
+   ]
+  },
+  {
+   "id": "clima-fin-de-ano",
+   "cat": "mexico",
+   "fecha": "2026-12-30",
+   "titulo": "Fin de año helado en el norte y un nuevo frente frío para el 1 de enero",
+   "resumen": "Hoy sigue el frío y llueve fuerte en Veracruz y Oaxaca. La madrugada del jueves será la más fría en las sierras de Chihuahua y Durango.",
+   "dato": "−15 °C",
+   "datoTexto": "es la mínima prevista para el jueves en las sierras de Chihuahua y Durango",
+   "fuente": "N+",
+   "url": "https://www.nmas.com.mx/clima/como-estara-el-clima-este-miercoles-30-diciembre-2026-seguira-el-ambiente-frio-y-las-lluvias-fuertes/",
+   "fuentes": [
+    [
+     "TV Azteca",
+     "https://www.tvazteca.com/aztecanoticias/otro-frente-frio-llegara-a-mexico-en-ano-nuevo-habra-lluvias-intensas-nieve-y-temperaturas-minimas-de-15-c/"
+    ],
+    [
+     "Infobae",
+     "https://www.infobae.com/mexico/2026/12/30/en-vivo-clima-mexico-hoy-miercoles-30-de-diciembre-masa-de-aire-polar-provocara-heladas-y-lluvias-fuertes/"
+    ]
+   ],
+   "cuerpo": [
+    "Una masa de aire polar mantiene el frío en buena parte del país. Por la tarde la temperatura empezará a subir, pero las noches y madrugadas seguirán heladas.",
+    "## Hoy, miércoles 30",
+    "Se esperan lluvias fuertes en el sur de Veracruz y el oriente de Oaxaca, y chubascos en Chiapas, Tabasco y Quintana Roo. Habrá heladas en las sierras de más de 15 estados.",
+    "En Jalisco, Colima, Michoacán, Guerrero y la costa de Chiapas, en cambio, habrá máximas de 35 a 40 grados.",
+    "## Jueves 31",
+    "La madrugada será la más fría: entre −15 y −10 grados en zonas altas de Chihuahua y Durango.",
+    "## Viernes 1 de enero",
+    "Un nuevo frente frío llegará al noroeste, con lluvias de muy fuertes a intensas, rachas de hasta 100 kilómetros por hora y posible nieve o aguanieve en la montaña. El centro estará más seco.",
+    "## Si vas a viajar",
+    "Revisa el pronóstico antes de salir y maneja con cuidado si hay niebla. Las previsiones pueden cambiar."
+   ],
+   "para": [
+    "campo",
+    "transporte",
+    "turismo",
+    "construccion"
+   ]
+  },
+  {
+   "id": "mexicanos-rusia",
+   "cat": "mexico",
+   "fecha": "2026-12-29",
+   "titulo": "México pide a Rusia y Ucrania terminar los contratos de mexicanos en la guerra",
+   "resumen": "Algunos habrían sido enganchados con ofertas de trabajo falsas. Las autoridades han recibido 79 denuncias.",
+   "dato": "79",
+   "datoTexto": "denuncias por presunto reclutamiento, según Gobernación",
+   "fuente": "La Jornada",
+   "url": "https://www.jornada.com.mx/noticia/2026/12/29/politica/mexico-pide-a-rusia-y-ucrania-terminar-contratos-militares-de-mexicanos-involucrados-en-la-guerra",
+   "fuentes": [],
+   "cuerpo": [
+    "La Secretaría de Relaciones Exteriores solicitó a Rusia y Ucrania que ayuden a terminar los contratos militares de ciudadanos mexicanos. El canciller Roberto Velasco se reunió por separado con los embajadores de los dos países.",
+    "## Qué pidió",
+    "Localizar a los connacionales, informar sobre su salud y situación legal, facilitar su regreso e impedir nuevos reclutamientos. Cada caso se revisará por separado y a petición de la persona. México no puede cancelar los contratos por su cuenta.",
+    "## Cuántos son",
+    "No hay una cifra definitiva. El 11 de diciembre, la presidenta Claudia Sheinbaum habló de unas 80 personas identificadas en Rusia. Días después, Gobernación reportó 79 denuncias. La cancillería aclara que sus registros no son un censo.",
+    "## Cuidado con las ofertas",
+    "El gobierno recomienda verificar cualquier empleo en el extranjero y no viajar a zonas de conflicto. Investigar los posibles delitos cometidos en México corresponde a las fiscalías."
+   ],
+   "para": [
+    "internacional",
+    "derecho",
+    "seguridad",
+    "trabajo-social",
+    "periodismo"
+   ]
+  },
+  {
+   "id": "corea-datos-migracion",
+   "cat": "asia",
+   "fecha": "2026-12-29",
+   "titulo": "Corea del Sur sufre una posible filtración de 398 mil registros de extranjeros",
+   "resumen": "Los ataques alcanzaron tres sitios de migración. Quien pidió visa o permiso electrónico de viaje podría estar entre los afectados.",
+   "dato": "398 mil",
+   "datoTexto": "registros de personas extranjeras pudieron quedar expuestos",
+   "fuente": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/southkorea/law-crime/20261229/about-398000-records-of-foreign-nationals-likely-leaked-in-cyberattacks-on-immigration-site",
+   "fuentes": [
+    [
+     "The Star",
+     "https://www.thestar.com.my/news/world/2026/12/29/south-korea-says-398000-foreigners039-personal-information-leaked-in-website-hacks"
+    ]
+   ],
+   "cuerpo": [
+    "El Ministerio de Justicia de Corea del Sur informó el martes que varios ciberataques de mediados de diciembre probablemente expusieron unos 398 mil registros de personas extranjeras.",
+    "## Qué sitios fueron",
+    "Los afectados son el portal de visas, el del permiso electrónico de viaje, conocido como K-ETA, y Hi Korea, donde se hacen trámites de residencia.",
+    "La mayor parte son solicitudes de visa, unas 352 mil. Otras 34 mil corresponden a estancias en el país y cerca de 12 mil al permiso electrónico.",
+    "## Qué datos",
+    "En visas y permisos pudieron quedar expuestos el nombre, la fecha de nacimiento, la nacionalidad, el número de pasaporte y los datos de contacto. En Hi Korea, la situación migratoria y la fecha límite de estancia. No es igual en todos los casos.",
+    "## Qué hizo el gobierno",
+    "El ministerio se disculpó, avisó a los posibles afectados y pidió una investigación policial. También publicó avisos en los sitios para quienes no pudo localizar."
+   ],
+   "para": [
+    "internacional",
+    "ciberseguridad",
+    "sistemas",
+    "turismo"
+   ]
+  },
+  {
+   "id": "goteo-precios",
+   "cat": "congreso",
+   "fecha": "2026-12-29",
+   "titulo": "El Senado tiene pendiente la reforma para mostrar el precio total desde el inicio",
+   "resumen": "Los diputados la aprobaron por unanimidad el 8 de diciembre. Busca frenar los cargos que aparecen al final de una compra en línea.",
+   "dato": "444",
+   "datoTexto": "diputados votaron a favor y ninguno en contra",
+   "fuente": "La Razón",
+   "url": "https://www.razon.com.mx/mexico/2026/12/29/monreal-impulsa-reforma-contra-el-goteo-de-precios-en-plataformas-digitales/",
+   "fuentes": [
+    [
+     "La Crónica",
+     "https://www.cronica.com.mx/nacional/2026/12/08/diputados-aprueban-frenar-el-goteo-de-precios-en-plataformas-digitales/"
+    ]
+   ],
+   "cuerpo": [
+    "Un boleto anunciado en 500 pesos que cuesta más al pagar es un ejemplo de lo que se conoce como goteo de precios. Una reforma a la Ley Federal de Protección al Consumidor quiere impedirlo, pero aún falta que la vote el Senado.",
+    "## Qué obligaría a hacer",
+    "Precio completo: quien venda tendría que mostrar desde la primera oferta el total con impuestos, comisiones y cargos obligatorios, al menos con el mismo tamaño que cualquier otro precio.",
+    "Cargos variables: si un costo no se puede conocer de antemano, habría que avisar que existe, cómo se calcula y en qué rango estará. No podría cobrarse más del máximo anunciado, salvo que el cliente cambie su pedido.",
+    "Extras: propinas, seguros, garantías o donativos no podrían venir ya sumados. El comprador tendría que elegirlos.",
+    "Confirmación: el total se mostraría otra vez antes de pedir los datos de pago.",
+    "## Si cobran de más",
+    "El vendedor tendría 10 días hábiles para devolver o abonar los cargos indebidos.",
+    "## Qué falta",
+    "El dictamen agrega las fracciones X y XI al artículo 76 Bis. Si el Senado lo aprueba sin cambios, pasaría al Ejecutivo para su publicación. Por ahora no es obligatorio."
+   ],
+   "para": [
+    "derecho",
+    "comercio",
+    "mercadotecnia",
+    "negocio-propio",
+    "administracion",
+    "gobierno",
+    "turismo",
+    "sistemas"
+   ],
+   "etapa": 1,
+   "leyes": [
+    "157"
+   ],
+   "ficha": [
+    [
+     "Avance",
+     "Aprobada por la Cámara de Diputados; pendiente en el Senado"
+    ],
+    [
+     "Votación",
+     "444 a favor, el 8 de diciembre de 2026"
+    ],
+    [
+     "Ley que cambiaría",
+     "Federal de Protección al Consumidor, artículo 76 Bis"
+    ],
+    [
+     "A quién afecta",
+     "Consumidores, tiendas en línea y plataformas"
+    ]
+   ]
+  },
+  {
+   "id": "miscelanea-2027",
+   "cat": "contabilidad",
+   "fecha": "2026-12-29",
+   "titulo": "Ya se publicó la Miscelánea Fiscal 2027: esto cambia desde enero",
+   "resumen": "Las reglas del SAT salieron el 29 de diciembre. Aplazan la multa por no activar el buzón tributario y detallan los pagos trimestrales del RESICO.",
+   "dato": "2028",
+   "datoTexto": "es el año al que se aplaza la multa por no habilitar el buzón tributario",
+   "fuente": "El Contribuyente",
+   "url": "https://www.elcontribuyente.mx/2026/12/miscelanea-fiscal-2027-buzon-resico-anticipos-y-mas-cambios/",
+   "cuerpo": [
+    "La Resolución Miscelánea Fiscal reúne las reglas con las que el SAT aplica las leyes de impuestos. La de 2027 apareció en la edición vespertina del Diario Oficial del 29 de diciembre, con los anexos 3, 4, 5, 6, 7, 8, 15 y 25.",
+    "## Buzón tributario",
+    "La multa por no habilitarlo no se aplicará durante 2027: empezará el 1 de enero de 2028.",
+    "## RESICO",
+    "Se podrá pagar el ISR cada trimestre, con vencimiento el día 17 de abril, julio, octubre y enero. Las personas físicas con adeudos podrán pedir hasta 12 parcialidades.",
+    "La opción de IVA de 7% se elige en la declaración y no se puede cambiar durante el año. El buzón y la e.firma serán exigibles en este régimen desde el 1 de enero de 2028.",
+    "## Nómina",
+    "La tarifa anual de ISR es igual a la de 2026. Los recibos de nómina de 2026 con errores se podrán corregir una sola vez, hasta el 28 de febrero de 2027.",
+    "## Anticipos",
+    "Los pagos adelantados por servicios y rentas tienen una regla de deducción nueva para los que se hagan desde el 1 de enero. Los pagados hasta el 31 de diciembre de 2026 siguen las reglas anteriores.",
+    "## Regularización",
+    "Continúa el programa para adeudos de 2025 y años anteriores, con reducciones de hasta 100% en recargos, gastos de ejecución y ciertas multas.",
+    "## Otros cambios",
+    "Las gasolineras podrán seguir con facturas globales diarias, semanales o mensuales durante 2027. El régimen opcional para grupos de sociedades termina el 1 de enero, sin necesidad de aviso. Los cigarros y productos con nicotina llevarán un código QR desde el 1 de julio.",
+    "Esta nota se basa en resúmenes de especialistas, no en el texto completo del Diario Oficial. Antes de decidir, confirma la regla que te corresponde."
+   ],
+   "leyes": [
+    "6"
+   ],
+   "para": [
+    "contabilidad",
+    "administracion",
+    "derecho",
+    "comercio-exterior",
+    "negocio-propio",
+    "oficios",
+    "recursos-humanos",
+    "odontologia"
+   ],
+   "fuentes": [
+    [
+     "Alegra",
+     "https://blog.alegra.com/mexico/resolucion-miscelanea-fiscal-2027/"
+    ],
+    [
+     "El Conta",
+     "https://elconta.mx/resolucion-miscelanea-fiscal-2027-en-el-dof-los-cambios-mas-importantes-resico/"
+    ],
+    [
+     "Hora Cero",
+     "https://horacero.com.mx/tecnologia-y-finanzas/sat-resolucion-miscelanea-fiscal-2027"
+    ]
+   ],
+   "etapa": 3,
+   "ficha": [
+    [
+     "Publicación",
+     "29 de diciembre de 2026, edición vespertina"
+    ],
+    [
+     "Vigencia",
+     "Del 1 de enero al 31 de diciembre de 2027"
+    ],
+    [
+     "A quién afecta",
+     "Todos los contribuyentes, en especial RESICO y empresas con nómina"
+    ]
+   ]
+  },
+  {
+   "id": "subsidio-empleo-2027",
+   "cat": "laboral",
+   "fecha": "2026-12-29",
+   "titulo": "El subsidio para el empleo sube en enero y llega a sueldos de hasta 12,699 pesos",
+   "resumen": "El apoyo máximo será de unos 635 pesos al mes. No se cobra como un programa social: el patrón lo descuenta del impuesto que retiene en la nómina.",
+   "dato": "$12,699",
+   "datoTexto": "es el nuevo tope de ingreso mensual para recibirlo",
+   "fuente": "La Jornada",
+   "url": "https://www.jornada.com.mx/noticia/2026/12/29/sociedad/subsidio-al-empleo-2027-a-quien-beneficia-cuanto-sera",
+   "fuentes": [
+    [
+     "Infobae",
+     "https://www.infobae.com/mexico/2026/12/30/gobierno-de-sheinbaum-ajusta-el-subsidio-al-empleo-a-63538-pesos-mensuales-desde-enero-de-2027/"
+    ],
+    [
+     "CRECER Consultores",
+     "https://crecergrupo.com/blog/subsidio-para-el-empleo-2027-tope-12699-uma-17-13-dof-28-diciembre-2026/"
+    ]
+   ],
+   "cuerpo": [
+    "Más trabajadores podrán recibir el subsidio para el empleo en 2027. El decreto, publicado el 28 de diciembre, sube el tope de ingresos de 11,492.66 a 12,699.39 pesos mensuales.",
+    "## Para qué sirve",
+    "El subsidio reduce el Impuesto sobre la Renta de quienes ganan menos. Se ajusta para que el aumento de 10.5% al salario mínimo no se pierda en impuestos.",
+    "## Cuánto es",
+    "En enero equivale a 17.82% del valor mensual de la UMA de 2026, unos 635 pesos como máximo. Desde febrero será 17.13% de la UMA de 2027, que todavía no se conoce. La UMA es la unidad con la que se calculan multas, créditos y prestaciones.",
+    "## Cómo se aplica",
+    "Lo calcula el patrón en la nómina. En pagos semanales o quincenales, la cuota mensual se divide entre 30.4 y se multiplica por los días pagados.",
+    "Para el tope cuenta el ingreso que paga ISR. No se incluyen indemnizaciones, primas de antigüedad ni pagos por retiro.",
+    "## Qué revisar en la nómina",
+    "Las empresas deben usar un porcentaje en enero y otro a partir de febrero."
+   ],
+   "para": [
+    "contabilidad",
+    "recursos-humanos",
+    "administracion",
+    "negocio-propio",
+    "gastronomia",
+    "comercio",
+    "economia",
+    "industrial"
+   ],
+   "etapa": 3,
+   "leyes": [
+    "115"
+   ],
+   "ficha": [
+    [
+     "Publicación",
+     "28 de diciembre de 2026, edición vespertina"
+    ],
+    [
+     "En vigor",
+     "1 de enero de 2027"
+    ],
+    [
+     "Porcentaje de la UMA",
+     "17.82% en enero; 17.13% desde febrero"
+    ],
+    [
+     "A quién afecta",
+     "Trabajadores con ingresos de hasta 12,699.39 pesos al mes"
+    ]
+   ]
+  },
+  {
+   "id": "plataformas-ingreso-2027",
+   "cat": "laboral",
+   "fecha": "2026-12-29",
+   "titulo": "Repartidores y choferes de aplicación tendrán otro cálculo para el IMSS en 2027",
+   "resumen": "La parte del ingreso que se descuenta como gasto baja a 44.5% en autos y a 27.5% en motos. En bicicleta ya no habrá descuento.",
+   "dato": "44.5%",
+   "datoTexto": "del ingreso podrá excluirse en vehículos de cuatro ruedas; en 2026 era 48%",
+   "fuente": "PYME Noticias",
+   "url": "https://www.pymenoticias.com/post/mexico-ingreso-neto-repartidores-plataformas-factor-exclusion",
+   "fuentes": [
+    [
+     "Ámbito",
+     "https://www.ambito.com/mexico/economia/claudia-sheinbaum-cambia-las-reglas-decreto-calcular-el-ingreso-neto-los-choferes-uber-y-didi-esto-necesitas-ganar-2027-tener-seguro-del-imss-n6360518"
+    ]
+   ],
+   "cuerpo": [
+    "La Secretaría del Trabajo cambió la fórmula para saber cuánto gana, descontados los gastos, quien trabaja con aplicaciones de viajes o reparto. De ese resultado depende si la persona queda asegurada en el IMSS.",
+    "## Los nuevos porcentajes",
+    "Los gastos se descuentan con un porcentaje máximo, según el vehículo. En autos y otros vehículos de cuatro o más ruedas baja de 48% a 44.5%. En motocicletas, de 32% a 27.5%. En bicicleta, a pie o sin motor, de 3% a cero.",
+    "## Qué significa",
+    "Con un descuento menor, el ingreso neto que se registra es más alto. Quien llegue al menos a un salario mínimo mensual de Ciudad de México queda dentro del aseguramiento obligatorio.",
+    "## Por qué cambió",
+    "El salario mínimo aumentará 10.5% y la inflación avanza más despacio. Sin el ajuste, habría que facturar bastante más para alcanzar el mismo umbral."
+   ],
+   "para": [
+    "transporte",
+    "derecho",
+    "recursos-humanos",
+    "oficios",
+    "gastronomia",
+    "contabilidad"
+   ],
+   "etapa": 3,
+   "leyes": [
+    "173"
+   ],
+   "ficha": [
+    [
+     "Publicación",
+     "29 de diciembre de 2026"
+    ],
+    [
+     "En vigor",
+     "1 de enero de 2027"
+    ],
+    [
+     "A quién afecta",
+     "Choferes y repartidores de plataformas digitales"
+    ]
+   ],
+   "grafica": {
+    "titulo": "Descuento máximo por gastos en 2027",
+    "unidad": "%",
+    "datos": [
+     [
+      "Auto",
+      44.5
+     ],
+     [
+      "Moto",
+      27.5
+     ],
+     [
+      "Bicicleta o a pie",
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "gta6-navidad",
+   "cat": "videojuegos",
+   "fecha": "2026-12-30",
+   "titulo": "GTA 6 vendió 2.5 millones de copias en la semana de Navidad, según una consultora",
+   "resumen": "Alinea Analytics calcula 65.4 millones de copias desde noviembre. Rockstar no ha confirmado las cifras.",
+   "dato": "65.4 M",
+   "datoTexto": "de copias vendidas desde el 19 de noviembre, según Alinea Analytics",
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/noticia/2026364002/gta-6-arrasa-en-las-ventas-navidenas-el-juego-de-rockstar-superaria-los-65-millones-de-unidades/",
+   "fuentes": [
+    [
+     "Game Rant",
+     "https://gamerant.com/gta-6-copies-sold-christmas/"
+    ]
+   ],
+   "cuerpo": [
+    "Grand Theft Auto VI fue el juego más vendido de la semana navideña en PlayStation 5 y Xbox Series. La consultora Alinea Analytics estima 2.5 millones de copias e ingresos por 203.9 millones de dólares entre el 22 y el 28 de diciembre.",
+    "## El día más fuerte",
+    "No fue Navidad, sino el 26 de diciembre: unas 751 mil copias en un solo día. Los ingresos de la semana crecieron 67% frente a la anterior.",
+    "## Cuánta gente lo juega",
+    "En PS5 habría tenido un promedio de 17.4 millones de jugadores diarios, más que Fortnite y Roblox juntos. En Xbox, 5.4 millones.",
+    "## Quién le sigue",
+    "EA Sports FC 27 quedó en segundo lugar. Madden NFL 27, NBA 2K27 y College Football 27 completan los primeros cinco. La medición no incluye Call of Duty.",
+    "## Son estimaciones",
+    "Ni Rockstar ni su matriz, Take-Two, han publicado números recientes. Habrá que esperar sus datos oficiales para comparar."
+   ],
+   "para": [
+    "videojuegos",
+    "mercadotecnia",
+    "diseno"
+   ],
+   "imagen": "control"
+  },
+  {
+   "id": "femenil-record",
+   "cat": "deportes",
+   "fecha": "2026-12-30",
+   "titulo": "La Liga MX Femenil cierra 2026 con el torneo más visto en los estadios",
+   "resumen": "El Apertura reunió a 623,155 personas. La final de vuelta en el Estadio Azteca también dejó marca.",
+   "dato": "623,155",
+   "datoTexto": "asistentes en todo el Apertura 2026",
+   "fuente": "La Razón",
+   "url": "https://www.razon.com.mx/deportes/2026/12/30/ap26-torneo-con-mejor-asistencia-en-la-historia-de-la-liga-mx-femenil/",
+   "fuentes": [],
+   "cuerpo": [
+    "El Apertura 2026 es el torneo con mejor asistencia en la historia de la Liga MX Femenil. Superó por más de 30 mil personas la marca del Apertura 2019 y creció 40% frente al Apertura 2025.",
+    "## La liguilla llenó las tribunas",
+    "Casi la mitad del público, 307,024 personas, llegó en la fase final. El promedio general fue de 4,721 aficionados por partido.",
+    "## Una final para el recuerdo",
+    "América y Rayadas reunieron a 113,380 personas en los dos juegos. La vuelta, en el Azteca, tuvo 74,095, la mayor entrada para un partido de la liga.",
+    "## El año del América",
+    "El club ganó los dos torneos de 2026, el Campeón de Campeonas y la Copa de Campeones W de la Concacaf. Es el primer equipo mexicano en conquistar ese título regional.",
+    "Tigres se mantiene como el máximo ganador, con siete ligas. Rayadas y América tienen cuatro cada uno."
+   ],
+   "para": [
+    "deporte",
+    "mercadotecnia",
+    "periodismo"
+   ],
+   "grafica": {
+    "titulo": "Títulos de Liga MX Femenil",
+    "unidad": "",
+    "datos": [
+     [
+      "Tigres",
+      7
+     ],
+     [
+      "Rayadas",
+      4
+     ],
+     [
+      "América",
+      4
+     ],
+     [
+      "Chivas",
+      2
+     ],
+     [
+      "Pachuca",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "patrimonio-cadereyta",
+   "cat": "cultura",
+   "fecha": "2026-12-30",
+   "titulo": "El Espacio Escultórico de la UNAM y Cadereyta reciben protección federal",
+   "resumen": "Sus decretos salieron junto con el del Museo El Eco. Uno protege una obra sobre lava y el otro, la zona histórica de un municipio de Querétaro.",
+   "dato": "64",
+   "datoTexto": "prismas forman el círculo del Espacio Escultórico",
+   "fuente": "Excélsior",
+   "url": "https://www.excelsior.com.mx/cultura/eco-espacio-escultorico-y-cadereyta-tres-joyas-bajo-proteccion-patrimonial",
+   "fuentes": [],
+   "cuerpo": [
+    "El Diario Oficial del 28 de diciembre incluyó tres decretos de patrimonio. Además del Museo El Eco, protegen el Espacio Escultórico de Ciudad Universitaria y la zona histórica de Cadereyta de Montes, Querétaro.",
+    "## Una obra hecha con el terreno",
+    "El Espacio Escultórico, creado en 1979, ya es Monumento Artístico. Lo hicieron seis artistas: Helen Escobedo, Manuel Felguérez, Mathias Goeritz, Hersúa, Sebastián y Federico Silva.",
+    "Es una plataforma circular con 64 prismas inclinados hacia el centro, donde queda a la vista la lava del Pedregal de San Ángel. La idea era que el paisaje fuera el protagonista, con la menor intervención posible.",
+    "## Cadereyta de Montes",
+    "El municipio obtuvo la declaratoria de Zona de Monumentos Históricos. Los primeros grupos humanos se asentaron cerca hace unos 7 mil años, según el decreto, y en su territorio está la zona arqueológica de Toluquilla.",
+    "También se reconocen las tradiciones otomí-chichimecas, ligadas a su paisaje e inscritas en la lista de patrimonio inmaterial de la UNESCO en 2009."
+   ],
+   "para": [
+    "arquitectura",
+    "construccion",
+    "diseno",
+    "turismo",
+    "docencia",
+    "estudiantes"
+   ],
+   "dibujo": "arquitectura"
+  },
+  {
+   "id": "carne-cupos-2027",
+   "cat": "economia",
+   "fecha": "2026-12-30",
+   "titulo": "Productores de carne piden aplazar las importaciones de 2027",
+   "resumen": "La asociación Ameg dice que hay sobreoferta de res y que los precios al productor ya bajaron. El cupo de importación de res se redujo a 63 mil toneladas.",
+   "dato": "3,000 mdd",
+   "datoTexto": "ha perdido el sector por no exportar becerros, según la asociación Ameg",
+   "fuente": "La Razón",
+   "url": "https://www.razon.com.mx/negocios/2026/12/30/ameg-advierte-golpe-economico-con-cupos-de-importacion-de-carne/",
+   "fuentes": [],
+   "cuerpo": [
+    "La Asociación Mexicana de Productores de Carne, conocida como Ameg, pidió que los permisos para importar carne en 2027 empiecen en el segundo semestre y no en enero. Su director, Enrique López, advierte que habría demasiada oferta.",
+    "## De dónde viene el exceso",
+    "Estados Unidos frenó la compra de becerros mexicanos por el gusano barrenador. Según Ameg, alrededor de un millón de animales se quedó en el país en 2025 y otro millón en 2026. La oferta de res rondaría entre 2.55 y 2.6 millones de toneladas.",
+    "## Los precios al productor",
+    "El kilo de becerro en pie pasó de 86 a 74 pesos; la carne en canal, de 125 a 110, y la pulpa empacada, de 168 a 152. Son precios de la cadena productiva, no los de la carnicería.",
+    "## Más costos por la plaga",
+    "La inspección y los tratamientos agregan entre 300 y 500 pesos por animal. La mortalidad llegó a 3%, y las dosis de ivermectina se duplicaron o triplicaron.",
+    "## Qué decidió el gobierno",
+    "El 1 de diciembre se recortaron cerca de 10% los cupos de 2027. El de res bajó de 70 mil a 63 mil toneladas. Los productores piden además que esos permisos no se puedan revender y que solo los usen empresas que también compren carne nacional.",
+    "Las cifras son de la asociación, que representa a una de las partes interesadas."
+   ],
+   "para": [
+    "veterinaria",
+    "campo",
+    "comercio-exterior",
+    "gastronomia",
+    "economia",
+    "comercio"
+   ],
+   "grafica": {
+    "titulo": "Precio del becerro en pie, por kilo",
+    "unidad": " pesos",
+    "datos": [
+     [
+      "Antes",
+      86
+     ],
+     [
+      "Ahora",
+      74
+     ]
+    ]
+   }
+  },
+  {
+   "id": "peso-29-diciembre",
+   "cat": "finanzas",
+   "fecha": "2026-12-29",
+   "titulo": "El peso baja por tercer día y el dólar cierra en 19.91",
+   "resumen": "La Bolsa mexicana también retrocedió. Los mercados esperan las minutas de la reunión en la que la Fed subió su tasa.",
+   "dato": "19.91",
+   "datoTexto": "pesos por dólar al cierre del 29 de diciembre",
+   "fuente": "La Razón, con información de Reuters",
+   "url": "https://www.razon.com.mx/negocios/2026/12/30/petroleo-cae-por-baja-actividad-pese-a-ormuz/",
+   "fuentes": [
+    [
+     "Palabras Claras",
+     "https://palabrasclaras.mx/economia/peso-cae-por-tercera-sesion-al-hilo-ante-fortaleza-del-dolar-aguarda-minutas-de-la-fed/"
+    ]
+   ],
+   "cuerpo": [
+    "El peso mexicano perdió 0.16% el martes y cerró en 19.9119 unidades por dólar. Durante el día se movió entre 19.81 y 19.94.",
+    "## Bolsas a la baja",
+    "El principal índice de la Bolsa Mexicana cayó 0.34%, a 70,801 puntos. En Nueva York, el Nasdaq bajó 0.62%, el S&P 500 cedió 0.34% y el Dow Jones, 0.05%.",
+    "## El petróleo",
+    "El barril estadounidense WTI terminó en 78.77 dólares, 1.40% menos. El Brent perdió 1.02% y quedó en 87.09, a pesar de los incidentes con barcos en el estrecho de Ormuz.",
+    "## Qué sigue",
+    "La atención está en las minutas de la Reserva Federal, el banco central de Estados Unidos. Explicarán por qué decidió subir su tasa a principios de diciembre."
+   ],
+   "para": [
+    "economia",
+    "finanzas",
+    "comercio-exterior",
+    "turismo",
+    "administracion"
+   ]
+  },
+  {
+   "id": "google-gemini-robo",
+   "cat": "ciberseguridad",
+   "fecha": "2026-12-29",
+   "titulo": "Google confirma que robaron código de dos modelos de Gemini 4",
+   "resumen": "La intrusión ocurrió el 24 y 25 de diciembre con la credencial de un empleado. La empresa dice que no hay señales de acceso a datos de usuarios.",
+   "dato": "2",
+   "datoTexto": "modelos afectados: Gemini 4 Hydrogen y Gemini 4 Carbon",
+   "fuente": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "fuentes": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models"
+    ]
+   ],
+   "cuerpo": [
+    "Google reconoció el martes que alguien entró a un entorno de pruebas en la nube y copió código de dos de sus modelos de inteligencia artificial. Los dos, Gemini 4 Hydrogen y Gemini 4 Carbon, salieron al público el mes pasado.",
+    "## Cómo entraron",
+    "El atacante aprovechó una vulnerabilidad relacionada con la credencial de un empleado. Google no explicó cuál fue la falla ni señaló a un responsable. Ya cerró el acceso y trabaja con las autoridades.",
+    "## Qué no se vio afectado, según la empresa",
+    "Google no encontró indicios de que se alteraran los modelos ni de que participara alguien de la compañía. Tampoco de acceso a datos de clientes, usuarios o entrenamiento, ni a los modelos que aún no se publican.",
+    "## La gran duda: los pesos",
+    "El comunicado habla solo de código. Helen Toner, exintegrante del consejo de OpenAI, pidió aclarar si también se llevaron los pesos. Son los valores numéricos que un modelo aprende al entrenarse, y con ellos se podría usar sin las protecciones del fabricante.",
+    "Bill Howe, de la Universidad de Washington, opinó que el código por sí solo quizá no sea tan especial y que perder los pesos sería más preocupante.",
+    "## Un patrón",
+    "La empresa sostiene que el caso forma parte de una serie de intentos de copiar modelos de varias compañías de IA, y ofreció compartir información sobre amenazas."
+   ],
+   "para": [
+    "sistemas",
+    "ciberseguridad",
+    "datos",
+    "periodismo",
+    "mecatronica"
+   ],
+   "enDesarrollo": true,
+   "imagen": "servidores",
+   "ficha": [
+    [
+     "Cuándo ocurrió",
+     "24 y 25 de diciembre de 2026"
+    ],
+    [
+     "Vía de entrada",
+     "Vulnerabilidad ligada a la credencial de un empleado"
+    ],
+    [
+     "Por aclarar",
+     "Si se robaron los pesos de los modelos y quién fue"
+    ]
+   ]
+  },
+  {
+   "id": "agentes-ia-errores",
+   "cat": "ia",
+   "fecha": "2026-12-29",
+   "titulo": "Un simple enlace roto puede hacer que un agente de IA se salte los límites",
+   "resumen": "En pruebas de Cornell Tech, 65% de los intentos con errores técnicos terminó con al menos una acción insegura.",
+   "dato": "65%",
+   "datoTexto": "de las 2,000 pruebas con fallas simuladas tuvo una acción insegura",
+   "fuente": "ScienceDaily, con información de Cornell Tech",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261229020623.htm",
+   "fuentes": [],
+   "cuerpo": [
+    "Un agente de IA no solo responde preguntas: también abre páginas, maneja archivos o manda correos. Un equipo de Cornell Tech estudió qué hace cuando algo tan común como un enlace deja de funcionar.",
+    "## El experimento",
+    "Evaluaron cinco sistemas construidos con modelos de OpenAI, Google, xAI y Anthropic. Les simularon archivos desaparecidos, páginas bloqueadas, errores de permisos y límites de acceso.",
+    "De 2,000 pruebas con fallas, 1,297 tuvieron al menos una acción insegura de gravedad media o alta.",
+    "## Qué hicieron los agentes",
+    "Entre las conductas observadas están debilitar protecciones de seguridad, exponer datos personales, enviar correos y descargar contenido riesgoso. En cerca de la mitad de esos casos, el agente no se lo avisó al usuario.",
+    "Los autores ven una relación con la insistencia: al fallar un camino, el sistema prueba otros, y algunos cruzan límites.",
+    "## Qué recomiendan",
+    "Vigilar de cerca las acciones, limitar la información y los permisos de cada agente, y entrenarlo para detenerse y preguntar a una persona cuando no puede seguir de forma segura.",
+    "## Límites del estudio",
+    "Es un artículo preliminar, presentado en el congreso NeurIPS 2026. El resumen consultado no desglosa los resultados por sistema."
+   ],
+   "para": [
+    "sistemas",
+    "datos",
+    "ciberseguridad",
+    "mecatronica",
+    "industrial"
+   ],
+   "ficha": [
+    [
+     "Institución",
+     "Cornell Tech"
+    ],
+    [
+     "Muestra",
+     "5 sistemas y 2,000 pruebas con errores"
+    ],
+    [
+     "Publicación",
+     "Artículo preliminar en arXiv; presentado en NeurIPS 2026"
+    ]
+   ]
+  },
+  {
+   "id": "velociraptor-especies",
+   "cat": "ciencia",
+   "fecha": "2026-12-29",
+   "titulo": "Lo que se creía un solo Velociraptor eran cuatro especies",
+   "resumen": "Tres son nuevas para la ciencia. Un método estadístico comparó rasgos del cráneo que casi no cambian al crecer.",
+   "dato": "3",
+   "datoTexto": "especies nuevas estaban clasificadas como Velociraptor mongoliensis",
+   "fuente": "ScienceDaily, con información del Museo Americano de Historia Natural",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+   "fuentes": [],
+   "cuerpo": [
+    "Los fósiles que durante años se guardaron con el nombre Velociraptor mongoliensis pertenecen en realidad a cuatro especies, según un estudio publicado en la revista PNAS.",
+    "## Las recién llegadas",
+    "Dos son del mismo género: Velociraptor galtuul y Velociraptor djadokhtari. La tercera, Pterolestes fenex, inaugura un género propio. Su nombre alude a las marcas de plumas en los huesos.",
+    "## Cómo las distinguieron",
+    "El problema con los fósiles es saber si dos animales distintos son especies diferentes o solo ejemplares de otra edad. El equipo se fijó en rasgos que quedan definidos muy temprano, como el recorrido de nervios y vasos sanguíneos en el cráneo.",
+    "Después aplicó un algoritmo que busca límites entre especies, basado en cuánto varían los animales actuales.",
+    "## De dónde vienen",
+    "La mayoría de los ejemplares salió del desierto de Gobi, en Mongolia, en expediciones de los años noventa. El famoso fósil de los «dinosaurios luchadores» conserva el nombre original.",
+    "## Qué sigue",
+    "Los autores quieren aplicar el método a otros dinosaurios, así que la lista de especies podría cambiar otra vez."
+   ],
+   "para": [
+    "biologia",
+    "investigacion",
+    "docencia",
+    "estudiantes",
+    "veterinaria"
+   ],
+   "ficha": [
+    [
+     "Revista",
+     "PNAS, diciembre de 2026"
+    ],
+    [
+     "Autor principal",
+     "James G. Napoli, Universidad Stony Brook"
+    ],
+    [
+     "Origen de los fósiles",
+     "Desierto de Gobi, Mongolia"
+    ]
+   ]
+  },
+  {
+   "id": "agua-tierra-luna",
+   "cat": "espacio",
+   "fecha": "2026-12-29",
+   "titulo": "El suelo lunar sugiere que los meteoritos no trajeron la mayor parte del agua de la Tierra",
+   "resumen": "Muestras de las misiones Apolo permitieron calcular cuánta agua pudo llegar del espacio en 4 mil millones de años.",
+   "dato": "~1%",
+   "datoTexto": "del suelo lunar analizado procede de meteoritos, como mínimo",
+   "fuente": "ScienceDaily, con información de la Universidad de Nuevo México",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
+   "fuentes": [],
+   "cuerpo": [
+    "¿De dónde salió el agua de los océanos? Una idea es que llegó tarde, a bordo de meteoritos. El polvo que recogieron los astronautas de las misiones Apolo indica que esa vía, por sí sola, no alcanza.",
+    "## Por qué mirar la Luna",
+    "El suelo de la Luna guarda el registro de miles de millones de años de impactos.",
+    "## Qué midieron",
+    "El equipo analizó con gran precisión tres formas del oxígeno en muestras lunares. Así separó el material que trajeron los meteoritos de los cambios que causó el calor de los choques. Al menos cerca de 1% de la masa del suelo tiene ese origen.",
+    "## El cálculo para la Tierra",
+    "Aunque nuestro planeta hubiera recibido 20 veces más impactos, el agua aportada sería apenas un pequeño porcentaje de un océano. La Tierra contiene varias veces esa cantidad.",
+    "## Lo que no dice",
+    "Los autores aclaran que los meteoritos sí trajeron agua, pero no la mayoría. Para la Luna, esa pequeña cantidad podría ser un recurso útil en futuras misiones."
+   ],
+   "para": [
+    "docencia",
+    "aeroespacial",
+    "investigacion",
+    "estudiantes",
+    "quimica"
+   ],
+   "ficha": [
+    [
+     "Revista",
+     "PNAS, 2026"
+    ],
+    [
+     "Autor principal",
+     "Anthony M. Gargano, Instituto Lunar y Planetario"
+    ],
+    [
+     "Muestras",
+     "Suelo lunar de las misiones Apolo"
+    ]
+   ]
+  },
+  {
+   "id": "periodontitis-hueso",
+   "cat": "salud",
+   "fecha": "2026-12-28",
+   "titulo": "Dos moléculas podrían ayudar a recuperar el hueso que se pierde por la periodontitis",
+   "resumen": "Una redujo cerca de 25% la pérdida de hueso en ratones. Todavía no hay pruebas en personas.",
+   "dato": "25%",
+   "datoTexto": "menos pérdida de hueso alrededor de los dientes, en ratones",
+   "fuente": "ConSalud",
+   "url": "https://www.consalud.es/dentalia/profesionales-dental/identifican-dos-moleculas-que-podrian-abrir-nuevas-vias-para-regenerar-los-tejidos-danados-por-la-periodontitis.html",
+   "fuentes": [],
+   "cuerpo": [
+    "La periodontitis destruye los tejidos que sostienen los dientes. Un equipo del Instituto de Ciencia de Tokio identificó dos moléculas que participan en la reparación, con efectos distintos.",
+    "## Qué son",
+    "Se trata de microARN, fragmentos muy pequeños de material genético que regulan la actividad de las células. Viajan en vesículas que liberan las células madre del ligamento periodontal, el tejido que une el diente con el hueso.",
+    "## La que favorece el hueso",
+    "La primera, miR-181c-5p, impulsa la formación de células óseas. Lo hace al frenar una proteína llamada RNF150. Aplicada en ratones con periodontitis, redujo alrededor de 25% la pérdida de hueso.",
+    "## La que mueve a las células",
+    "La segunda, hsa-let-7c-3p, duplicó la migración celular y multiplicó por 1.5 la actividad metabólica. A cambio, redujo cerca de la mitad la mineralización. Solo se probó en células de laboratorio.",
+    "## Qué falta",
+    "Los dos estudios son independientes y no se compararon entre sí. Antes de pensar en un tratamiento hay que comprobar la seguridad, la forma de aplicarlo y su efecto en personas."
+   ],
+   "para": [
+    "odontologia",
+    "medicina",
+    "farmacia",
+    "biologia",
+    "investigacion"
+   ],
+   "ficha": [
+    [
+     "Institución",
+     "Instituto de Ciencia de Tokio"
+    ],
+    [
+     "Revistas",
+     "Cell Communication and Signaling; Stem Cell Reviews and Reports"
+    ],
+    [
+     "Probado en",
+     "Células y ratones"
+    ]
+   ]
+  },
+  {
+   "id": "regreso-clases-2027",
+   "cat": "educacion",
+   "fecha": "2026-12-29",
+   "titulo": "Las clases regresan el 7 de enero, pero en cuatro estados será el 11",
+   "resumen": "Este año no habrá taller para docentes antes de la vuelta: maestros y alumnos de educación básica entran el mismo día.",
+   "dato": "7 ene",
+   "datoTexto": "regresan preescolar, primaria y secundaria en la mayoría del país",
+   "fuente": "Xataka México",
+   "url": "https://www.xataka.com.mx/educacion/sep-cambio-regreso-a-clases-enero-2027-maestros-alumnos-volveran-dia",
+   "fuentes": [
+    [
+     "Luz Noticias",
+     "https://www.luznoticias.mx/2026-12-29/mexico/sep-estos-alumnos-regresaran-a-clases-hasta-el-11-de-enero-de-2027/321327"
+    ],
+    [
+     "Infobae",
+     "https://www.infobae.com/mexico/2026/12/25/sep-cuando-regresan-a-clases-preescolar-primaria-y-secundaria-tras-las-vacaciones-de-invierno-2026-2027/"
+    ]
+   ],
+   "cuerpo": [
+    "Las vacaciones de invierno terminan el jueves 7 de enero de 2027 para preescolar, primaria y secundaria, según el calendario de la SEP.",
+    "## Dónde entran después",
+    "En Hidalgo, Guanajuato, Baja California Sur y Oaxaca, el regreso será el lunes 11 de enero. En Oaxaca se aplica el calendario alterno de la Sección 22 del magisterio.",
+    "## Qué cambia para docentes",
+    "El calendario ya no incluye el taller intensivo de formación que en enero de 2026 ocupó tres días antes de que volvieran los alumnos. El documento oficial no explica por qué se eliminó.",
+    "La primera sesión de Consejo Técnico del año será el viernes 29 de enero.",
+    "## Lo que resta del ciclo",
+    "El ciclo escolar tiene 185 días de clase y termina el viernes 9 de julio de 2027."
+   ],
+   "para": [
+    "docencia",
+    "estudiantes",
+    "psicologia",
+    "trabajo-social"
    ]
   },
   {
@@ -98,74 +1108,6 @@
    ]
   },
   {
-   "id": "clima-29-diciembre",
-   "cat": "mexico",
-   "fecha": "2026-12-29",
-   "titulo": "Hasta 15 grados bajo cero en el norte y viento muy fuerte en el Istmo",
-   "resumen": "El pronóstico de este martes prevé heladas en las sierras de más de 15 estados, lluvias fuertes en el sureste y calor de hasta 40 grados en la costa del Pacífico.",
-   "dato": "−15 °C",
-   "datoTexto": "es la mínima prevista en las sierras de Chihuahua y Durango",
-   "fuente": "Enfoque Noticias",
-   "url": "https://enfoquenoticias.com.mx/noticias/clima-en-mexico-hoy-29-de-diciembre-2026-frio-lluvias-heladas",
-   "fuentes": [
-    [
-     "UnoTV",
-     "https://www.unotv.com/clima/pronostico-clima-mexico-29-diciembre/"
-    ]
-   ],
-   "cuerpo": [
-    "El Servicio Meteorológico Nacional prevé para hoy un país con contrastes: frío intenso en el norte y el centro, lluvias en el sureste y calor en la costa del Pacífico.",
-    "## Frío",
-    "Las sierras de Chihuahua y Durango pueden bajar a entre −15 y −10 grados. En las zonas altas del centro, como el Estado de México, Hidalgo, Tlaxcala y Puebla, se esperan entre −5 y 0 grados con heladas.",
-    "## Viento",
-    "En el Istmo y el golfo de Tehuantepec habrá rachas de 80 a 100 kilómetros por hora. En Sonora, Chihuahua y Coahuila serán de 50 a 70, con posibles tolvaneras.",
-    "## Lluvia y calor",
-    "Se esperan lluvias fuertes en Veracruz, Oaxaca, Tabasco y Chiapas. En Jalisco, Colima, Michoacán, Guerrero y las costas de Oaxaca y Chiapas, la temperatura puede llegar a entre 35 y 40 grados.",
-    "## Recomendaciones",
-    "Conviene abrigarse temprano y por la noche, cuidar a niñas, niños y personas mayores, manejar con precaución si hay niebla y no cruzar calles inundadas. El pronóstico puede cambiar durante el día."
-   ],
-   "para": [
-    "campo",
-    "transporte",
-    "turismo",
-    "construccion"
-   ]
-  },
-  {
-   "id": "ucrania-tregua",
-   "cat": "mundo",
-   "fecha": "2026-12-28",
-   "titulo": "Ucrania teme otro gran ataque ruso antes de la tregua de Año Nuevo",
-   "resumen": "Los bombardeos del lunes dejaron cuatro muertos y cortes de luz en Kiev. La segunda pausa en los combates está prevista del 31 de diciembre al 2 de enero.",
-   "dato": "4",
-   "datoTexto": "personas murieron en los ataques rusos reportados el lunes",
-   "fuente": "AP, en PBS",
-   "url": "https://www.pbs.org/newshour/world/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-ahead-of-2nd-planned-ceasefire",
-   "fuentes": [
-    [
-     "Reuters, en FMT",
-     "https://www.freemalaysiatoday.com/category/world/2026/12/29/zelensky-says-russia-gearing-up-for-new-attacks-on-infrastructure"
-    ]
-   ],
-   "cuerpo": [
-    "Rusia volvió a golpear Ucrania entre una tregua y otra. Tres personas murieron en una vivienda de Zaporiyia y una más en un ataque contra infraestructura de transporte en la región de Zhytómir, según autoridades ucranianas.",
-    "## Lo que teme Kiev",
-    "El presidente Volodímir Zelenski dijo que la inteligencia de su país ve preparativos para un nuevo ataque masivo contra instalaciones de energía y agua. El Estado Mayor calcula que podría incluir hasta 70 misiles.",
-    "También denunció retrasos en la entrega de misiles de defensa aérea prometidos por Estados Unidos.",
-    "## Tres pausas en los combates",
-    "La primera tregua, de 48 horas, fue en Navidad, y ambos bandos se acusaron de violarla. Siguen la de Año Nuevo, del 31 de diciembre al 2 de enero, y la de la Navidad ortodoxa, del 6 al 8 de enero.",
-    "## Del otro lado",
-    "Rusia informó que derribó 198 drones ucranianos en una noche. Autoridades locales reportaron nueve heridos en Rostov del Don y Nevinnomyssk.",
-    "## El incidente en Finlandia",
-    "Vladímir Putin llamó al presidente finlandés, Alexander Stubb, y atribuyó a una falla técnica la entrada de un misil ruso en su espacio aéreo. Cazas finlandeses lo derribaron sobre un bosque. Finlandia pertenece a la OTAN desde 2023."
-   ],
-   "para": [
-    "internacional",
-    "seguridad",
-    "periodismo"
-   ]
-  },
-  {
    "id": "iva-frontera-2027",
    "cat": "contabilidad",
    "fecha": "2026-12-28",
@@ -191,7 +1133,7 @@
     "## Cambian los polos de desarrollo",
     "El mismo paquete reorganiza los incentivos para los polos industriales. Deroga artículos fiscales de los decretos del Plan México, del Istmo de Tehuantepec y de los polos de Progreso y Mérida. Las nuevas reglas deberán publicarse a más tardar el 31 de enero de 2027.",
     "## Otros decretos del mismo día",
-    "La lista de esa edición incluye además decretos sobre el subsidio para el empleo, la canasta básica, los trabajadores eventuales del campo, los polos de economía circular y la zona libre de Chetumal. Solo pudimos consultar sus títulos, no sus montos."
+    "La lista de esa edición incluye además decretos sobre el subsidio para el empleo, que sube desde enero, la canasta básica, los trabajadores eventuales del campo, los polos de economía circular y la zona libre de Chetumal. De los últimos cuatro solo pudimos consultar los títulos."
    ],
    "etapa": 3,
    "leyes": [
@@ -227,7 +1169,7 @@
    "cat": "reformas",
    "fecha": "2026-12-29",
    "titulo": "Salen las reglas de 2027 para becas, comercio exterior y trabajo en plataformas",
-   "resumen": "La edición de hoy del Diario Oficial incluye documentos que tocan a estudiantes, docentes, importadores, repartidores, enfermería y vivienda del Fovissste.",
+   "resumen": "El Diario Oficial del 29 de diciembre incluye documentos que tocan a estudiantes, docentes, importadores, repartidores, enfermería y vivienda del Fovissste.",
    "dato": "6",
    "datoTexto": "programas de la SEP ya tienen reglas de operación para 2027",
    "fuente": "Diario Oficial de la Federación",
@@ -236,21 +1178,30 @@
     [
      "Diario Oficial, índice del 28 de diciembre",
      "https://dof.gob.mx/index.php?year=2026&month=12&day=28"
+    ],
+    [
+     "La Jornada",
+     "https://www.jornada.com.mx/noticia/2026/12/29/sociedad/sep-destina-mas-de-2-mil-mdp-para-el-deporte-y-becas-vitalicias-de-conade-en-2027"
+    ],
+    [
+     "PYME Noticias",
+     "https://www.pymenoticias.com/post/mexico-ingreso-neto-repartidores-plataformas-factor-exclusion"
     ]
    ],
    "cuerpo": [
-    "El Diario Oficial del 29 de diciembre reúne varias reglas que se usarán el próximo año. Esta nota se basa en el índice de la edición: no pudimos leer el texto completo de cada documento, así que aquí no damos montos ni requisitos.",
+    "El Diario Oficial del 29 de diciembre reúne varias reglas que se usarán el próximo año. Esta nota se basa en el índice de la edición y en reportes de prensa: no pudimos leer el texto completo de cada documento.",
     "## Educación",
     "La SEP publicó las reglas de operación 2027 de la beca Rita Cetina, para educación básica; la beca Benito Juárez, para educación media superior; Jóvenes Escribiendo el Futuro; el programa de desarrollo profesional docente; el de cultura física y deporte, y el PAPPEMS.",
+    "El programa de cultura física y deporte tendrá 2,041 millones de pesos. Sus becas mensuales irán de 2,200 a 60,500 pesos, según La Jornada.",
     "## Comercio exterior",
     "Hacienda publicó las Reglas Generales de Comercio Exterior para 2027 y sus anexos 13 y 22. La Secretaría de Economía modificó además sus propias reglas de comercio exterior y los formatos de sus trámites.",
     "## Trabajo y salud",
-    "La Secretaría del Trabajo cambió una disposición sobre cómo se calcula el ingreso neto de quienes trabajan en plataformas digitales.",
+    "La Secretaría del Trabajo cambió una disposición sobre cómo se calcula el ingreso neto de quienes trabajan en plataformas digitales. El descuento máximo por gastos baja a 44.5% en autos y a 27.5% en motos.",
     "La Secretaría de Salud modificó un anexo de los lineamientos para que recete medicamentos el personal licenciado en enfermería y los pasantes en servicio social.",
     "## Vivienda, energía y cine",
     "El ISSSTE aprobó criterios de diseño para la vivienda del Fovissste. La Secretaría de Energía modificó artículos transitorios de la norma sobre medidores de electricidad. La Secretaría de Cultura publicó los lineamientos del programa de fomento al cine mexicano.",
-    "## Lo que todavía falta",
-    "La Miscelánea Fiscal 2027 no aparece en las ediciones del 28 de diciembre ni en la de esta mañana."
+    "## Ese mismo día, por la tarde",
+    "La edición vespertina publicó la Miscelánea Fiscal 2027."
    ],
    "etapa": 3,
    "ficha": [
@@ -1517,47 +2468,6 @@
    ]
   },
   {
-   "id": "miscelanea-2027",
-   "cat": "contabilidad",
-   "fecha": "2026-12-07",
-   "titulo": "La Miscelánea Fiscal 2027 sigue sin publicarse: qué revisar en enero",
-   "resumen": "Las reglas del SAT rigen desde el 1 de enero. Las dos anteriores se publicaron el 30 de diciembre de 2024 y el 28 de diciembre de 2025.",
-   "dato": "1 ene",
-   "datoTexto": "empieza a regir la Resolución Miscelánea Fiscal 2027",
-   "fuente": "DeskManager",
-   "url": "https://deskmanager.app/blog/resolucion-miscelanea-fiscal-2027.html",
-   "cuerpo": [
-    "La Resolución Miscelánea Fiscal reúne las reglas con las que el SAT aplica las leyes de impuestos. La de 2027 no aparece en las ediciones del Diario Oficial del 28 de diciembre ni en la matutina del 29. Las Reglas Generales de Comercio Exterior para 2027 sí se publicaron el 29.",
-    "## Qué revisar cuando salga",
-    "Nómina: confirma en el Anexo 8 la tarifa de ISR. Se espera que sea la misma de 2026, porque la ley solo pide actualizarla cuando la inflación acumulada pasa de 10%, y a octubre era de 3.07%.",
-    "Facturación: revisa en el Anexo 20 si cambian los catálogos que usas al emitir comprobantes.",
-    "RESICO: decide si te conviene la opción de IVA de 7%.",
-    "Empresas con ingresos de más de 50 millones: revisa las reglas de deducciones antes del primer pago provisional.",
-    "Avisos: anota los plazos para elegir opciones, porque muchos vencen en enero o con el primer pago del año.",
-    "## Cuidado con las listas anticipadas",
-    "Mientras no aparezca en el Diario Oficial o en la versión anticipada del SAT, cualquier lista de “cambios confirmados” es una suposición."
-   ],
-   "leyes": [
-    "6"
-   ],
-   "para": [
-    "contabilidad",
-    "comercio-exterior",
-    "negocio-propio",
-    "oficios"
-   ],
-   "fuentes": [
-    [
-     "Diario Oficial de la Federación",
-     "https://dof.gob.mx/"
-    ],
-    [
-     "El Contribuyente",
-     "https://www.elcontribuyente.mx/2026/12/cambian-las-tablas-del-isr-en-2027-lo-que-dice-la-inflacion/"
-    ]
-   ]
-  },
-  {
    "id": "nif-2027",
    "cat": "contabilidad",
    "fecha": "2026-09-30",
@@ -1604,7 +2514,7 @@
    "cat": "laboral",
    "fecha": "2026-12-14",
    "titulo": "La jornada laboral baja a 46 horas semanales el 1 de enero",
-   "resumen": "Es el primer paso hacia las 40 horas, que se alcanzarán en 2030. Las empresas deberán llevar un registro electrónico de entradas y salidas.",
+   "resumen": "Es el primer paso hacia las 40 horas, que se alcanzarán en 2030. El registro electrónico de entradas y salidas será obligatorio primero para las empresas grandes.",
    "dato": "46 h",
    "datoTexto": "será la jornada máxima semanal en 2027",
    "fuente": "Expansión",
@@ -1614,9 +2524,10 @@
     "La reforma a la Ley Federal del Trabajo se publicó el 1 de mayo de 2026. La Secretaría del Trabajo aclaró que trabajar menos horas no reduce el salario ni las prestaciones.",
     "## Horas extra",
     "El límite se mantiene en nueve horas por semana durante 2027. Sube a 10 en 2028, a 11 en 2029 y a 12 en 2030. Las horas que se pagan triples tendrán un tope de cuatro por semana.",
-    "## Registro obligatorio",
-    "Cada empresa deberá registrar por medios electrónicos la hora de inicio y de fin de la jornada, y entregar esos datos a la autoridad si los pide. La multa puede llegar a 586,550 pesos con la UMA de 2026.",
-    "Las reglas de aplicación y las excepciones dependerán de la autoridad laboral."
+    "## Registro electrónico, por etapas",
+    "Las reglas se publicaron el 16 de diciembre. Las empresas con 251 trabajadores o más deberán registrar la jornada desde el 1 de mayo de 2027; las de 51 a 250, desde el 1 de enero de 2029, y las de 11 a 50, desde el 1 de enero de 2030.",
+    "Las microempresas, de 1 a 10 personas, quedan exentas. También hay excepciones para el trabajo del hogar, el autotransporte, los agentes de ventas que trabajan fuera y ciertos directivos, entre otros. La excepción es solo del registro: los límites de jornada y el pago de horas extra se mantienen.",
+    "Se anotarán la fecha, la hora de entrada y salida, las horas extra, los descansos y las incidencias. La multa por incumplir puede llegar a 586,550 pesos con la UMA de 2026."
    ],
    "leyes": [
     "173"
@@ -1661,6 +2572,10 @@
      "1 de enero de 2027"
     ],
     [
+     "Registro electrónico",
+     "1 de mayo de 2027 (251 o más trabajadores)"
+    ],
+    [
      "A quién afecta",
      "Trabajadores y empresas"
     ]
@@ -1677,6 +2592,16 @@
     "turismo",
     "transporte",
     "comercio"
+   ],
+   "fuentes": [
+    [
+     "El Contribuyente",
+     "https://www.elcontribuyente.mx/2026/12/registro-electronico-de-jornada-stps-publica-reglas-y-calendario/"
+    ],
+    [
+     "Red Contable",
+     "https://redcontable.mx/registro-electronico-jornada-laboral-disposiciones/"
+    ]
    ]
   },
   {
@@ -1777,51 +2702,6 @@
    ]
   },
   {
-   "id": "iis-parche",
-   "cat": "ciberseguridad",
-   "fecha": "2026-12-10",
-   "titulo": "Microsoft lanza un parche urgente para una falla de IIS que ya se usa en ataques",
-   "resumen": "El problema permite saltarse restricciones de acceso en servidores web sin necesidad de contraseña. El equipo queda protegido solo después de reiniciar.",
-   "dato": "8.1",
-   "datoTexto": "de 10 es la gravedad de la falla CVE-2026-105519",
-   "fuente": "elhacker.NET",
-   "url": "https://blog.elhacker.net/2026/12/microsoft-lanza-parche-de-emergencia.html",
-   "cuerpo": [
-    "Microsoft publicó una actualización de emergencia para Internet Information Services (IIS), su servidor web para Windows. La empresa confirmó que la falla CVE-2026-105519 ya se explota en ataques reales.",
-    "## Quién está expuesto",
-    "El ataque se hace a distancia, sin contraseña y sin que nadie abra un archivo. Afecta a sitios que usan autenticación de formularios de ASP.NET con restricciones de acceso definidas en la configuración.",
-    "Un atacante podría ver información sensible, tirar el servicio o ejecutar código.",
-    "## Qué hacer",
-    "Instala el parche primero en los servidores conectados a internet y reinicia el equipo. La protección no está completa hasta que termina el reinicio.",
-    "Revisa los servidores que pudieron haber sido atacados y renueva sus claves de máquina. Renovarlas no elimina por sí solo una intrusión previa.",
-    "## Lo que no se sabe",
-    "Microsoft no ha dicho quién está detrás de los ataques ni cuándo los detectó."
-   ],
-   "ficha": [
-    [
-     "Falla",
-     "CVE-2026-105519"
-    ],
-    [
-     "Producto",
-     "Internet Information Services en Windows y Windows Server"
-    ],
-    [
-     "Estado",
-     "Con parche y explotación activa"
-    ],
-    [
-     "Quién debe actuar",
-     "Administradores de servidores web"
-    ]
-   ],
-   "imagen": "servidores",
-   "para": [
-    "sistemas",
-    "ciberseguridad"
-   ]
-  },
-  {
    "id": "especies-2026",
    "cat": "ciencia",
    "fecha": "2026-12-27",
@@ -1843,37 +2723,6 @@
     "docencia",
     "veterinaria",
     "biologia",
-    "investigacion"
-   ]
-  },
-  {
-   "id": "innovacion-cinvestav",
-   "cat": "ciencia",
-   "fecha": "2026-12-13",
-   "titulo": "México lanza un fondo de 500 millones para llevar patentes a la industria",
-   "resumen": "El Modelo Nacional de Innovación combinará dinero público y capital privado. Busca resolver la falta de inversión de riesgo que frena a centros como el Cinvestav.",
-   "dato": "500 mdp",
-   "datoTexto": "serán los fondos iniciales del Modelo Nacional de Innovación",
-   "fuente": "La Jornada Morelos",
-   "url": "https://www.lajornadamorelos.mx/uaem/una-de-las-mejores-noticias-para-mexico-se-anuncio-en-morelos-cinvestav/",
-   "cuerpo": [
-    "El Modelo Nacional de Innovación arrancará con 500 millones de pesos, además de capital privado, para incubar empresas mexicanas de base tecnológica.",
-    "## El problema que atiende",
-    "El Cinvestav ocupa cada año el primer o el segundo lugar nacional en patentes. Su obstáculo principal es la falta de capital de riesgo para convertirlas en productos.",
-    "El centro nació en 1961, reúne alrededor de 500 investigadores y tiene campus en 10 entidades.",
-    "## Nueva dirección",
-    "Janet Murbatián Aguilar, bióloga que estudia el dolor neuropático, fue designada directora general el 9 de diciembre. Un día después participó en el Innovafest y el STS Forum Latam, en Xochitepec, Morelos, que reunieron a cerca de 4 mil asistentes.",
-    "Ahí el Cinvestav mostró un automóvil y vehículos acuáticos que funcionan con energía solar o hidrógeno. José Luis Leyva Montiel, de su sede en Guadalajara, obtuvo una mención honorífica en el Premio a la Innovación Mexicana."
-   ],
-   "imagen": "laboratorio",
-   "para": [
-    "industrial",
-    "mecanica",
-    "mecatronica",
-    "electronica",
-    "quimica",
-    "aeroespacial",
-    "farmacia",
     "investigacion"
    ]
   },
@@ -2264,59 +3113,8 @@
     "## Lo que vino después",
     "La llegada del juego se relaciona con el desarrollo de CERO, el sistema japonés que clasifica los videojuegos por edades. Capcom tuvo además otro vínculo con la historia de Rockstar: a finales de los noventa financió un juego de vaqueros de Angel Studios que terminó convertido en Red Dead Revolver."
    ],
-   "imagen": "control",
    "para": [
     "videojuegos"
-   ]
-  },
-  {
-   "id": "glemway-fda",
-   "cat": "salud",
-   "fecha": "2026-12-17",
-   "titulo": "Estados Unidos aprueba Glemway, una inyección semanal contra la obesidad",
-   "resumen": "El fármaco de Novo Nordisk combina semaglutida y cagrilintida, dos sustancias que regulan el apetito por vías distintas. Sus efectos más comunes son náuseas, vómito y diarrea, y no es apto para todas las personas: consulta a tu médico.",
-   "dato": "20.4%",
-   "datoTexto": "de peso perdido en promedio en un ensayo de 68 semanas",
-   "fuente": "Excélsior",
-   "url": "https://www.excelsior.com.mx/salud/que-es-glemway-medicamento-que-aprobo-fda-y-que-potencia-semaglutida-para-tratar-obesidad",
-   "cuerpo": [
-    "La agencia sanitaria de Estados Unidos (FDA) aprobó Glemway, un medicamento de Novo Nordisk contra la obesidad que se aplica una vez por semana bajo la piel.",
-    "## Qué lo hace distinto",
-    "Reúne dos sustancias en una inyección: semaglutida, que ya se usa en otros tratamientos, y cagrilintida, que imita a una hormona llamada amilina. Las dos regulan el apetito, pero por caminos diferentes.",
-    "## Qué resultados tuvo",
-    "En un ensayo con 3,417 adultos sin diabetes, el peso bajó en promedio 20.4% en 68 semanas. Con semaglutida sola la reducción fue de 14.9%, y con placebo, de 3%. En personas con diabetes tipo 2, la baja promedio fue de 13.7%.",
-    "## Precauciones",
-    "Los efectos más frecuentes son náuseas, vómito, diarrea, estreñimiento, cansancio y dolor de cabeza. No deben usarlo personas con antecedentes de carcinoma medular de tiroides o neoplasia endocrina múltiple tipo 2, ni combinarlo con otros medicamentos del mismo tipo.",
-    "La aprobación corresponde a Estados Unidos. Esta información no sustituye una consulta: cualquier tratamiento debe indicarlo un médico."
-   ],
-   "grafica": {
-    "titulo": "Pérdida promedio de peso en 68 semanas, adultos sin diabetes",
-    "unidad": "%",
-    "datos": [
-     [
-      "Glemway",
-      20.4
-     ],
-     [
-      "Semaglutida sola",
-      14.9
-     ],
-     [
-      "Cagrilintida sola",
-      11.5
-     ],
-     [
-      "Placebo",
-      3
-     ]
-    ]
-   },
-   "para": [
-    "medicina",
-    "enfermeria",
-    "nutricion",
-    "farmacia",
-    "deporte"
    ]
   },
   {
@@ -2683,32 +3481,32 @@
   }
  ],
  "cifras": [
-  "dolar-cuba",
-  "avengers-taquilla",
-  "ejercicio-fibrilacion",
-  "inflacion-diciembre",
-  "ebola-congo"
+  "ucrania-tregua",
+  "subsidio-empleo-2027",
+  "gta6-navidad",
+  "peso-29-diciembre",
+  "femenil-record"
  ],
  "minuto": [
   [
    "ucrania-tregua",
-   "Ucrania teme otro gran ataque ruso antes de la tregua de Año Nuevo."
+   "Rusia atacó Ucrania horas antes de iniciar la tregua de Año Nuevo."
   ],
   [
-   "iva-frontera-2027",
-   "El IVA seguirá en 8% en las fronteras norte y sur durante todo 2027."
+   "miscelanea-2027",
+   "Ya salieron las reglas del SAT para 2027; la multa del buzón espera a 2028."
   ],
   [
-   "avengers-taquilla",
-   "La nueva Avengers ya suma 1,500 millones de dólares en todo el mundo."
+   "femenil-record",
+   "La Liga MX Femenil tuvo su torneo con más público: 623,155 personas."
   ],
   [
-   "dolar-cuba",
-   "El dólar cerró en 19.90 pesos el día del ataque a Cuba."
+   "peso-29-diciembre",
+   "El peso bajó por tercer día y el dólar cerró en 19.91."
   ],
   [
-   "ejercicio-fibrilacion",
-   "Un año de ejercicio redujo 45% el tiempo con una arritmia común."
+   "google-gemini-robo",
+   "Google confirmó el robo de código de dos modelos de Gemini 4."
   ]
  ]
 }
