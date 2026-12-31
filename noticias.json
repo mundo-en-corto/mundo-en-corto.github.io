@@ -1,7 +1,1092 @@
 {
- "actualizado": "2026-12-30",
- "portada": "cuba-opciones",
+ "actualizado": "2026-12-31",
+ "portada": "iran-nuevos-ataques",
  "noticias": [
+  {
+   "id": "iran-nuevos-ataques",
+   "cat": "medio-oriente",
+   "fecha": "2026-12-31",
+   "titulo": "Trump evalúa volver a atacar Irán mientras arden barcos cerca de Ormuz",
+   "resumen": "El presidente reunió a su equipo de seguridad y aún no decide. Irán dice que 13 barcos chocaron con minas en dos noches, y el petróleo subió más de 4%.",
+   "dato": "13",
+   "datoTexto": "barcos chocaron con minas en dos noches, según el ejército iraní",
+   "fuente": "Euronews",
+   "url": "https://www.euronews.com/2026/12/31/trump-reportedly-considering-fresh-wave-of-military-strikes-on-iran-us-media-say",
+   "fuentes": [
+    [
+     "Axios",
+     "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
+    ],
+    [
+     "AFP, en Arab News",
+     "https://www.arabnews.com/middle-east/iran-says-13-ships-hit-mines-near-hormuz-over-past-two-nights-3018371"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines"
+    ],
+    [
+     "Euronews, sobre el petróleo",
+     "https://es.euronews.com/2026/12/31/el-petroleo-sube-mas-de-un-4-tras-informe-de-que-trump-sopesa-nuevos-ataques-a-iran"
+    ],
+    [
+     "The Week",
+     "https://theweek.in/news/middle-east/2026/12/31/trump-considers-fresh-military-strikes-against-iran.html"
+    ]
+   ],
+   "cuerpo": [
+    "Donald Trump analiza si reanuda las grandes operaciones militares contra Irán, que llevan meses en pausa. El miércoles reunió a su equipo de seguridad nacional en Mar-a-Lago, su residencia de Florida, dos días después del ataque a La Habana.",
+    "## No hay decisión",
+    "Un funcionario estadounidense dijo a Axios, sin dar su nombre, que el presidente todavía no ha decidido. El propósito de un nuevo ataque sería presionar a Teherán para que vuelva a negociar.",
+    "The New York Times, citado por Euronews, informó que en Washington hay frustración por los ataques a barcos en Ormuz y por la falta de respuesta iraní. El ejército israelí está en alerta máxima.",
+    "## Qué pasa en el mar",
+    "El ejército iraní asegura que 13 barcos chocaron con minas en dos noches, en una zona que considera prohibida al este del estrecho de Ormuz. Siete de ellos se habrían incendiado entre las 11 de la noche del miércoles y las 2 de la madrugada del jueves, hora local.",
+    "Esa versión no tiene confirmación independiente. Expertos citados por AFP creen que en realidad Irán ataca los barcos con drones y misiles.",
+    "El lunes, un ataque con dron contra un buque en Ormuz mató a un marinero indio, según autoridades de Nueva Delhi.",
+    "## Por qué importa",
+    "Por Ormuz pasa normalmente cerca de una quinta parte del petróleo que consume el mundo. Irán restringe el paso desde que empezó la guerra, el 28 de febrero.",
+    "La mañana de este jueves, el barril de Brent subía 4.3%, a 87.96 dólares. En el año acumula un alza cercana a 45%.",
+    "## Lo que frena un ataque",
+    "Según The Week, parte de los asesores de Trump duda que más bombardeos cambien la conducta de Irán y teme que encarezcan la energía. Los demócratas toman el control de la Cámara de Representantes el 3 de enero y prometen votar pronto para limitar sus facultades de guerra."
+   ],
+   "para": [
+    "internacional",
+    "seguridad",
+    "energia",
+    "economia",
+    "transporte",
+    "periodismo"
+   ],
+   "hora": "6:00 a. m.",
+   "enDesarrollo": true,
+   "imagen": "casablanca"
+  },
+  {
+   "id": "cuba-no-se-rendira",
+   "cat": "america",
+   "fecha": "2026-12-31",
+   "titulo": "Díaz-Canel dice que Cuba no se rendirá; Trump habla de buenas conversaciones",
+   "resumen": "El presidente cubano niega que los drones destruidos fueran una amenaza. Grupos de derechos humanos denuncian detenciones después del ataque.",
+   "dato": "40",
+   "datoTexto": "personas afectadas por actos de represión del 28 al 30 de diciembre, según Cubalex",
+   "fuente": "La Razón",
+   "url": "https://www.razon.com.mx/mundo/2026/12/31/diaz-canel-cuestiona-pruebas-de-eu-para-atacar-drones-no-eran-amenaza/",
+   "fuentes": [
+    [
+     "Euronews",
+     "https://es.euronews.com/2026/12/30/diaz-canel-habla-resistir-trump-celebra-dialogo-izquierda-dividida-madrid"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention"
+    ],
+    [
+     "AFP, en La Jornada",
+     "https://www.jornada.com.mx/noticia/2026/12/30/mundo/putin-y-trump-abordan-durante-llamada-el-ataque-de-eu-contra-cuba-informa-el-kremlin"
+    ],
+    [
+     "La Jornada, sobre México",
+     "https://www.jornada.com.mx/noticia/2026/12/30/politica/sheinbaum-cuba-no-era-un-riesgo-para-eu-muy-pocos-paises-apoyaron-el-ataque-en-la-onu"
+    ]
+   ],
+   "cuerpo": [
+    "Miguel Díaz-Canel rechazó los argumentos con los que Estados Unidos justificó el bombardeo del lunes en La Habana. Sostuvo que muchos de los drones son comerciales y que, por su peso y autonomía, no podían amenazar a ese país. También descartó rendirse.",
+    "## Dos versiones del diálogo",
+    "Trump calificó de extremadamente buenas las conversaciones con La Habana. The New York Times, citado por Euronews, describe algo más modesto: una llamada breve entre Marco Rubio y un nieto de Raúl Castro, sin avances importantes ni contactos posteriores.",
+    "## Detenciones",
+    "La organización Cubalex registró 73 incidentes de represión en 10 provincias entre el 28 y el 30 de diciembre. El opositor Manuel Cuesta Morúa, de 63 años, está incomunicado desde el día del ataque, según el grupo que dirige.",
+    "De acuerdo con esa agrupación, el comité de la ONU sobre desapariciones forzadas aprobó una acción urgente para saber dónde está. Cuba tendría hasta el 13 de enero para responder.",
+    "## Habla Putin",
+    "Vladímir Putin y Trump conversaron por teléfono sobre Cuba y Ucrania, según el Kremlin.",
+    "## Qué dice México",
+    "Claudia Sheinbaum afirmó que, con la información disponible, Cuba no representaba un riesgo para Estados Unidos. México seguirá enviando alimentos e insumos médicos. También dijo que el país no necesita sumarse al Escudo de las Américas, la alianza que impulsa Trump.",
+    "## Vuelos",
+    "Copa retomó el miércoles sus vuelos a Cuba. Air Europa mantiene suspendida la ruta Madrid-La Habana hasta el 4 de enero."
+   ],
+   "para": [
+    "periodismo",
+    "internacional",
+    "seguridad",
+    "turismo"
+   ],
+   "enDesarrollo": true,
+   "imagen": "habana-calle"
+  },
+  {
+   "id": "servicio-universal-salud",
+   "cat": "mexico",
+   "fecha": "2026-12-31",
+   "titulo": "Desde mañana, cualquier persona podrá ir a urgencias del IMSS, ISSSTE o IMSS-Bienestar en 24 estados",
+   "resumen": "Arranca la primera etapa del Servicio Universal de Salud. La atención de urgencias será gratuita y sin importar la afiliación.",
+   "dato": "24",
+   "datoTexto": "entidades participan en la primera etapa",
+   "fuente": "La Jornada",
+   "url": "https://www.jornada.com.mx/noticia/2026/12/30/politica/sheinbaum-el-1-de-enero-inicia-la-primera-etapa-del-servicio-universal-de-salud",
+   "fuentes": [
+    [
+     "La Razón",
+     "https://www.razon.com.mx/mexico/2026/12/31/entra-servicio-de-salud-universal-el-1-de-enero/"
+    ]
+   ],
+   "cuerpo": [
+    "El 1 de enero empieza la primera etapa del Servicio Universal de Salud, que busca unir poco a poco a las instituciones públicas. Tendrá 4 mil millones de pesos e incluye unos mil hospitales, según lo anunciado en la conferencia presidencial.",
+    "## Urgencias",
+    "Quien llegue con una emergencia a un hospital participante deberá ser valorado, aunque no esté afiliado. Si necesita hospitalización, podrá quedarse ahí hasta que el médico lo dé de alta.",
+    "Se incluyen infartos, eventos cerebrovasculares, hemorragias, traumatismos graves y emergencias obstétricas. El paciente no paga ni firma pagarés: las instituciones se compensan entre ellas. Si hay problemas para ser recibido, el gobierno pide llamar al 079.",
+    "## Tratamientos largos",
+    "Las personas con cáncer, VIH, hemofilia, insuficiencia renal crónica o en protocolo de trasplante podrán seguir donde empezaron su tratamiento, aunque cambien de empleo. La garantía es de al menos un año y puede extenderse.",
+    "## Vacunas y consultorios",
+    "Las vacunas del programa nacional se podrán aplicar en unidades de las tres instituciones sin importar la afiliación.",
+    "Desde el 4 de enero abrirán consultorios para padecimientos comunes. Serán 1,315 en la primera semana, y la meta es llegar a 6,305 al cierre del mes.",
+    "## Dónde aplica",
+    "Baja California, Baja California Sur, Campeche, Chiapas, Ciudad de México, Colima, Estado de México, Guerrero, Hidalgo, Michoacán, Morelos, Nayarit, Oaxaca, Puebla, Quintana Roo, San Luis Potosí, Sinaloa, Sonora, Tabasco, Tamaulipas, Tlaxcala, Veracruz, Yucatán y Zacatecas.",
+    "## Qué sigue",
+    "Para julio de 2027 se prevé sumar estudios de laboratorio e imagen y radioterapia. El mapa de unidades estará en sus.gob.mx."
+   ],
+   "para": [
+    "medicina",
+    "enfermeria",
+    "trabajo-social",
+    "psicologia",
+    "gobierno",
+    "odontologia",
+    "farmacia",
+    "periodismo"
+   ],
+   "imagen": "hospital-b"
+  },
+  {
+   "id": "ucrania-tregua",
+   "cat": "mundo",
+   "fecha": "2026-12-31",
+   "titulo": "Empieza la tregua de Año Nuevo en Ucrania, pero siguen los reportes de ataques",
+   "resumen": "La pausa de 48 horas termina el viernes por la noche en Kiev. Rusia y Ucrania ya canjearon a 700 prisioneros y falta otro grupo igual.",
+   "dato": "700",
+   "datoTexto": "prisioneros fueron canjeados el miércoles, 350 de cada lado",
+   "fuente": "The Kyiv Independent",
+   "url": "https://kyivindependent.com/us-monitors-new-year-ceasefire-as-2nd-russia-ukraine-holiday-truce-underway/",
+   "fuentes": [
+    [
+     "The Kyiv Independent, sobre los ataques",
+     "https://kyivindependent.com/russian-attacks-kill-at-least-2-injure-37-across-ukraine-as-us-monitored-new-years-ceasefire-begins/"
+    ],
+    [
+     "Euronews",
+     "https://es.euronews.com/2026/12/30/rusia-lanza-misiles-contra-kiev-antes-de-la-tregua-de-ano-nuevo"
+    ],
+    [
+     "The Kyiv Independent",
+     "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
+    ],
+    [
+     "Infobae, con información de AFP",
+     "https://www.infobae.com/america/mundo/2026/12/30/rusia-lanzo-nuevos-ataques-con-misiles-contra-kiev-horas-antes-de-tregua-de-ano-nuevo/"
+    ]
+   ],
+   "cuerpo": [
+    "La segunda tregua de fin de año entre Rusia y Ucrania empezó el miércoles a las 11:01 de la noche en Kiev y dura 48 horas. Estados Unidos vigila que se cumpla, con participación de la inteligencia militar de ambos países.",
+    "## Una pausa incompleta",
+    "Autoridades locales reportaron al menos dos muertos y 37 heridos en el último día, un periodo que incluye las horas previas al alto al fuego. El Estado Mayor ucraniano contó 114 combates y dijo que hubo enfrentamientos pese a la tregua.",
+    "## Prisioneros",
+    "El miércoles volvieron a casa 350 personas de cada lado. Otras 350 por bando debían ser canjeadas este jueves. Un último intercambio está previsto de forma tentativa para el 7 de enero.",
+    "## Lo que pasó antes",
+    "Horas antes de la pausa, Rusia lanzó 55 misiles y 350 drones, según la fuerza aérea ucraniana. Moscú afirma que sus blancos eran militares, industriales y energéticos.",
+    "## ¿Puede durar más?",
+    "Ucrania y varios países europeos ven en estas pausas una oportunidad para extenderlas. Rusia rechaza un alto al fuego completo mientras no haya acuerdos, según dijo su canciller, Serguéi Lavrov, el lunes.",
+    "La tercera tregua está programada del 5 al 7 de enero, para la Navidad ortodoxa."
+   ],
+   "para": [
+    "internacional",
+    "seguridad",
+    "periodismo"
+   ],
+   "enDesarrollo": true
+  },
+  {
+   "id": "zar-antidrogas-mexico",
+   "cat": "mexico",
+   "fecha": "2026-12-30",
+   "titulo": "La zar antidrogas de EE. UU. advierte que actuarán en México si el gobierno no lo hace",
+   "resumen": "Sara Carter habló de ir por los cárteles incluso por tierra. México responde que coopera, pero sin subordinación.",
+   "dato": "68",
+   "datoTexto": "eventos con drones del crimen contó InSight Crime en 2026",
+   "fuente": "La Jornada",
+   "url": "https://www.jornada.com.mx/noticia/2026/12/30/mundo/si-mexico-no-se-ocupa-de-su-territorio-lo-haremos-nosotros-amaga-sara-carter-zar-antidrogas-de-eu",
+   "fuentes": [
+    [
+     "La Razón",
+     "https://www.razon.com.mx/mexico/2026/12/31/dea-alerta-ahora-por-guerra-de-drones-en-mexico/"
+    ],
+    [
+     "El Financiero",
+     "https://elfinanciero.com.mx/nacional/2026/12/30/lo-sabe-sheinbaum-revira-acusacion-de-trump-sobre-combate-a-los-carteles-del-narcotrafico"
+    ]
+   ],
+   "cuerpo": [
+    "Sara Carter, responsable de la política antidrogas de la Casa Blanca, dijo a NewsNation que, si México no atiende lo que ocurre en su territorio, Estados Unidos se encargará. Afirmó que irían por los cárteles aunque fuera por tierra.",
+    "Sus palabras llegan días después de que Trump asegurara que habrá operaciones terrestres contra el narcotráfico en México. Hasta ahora no se ha anunciado ningún ataque directo en el país.",
+    "## La respuesta mexicana",
+    "La embajada en Washington contestó que México combate al crimen con sus propias instituciones y coopera con respeto a la soberanía. Sheinbaum había dicho el martes que Estados Unidos conoce el trabajo que se hace, y recordó que México le ha entregado a más de 90 integrantes del crimen organizado.",
+    "## Los drones",
+    "El director de la DEA, Terrance Cole, advirtió por separado que el uso de drones por grupos criminales en México y Colombia es un riesgo creciente para policías y civiles.",
+    "## Qué sigue",
+    "El gobierno mexicano presentará en la tercera semana de enero sus resultados de seguridad de 2026 y el plan para 2027."
+   ],
+   "para": [
+    "seguridad",
+    "internacional",
+    "gobierno",
+    "periodismo",
+    "derecho"
+   ]
+  },
+  {
+   "id": "argentina-calor",
+   "cat": "america",
+   "fecha": "2026-12-30",
+   "titulo": "El calor extremo deja al menos 37 muertos en el norte de Argentina",
+   "resumen": "La sensación térmica llegó a 55 grados en Jujuy. La mayoría de las víctimas eran personas mayores que estaban en su casa.",
+   "dato": "55 °C",
+   "datoTexto": "de sensación térmica se registraron en El Talar, Jujuy",
+   "fuente": "Euronews",
+   "url": "https://es.euronews.com/2026/12/30/una-ola-de-calor-con-sensacion-termica-de-hasta-55-grados-deja-al-menos-37-muertos-en-arge",
+   "fuentes": [],
+   "cuerpo": [
+    "Una ola de calor durante las fiestas de Navidad dejó al menos 37 muertos en el norte de Argentina, según autoridades provinciales. El número podría crecer, porque Chaco y Tucumán investigan otros casos.",
+    "## Jujuy, la más afectada",
+    "Entre el 24 y el 27 de diciembre, los servicios de emergencia registraron 34 muertes en domicilios de personas mayores de 60 años, muchas más que en esos días de otros años. Pablo Jure, director del servicio de emergencias, las relacionó con las temperaturas. Muchas víctimas tenían diabetes, hipertensión o desnutrición.",
+    "En Salta, donde el termómetro marcó 40.2 grados, se confirmaron tres muertes por golpe de calor.",
+    "## Sin luz ni agua",
+    "La emergencia coincidió con fallas de electricidad y agua potable. Tucumán multó con 5 mil millones de pesos argentinos a su distribuidora eléctrica por deficiencias en el servicio.",
+    "## Lo que viene",
+    "Se esperan lluvias fuertes, posible granizo y ráfagas de más de 90 kilómetros por hora en partes de Salta. El servicio meteorológico prevé un verano más caluroso de lo normal en el noroeste del país."
+   ],
+   "para": [
+    "medicina",
+    "enfermeria",
+    "energia",
+    "trabajo-social",
+    "internacional",
+    "campo"
+   ]
+  },
+  {
+   "id": "ley-ambiental",
+   "cat": "reformas",
+   "fecha": "2026-12-30",
+   "titulo": "Entra en vigor la nueva ley ambiental, que sustituye a la de 1988",
+   "resumen": "La Profepa se convierte en Procuraduría de Justicia Ambiental y habrá un registro de infractores. Las nuevas multas empezarán a aplicarse en un año.",
+   "dato": "331",
+   "datoTexto": "artículos tiene la nueva ley",
+   "fuente": "La Jornada San Luis",
+   "url": "https://lajornadasanluis.com.mx/publica-el-dof-la-ley-general-de-proteccion-ecologica-y-deja-sin-efecto-la-normativa-anterior-que-databa-de-1988/",
+   "cuerpo": [
+    "La Ley General de Protección Ecológica y Justicia Ambiental se publicó el 30 de diciembre y está vigente desde este jueves 31. Reemplaza a la Ley General del Equilibrio Ecológico, que rigió desde 1988.",
+    "## Qué cambia para las obras",
+    "Quien construya sin autorización no evitará la inspección ni la sanción por pedir el permiso después. Tendrá que presentar un estudio de daños y garantizar la reparación. Esa salida no existe en áreas naturales protegidas, humedales Ramsar ni ecosistemas frágiles.",
+    "Queda prohibido dividir un proyecto en partes para librar la evaluación de impacto. Se crea además una Evaluación Ambiental Estratégica, que complementa la de cada obra.",
+    "Todo permiso ambiental, incluso los ya otorgados, deberá sujetarse al interés colectivo.",
+    "## Nuevas autoridades y herramientas",
+    "La Profepa se convierte en Procuraduría Federal de Justicia Ambiental. Habrá un Registro de Infractores Ambientales, y las multas considerarán el daño y la capacidad económica del responsable.",
+    "La ley amplía las zonas que pueden protegerse: incluye geoparques, zonas volcánicas, humedales y sitios sagrados. También prevé eliminar poco a poco los plaguicidas altamente peligrosos.",
+    "Las empresas podrán cambiar una multa por inversiones con beneficio ambiental, si cumplen los requisitos y no gastan menos que el monto de la sanción.",
+    "## Qué pasa con los trámites",
+    "Los que se iniciaron antes del 31 de diciembre se resuelven con las reglas anteriores. Los reglamentos y normas actuales siguen vigentes en lo que no contradigan la ley.",
+    "## Plazos",
+    "Las nuevas multas, de 80 a 2 millones de UMA, se aplicarán 365 días después de la publicación; mientras tanto rigen las anteriores. El Ejecutivo tiene ese mismo plazo para cambiar los reglamentos, y los congresos estatales, un año para adaptar sus leyes. El registro de infractores debe funcionar en un máximo de dos años.",
+    "## Las críticas",
+    "Greenpeace México, el CEMDA y otras organizaciones reconocen avances, pero señalan vacíos y retrocesos. Reclaman que el Senado la recibiera y aprobara el mismo día, sin una discusión de fondo, y piden más control sobre plaguicidas peligrosos."
+   ],
+   "etapa": 4,
+   "leyes": [
+    "223"
+   ],
+   "ficha": [
+    [
+     "Ley",
+     "General de Protección Ecológica y Justicia Ambiental (nueva)"
+    ],
+    [
+     "Publicación",
+     "30 de diciembre de 2026"
+    ],
+    [
+     "En vigor",
+     "31 de diciembre de 2026; las nuevas multas, un año después"
+    ],
+    [
+     "Sustituye a",
+     "Ley General del Equilibrio Ecológico y la Protección al Ambiente"
+    ],
+    [
+     "A quién afecta",
+     "Constructoras, industria, energía, comunidades y personas defensoras del ambiente"
+    ]
+   ],
+   "fuentes": [
+    [
+     "Factor Energético",
+     "https://factorenergetico.mx/alerta-regulatoria-i-mexico-sustituye-la-lgeepa-y-cambia-la-evaluacion-ambiental-de-proyectos-energeticos/"
+    ],
+    [
+     "Animal Político",
+     "https://grupoanimal.mx/sociedad/nueva-ley-ambiental-mexico-organizaciones-vacios-legales-retrocesos"
+    ],
+    [
+     "Diario Oficial, ficha del decreto",
+     "https://sidof.segob.gob.mx/notas/5809900"
+    ],
+    [
+     "Canal del Congreso",
+     "https://www.canaldelcongreso.gob.mx/noticias/10401"
+    ],
+    [
+     "La Razón",
+     "https://www.razon.com.mx/mexico/2026/12/09/diputados-aprueban-nueva-ley-ambiental-y-sustituyen-legislacion-vigente-desde-1988/"
+    ],
+    [
+     "Ruptura 360",
+     "https://ruptura360.mx/el-pais/ley-general-de-proteccion-ecologica/"
+    ]
+   ],
+   "para": [
+    "derecho",
+    "arquitectura",
+    "construccion",
+    "quimica",
+    "energia",
+    "biologia",
+    "gobierno",
+    "campo"
+   ]
+  },
+  {
+   "id": "victimas-declaracion-2027",
+   "cat": "reformas",
+   "fecha": "2026-12-30",
+   "titulo": "Las víctimas de violencia sexual podrán declarar sin ver a su presunto agresor",
+   "resumen": "La reforma al código de procedimientos penales permite declarar a distancia o con mamparas, y grabar el testimonio para no repetirlo en el juicio.",
+   "dato": "90 días",
+   "datoTexto": "después de publicarse entra en vigor la reforma",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/mexico/2026/12/30/gobierno-de-mexico-publica-nueva-regla-para-que-victimas-de-violencia-sexual-declaren-contra-su-presunto-agresor/",
+   "fuentes": [
+    [
+     "El Economista, en Yahoo Noticias",
+     "https://es-us.noticias.yahoo.com/refuerzan-medidas-v%C3%ADctimas-violencia-sexual-063508623.html"
+    ]
+   ],
+   "cuerpo": [
+    "El Diario Oficial publicó el 30 de diciembre una reforma al Código Nacional de Procedimientos Penales. Busca que las víctimas de violencia sexual y de género no tengan que enfrentarse a la persona acusada para declarar.",
+    "## El nuevo derecho",
+    "El artículo 109 reconoce el derecho a declarar sin contacto físico, visual o directo innecesario con el imputado. Pueden pedirlo la víctima, sus representantes o el Ministerio Público. También puede aplicarse de oficio si hay riesgo de intimidación, represalias o revictimización.",
+    "## Las medidas",
+    "El artículo 137 suma videoconferencia, circuito cerrado, mamparas, espacios separados, entradas y salidas distintas y acompañamiento especializado.",
+    "Al reconocer personas, el Ministerio Público deberá evitar el contacto en casos de menores de edad, violación, violencia sexual o de género, extorsión, secuestro y trata.",
+    "## Declarar una sola vez",
+    "El artículo 304 permite tomar el testimonio como prueba anticipada en casos de violencia sexual o de género. El 306 pide grabarlo en audio y video, sobre todo con niñas, niños y adolescentes. El 386 abre la puerta a usar esa grabación en el juicio, para que en ciertos casos no haya que declarar otra vez.",
+    "## Cuándo empieza",
+    "Entra en vigor 90 días naturales después de su publicación, es decir, a finales de marzo de 2027. Fiscalías y tribunales deben adaptar espacios y capacitar a su personal. Esta nota se basa en reportes de prensa, no en el texto oficial."
+   ],
+   "para": [
+    "derecho",
+    "psicologia",
+    "trabajo-social",
+    "seguridad",
+    "gobierno"
+   ],
+   "etapa": 3,
+   "leyes": [
+    "9"
+   ],
+   "ficha": [
+    [
+     "Ley",
+     "Código Nacional de Procedimientos Penales"
+    ],
+    [
+     "Artículos",
+     "109, 137, 277, 304, 305, 306, 366 y 386"
+    ],
+    [
+     "Publicación",
+     "30 de diciembre de 2026"
+    ],
+    [
+     "En vigor",
+     "90 días naturales después"
+    ],
+    [
+     "A quién afecta",
+     "Víctimas, fiscalías, tribunales, defensores y peritos"
+    ]
+   ]
+  },
+  {
+   "id": "ley-monumentos-2026",
+   "cat": "reformas",
+   "fecha": "2026-12-31",
+   "titulo": "Más casas antiguas podrían quedar protegidas por la reforma a la ley de monumentos",
+   "resumen": "Entra en vigor hoy. Quita la palabra «relevantes» al definir qué construcciones privadas de los siglos XVI al XIX son monumentos históricos. No habrá dinero adicional.",
+   "dato": "0.9%",
+   "datoTexto": "sube el presupuesto del INAH en 2027",
+   "fuente": "La Razón",
+   "url": "https://www.razon.com.mx/cultura/2026/12/31/ley-de-monumentos-sin-recursos-extras/",
+   "fuentes": [
+    [
+     "Talla Política",
+     "https://www.tallapolitica.com.mx/diario-oficial-de-la-federacion-publica-reforma-a-la-ley-federal-sobre-monumentos-y-zonas-arqueologicos-artisticos-e-historicos/"
+    ]
+   ],
+   "cuerpo": [
+    "Este jueves entra en vigor la reforma a la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos. Se publicó el 30 de diciembre y modifica nueve artículos, además de añadir el 17 Bis.",
+    "## El cambio que más importa a propietarios y arquitectos",
+    "El artículo 36 reconocía como monumentos históricos las obras civiles relevantes de carácter privado construidas entre los siglos XVI y XIX. Ahora desaparece la palabra «relevantes», lo que podría ampliar el número de inmuebles bajo supervisión federal.",
+    "## Obras y anuncios",
+    "En zonas de monumentos y sitios del Patrimonio Mundial, las obras temporales o permanentes se sujetan a lo que disponga el instituto competente. Esto abarca anuncios, postes, kioscos, gasolineras, mobiliario urbano y lo que tape las vistas.",
+    "## Piezas y reproducciones",
+    "Se prohíbe sacar definitivamente del país bienes de particulares declarados monumentos. Podrán salir de forma temporal para exhibiciones, con autorización. Reproducirlos con fines comerciales requiere permiso.",
+    "## Sin recursos extra",
+    "El decreto no autoriza más dinero para el INAH ni el INBAL, tampoco en años siguientes. El INAH tendrá 5,503.5 millones de pesos en 2027. Carlos Villaseñor, especialista en política cultural, duda que alcance para atender a todos los municipios con edificios antiguos."
+   ],
+   "para": [
+    "arquitectura",
+    "construccion",
+    "derecho",
+    "turismo",
+    "diseno",
+    "gobierno"
+   ],
+   "etapa": 4,
+   "leyes": [
+    "183"
+   ],
+   "dibujo": "arquitectura",
+   "ficha": [
+    [
+     "Ley",
+     "Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos"
+    ],
+    [
+     "Artículos",
+     "9, 12, 16, 17, 20, 23, 36, 42 y 55; nuevo 17 Bis"
+    ],
+    [
+     "Publicación",
+     "30 de diciembre de 2026"
+    ],
+    [
+     "En vigor",
+     "31 de diciembre de 2026"
+    ],
+    [
+     "A quién afecta",
+     "Dueños de inmuebles antiguos, arquitectos, constructoras y municipios"
+    ]
+   ]
+  },
+  {
+   "id": "resico-trimestral-2027",
+   "cat": "contabilidad",
+   "fecha": "2026-12-30",
+   "titulo": "RESICO: en 2027 se podrá pagar el ISR cada tres meses",
+   "resumen": "La opción es para personas físicas y empresas. La e.firma y el buzón tributario no serán exigibles hasta 2028.",
+   "dato": "17 de abril",
+   "datoTexto": "vence el primer pago trimestral",
+   "fuente": "El Contribuyente",
+   "url": "https://www.elcontribuyente.mx/2026/12/resico-2027-podras-pagar-isr-cada-trimestre-y-sin-e-firma-obligatoria/",
+   "fuentes": [],
+   "cuerpo": [
+    "La Miscelánea Fiscal 2027 trae varias facilidades para el Régimen Simplificado de Confianza. La principal es que el ISR podrá pagarse cada trimestre en lugar de cada mes, si el contribuyente lo elige.",
+    "## Tasas para personas físicas",
+    "Se aplican a lo cobrado y facturado en el trimestre, sin IVA: 1% hasta 75 mil pesos; 1.1% hasta 150 mil; 1.5% hasta 249,999.99; 2% hasta 624,999.99, y 2.5% hasta 5 millones.",
+    "## Fechas",
+    "Los pagos vencen el 17 de abril, el 17 de julio y el 17 de octubre de 2027, y el 17 de enero de 2028. Las empresas del régimen tienen las mismas fechas, salvo las que estén en liquidación.",
+    "## Firma y buzón",
+    "La obligación de tener e.firma y habilitar el buzón tributario se aplaza durante todo 2027. La multa por no habilitar el buzón, de 4,340 a 13,010 pesos, se empezará a cobrar en 2028.",
+    "## Si hay atrasos",
+    "Quien deba declaraciones podrá seguir en el régimen si las presenta. Cada periodo se puede pagar hasta en 12 partes, con un recargo mensual de 1.42% sobre el saldo.",
+    "## IVA de 7%",
+    "Quien elija esta opción la declara junto con el ISR y no puede cambiarla en el mismo año.",
+    "## Antes de elegir",
+    "La tasa depende de lo cobrado en cada trimestre. Si los ingresos se concentran en unos meses, conviene hacer cuentas con un contador."
+   ],
+   "para": [
+    "contabilidad",
+    "negocio-propio",
+    "oficios",
+    "odontologia",
+    "administracion",
+    "comercio",
+    "arquitectura"
+   ],
+   "etapa": 3,
+   "leyes": [
+    "115"
+   ],
+   "ficha": [
+    [
+     "Reglas",
+     "3.13.31, 3.13.32 y 3.13.35 a 3.13.39 de la Miscelánea Fiscal 2027"
+    ],
+    [
+     "Publicación",
+     "29 de diciembre de 2026"
+    ],
+    [
+     "En vigor",
+     "1 de enero de 2027"
+    ],
+    [
+     "A quién afecta",
+     "Personas físicas y empresas del RESICO"
+    ]
+   ]
+  },
+  {
+   "id": "google-gemini-robo",
+   "cat": "ciberseguridad",
+   "fecha": "2026-12-31",
+   "titulo": "Tras el robo de código a Google, Anthropic dice que frenó un ataque similar",
+   "resumen": "Google perdió código de dos modelos de Gemini 4 el 24 y 25 de diciembre. No está claro si los dos casos están relacionados.",
+   "dato": "2",
+   "datoTexto": "modelos afectados: Gemini 4 Hydrogen y Gemini 4 Carbon",
+   "fuente": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "fuentes": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models"
+    ],
+    [
+     "The Hacker News, sobre Anthropic",
+     "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+    ],
+    [
+     "Euronews",
+     "https://es.euronews.com/2026/12/31/anthropic-frena-un-ciberataque-tras-el-robo-de-codigo-de-ia-a-google"
+    ]
+   ],
+   "cuerpo": [
+    "Anthropic, la empresa que desarrolla Claude, informó el miércoles que bloqueó un intento de intrusión, un día después de que Google admitiera el robo de código de dos de sus modelos. Su director, Dario Amodei, dijo que evitaron ser vulnerados, pero que detectar estos ataques todavía puede depender mucho de la suerte.",
+    "Según los reportes, no hay evidencia de que se llevaran código, datos ni modelos de Anthropic. Tampoco se sabe si el responsable es el mismo.",
+    "## El caso de Google",
+    "Google reconoció el martes 29 que alguien entró a un entorno de pruebas en la nube y copió código de dos de sus modelos de inteligencia artificial. Los dos, Gemini 4 Hydrogen y Gemini 4 Carbon, salieron al público el mes pasado.",
+    "## Cómo entraron",
+    "El atacante aprovechó una vulnerabilidad relacionada con la credencial de un empleado. Google no explicó cuál fue la falla ni señaló a un responsable. Ya cerró el acceso y trabaja con las autoridades.",
+    "## Qué no se vio afectado, según la empresa",
+    "Google no encontró indicios de que se alteraran los modelos ni de que participara alguien de la compañía. Tampoco de acceso a datos de clientes, usuarios o entrenamiento, ni a los modelos que aún no se publican.",
+    "## La gran duda: los pesos",
+    "El comunicado habla solo de código. Helen Toner, exintegrante del consejo de OpenAI, pidió aclarar si también se llevaron los pesos. Son los valores numéricos que un modelo aprende al entrenarse, y con ellos se podría usar sin las protecciones del fabricante.",
+    "Bill Howe, de la Universidad de Washington, opinó que el código por sí solo quizá no sea tan especial y que perder los pesos sería más preocupante.",
+    "## Un patrón",
+    "La empresa sostiene que el caso forma parte de una serie de intentos de copiar modelos de varias compañías de IA, y ofreció compartir información sobre amenazas."
+   ],
+   "para": [
+    "sistemas",
+    "ciberseguridad",
+    "datos",
+    "periodismo",
+    "mecatronica"
+   ],
+   "enDesarrollo": true,
+   "imagen": "servidores",
+   "ficha": [
+    [
+     "Cuándo ocurrió",
+     "24 y 25 de diciembre de 2026"
+    ],
+    [
+     "Vía de entrada",
+     "Vulnerabilidad ligada a la credencial de un empleado"
+    ],
+    [
+     "Por aclarar",
+     "Si se robaron los pesos de los modelos y quién fue"
+    ]
+   ]
+  },
+  {
+   "id": "claves-digitales-2027",
+   "cat": "ciberseguridad",
+   "fecha": "2026-12-31",
+   "titulo": "Estados Unidos adelanta ocho años el retiro de claves digitales muy usadas",
+   "resumen": "El instituto de estándares pone fecha límite a P-256 y Ed25519 después de avances matemáticos logrados con inteligencia artificial. No se conoce ningún ataque real.",
+   "dato": "2027",
+   "datoTexto": "es el último año permitido para crear firmas y claves nuevas con P-256 y Ed25519",
+   "fuente": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+   "fuentes": [],
+   "cuerpo": [
+    "El NIST, el instituto que define los estándares técnicos de Estados Unidos, declaró obsoletos dos sistemas de cifrado muy extendidos: P-256 y Ed25519. Después del 31 de diciembre de 2027 no estarán permitidos para crear firmas digitales ni para establecer claves nuevas. El plan anterior daba ocho años más.",
+    "## Por qué la prisa",
+    "El gobierno estadounidense sostiene que descubrimientos matemáticos hechos por laboratorios de inteligencia artificial de ese país ponen en riesgo parte del cifrado tradicional. No dijo qué laboratorios fueron ni cuáles son los hallazgos.",
+    "El otro motivo es el avance de las computadoras cuánticas, que algún día podrían romper estos sistemas.",
+    "## No es una emergencia para el público",
+    "Las agencias mantienen que no hay una amenaza inmediata y generalizada, y no documentan ningún ataque contra un sistema en uso. Las firmas ya hechas siguen siendo válidas y se podrán verificar.",
+    "## El nuevo calendario",
+    "RSA y las curvas de mayor tamaño, como P-384, serán aceptables hasta 2028 y dejarán de permitirse para usos nuevos desde 2033. Las fechas marcan el estatus en las guías del NIST. Que obliguen a una empresa depende de sus contratos y normas.",
+    "## Qué recomiendan a los equipos técnicos",
+    "Primero, sustituir DSA, los grupos antiguos de Diffie-Hellman y la criptografía basada en emparejamientos. Luego, separar los sistemas que crean firmas o claves de los que solo verifican. Los reemplazos son ML-KEM para claves, y ML-DSA o SLH-DSA para firmas.",
+    "El Reino Unido, en cambio, mantiene su propio calendario."
+   ],
+   "para": [
+    "ciberseguridad",
+    "sistemas",
+    "datos",
+    "electronica",
+    "mecatronica",
+    "finanzas"
+   ],
+   "imagen": "codigo",
+   "ficha": [
+    [
+     "Quién lo decide",
+     "NIST, con la NSA, CISA y otras agencias de EE. UU."
+    ],
+    [
+     "Afecta a",
+     "Curvas elípticas de menos de 384 bits"
+    ],
+    [
+     "Fecha límite",
+     "31 de diciembre de 2027 para firmas y claves nuevas"
+    ],
+    [
+     "Reemplazos",
+     "ML-KEM, ML-DSA y SLH-DSA"
+    ]
+   ]
+  },
+  {
+   "id": "alzheimer-prueba-sangre",
+   "cat": "salud",
+   "fecha": "2026-12-30",
+   "titulo": "Un análisis de sangre corrigió tres de cada cuatro diagnósticos fallidos de alzhéimer",
+   "resumen": "El estudio reunió a más de 3,300 personas con síntomas en cuatro países. La prueba no sirve para quien no tiene problemas de memoria.",
+   "dato": "75%",
+   "datoTexto": "de los errores del diagnóstico clínico fueron detectados por la prueba",
+   "fuente": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
+   "fuentes": [],
+   "cuerpo": [
+    "Un análisis de sangre ayudó a corregir cerca de tres cuartas partes de los errores que cometen los médicos al decidir si el alzhéimer es la causa de los síntomas. El estudio salió el 28 de diciembre en JAMA Neurology.",
+    "## Cómo se hizo",
+    "Participaron más de 3,300 personas de Estados Unidos, Suecia, Taiwán y Corea del Sur, desde pacientes con olvidos leves hasta otros con demencia. La prueba, PrecivityAD2, ya tenía autorización de la agencia sanitaria de Estados Unidos.",
+    "## Qué encontraron",
+    "En un grupo de 1,194 pacientes suecos, la evaluación médica por sí sola se equivocó en cerca de 26% de los casos. La prueba señaló la respuesta correcta en alrededor de 75% de esos errores.",
+    "Los resultados positivos acertaron 94% de las veces y los negativos, 92%. Casi una de cada cinco personas quedó en una zona intermedia que requiere más estudios.",
+    "## Los límites",
+    "Está pensada solo para personas que ya tienen problemas de memoria o razonamiento, y debe leerse junto con la evaluación médica. La mayoría de los participantes eran blancos y de países de ingresos altos o medios, algo que los autores reconocen como una limitación importante.",
+    "La prueba nació en la Universidad de Washington en San Luis, que encabezó el estudio, y la vende C2N Diagnostics, empresa surgida de esa universidad."
+   ],
+   "para": [
+    "medicina",
+    "enfermeria",
+    "psicologia",
+    "farmacia",
+    "quimica",
+    "biologia",
+    "investigacion"
+   ],
+   "ficha": [
+    [
+     "Publicado en",
+     "JAMA Neurology, 28 de diciembre de 2026"
+    ],
+    [
+     "Participantes",
+     "Más de 3,300 personas con síntomas"
+    ],
+    [
+     "Por saber",
+     "Cómo funciona en poblaciones más diversas"
+    ]
+   ]
+  },
+  {
+   "id": "propositos-ano-nuevo",
+   "cat": "salud",
+   "fecha": "2026-12-30",
+   "titulo": "Seis de cada diez personas mantenían su propósito de Año Nuevo doce meses después",
+   "resumen": "Un estudio sueco siguió a 554 participantes durante un año. Los consejos tradicionales no mostraron una ventaja clara.",
+   "dato": "59.4%",
+   "datoTexto": "seguía cumpliendo, del todo o en parte, en diciembre",
+   "fuente": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+   "fuentes": [],
+   "cuerpo": [
+    "La idea de que casi todos los propósitos de Año Nuevo fracasan no coincide con un estudio de la Universidad de Estocolmo. Un año después, 59.4% de los participantes decía seguir cumpliendo el suyo, por completo o en parte.",
+    "## Cómo se hizo",
+    "Al inicio respondieron 554 personas, y 453 llegaron a la encuesta final. Cada mes calificaron qué tanto habían cumplido. El trabajo se publicó en PLOS One.",
+    "## Cómo cae el ánimo",
+    "A finales de enero cumplía 81%. En abril la cifra bajó a 67%, y después el descenso fue más lento.",
+    "## Qué se propone la gente",
+    "Lo más común fue hacer ejercicio, con 32%; bajar de peso, con 13%, y comer mejor, con 11%. A quienes empezaron un hábito nuevo les fue algo mejor que a quienes quisieron dejar uno: 61% contra 56%.",
+    "## ¿Sirven los consejos?",
+    "Los investigadores repartieron al azar distintos consejos. Quienes fijaron metas concretas y medibles llegaron a cerca de 70%, frente a 57.8% de quienes no recibieron ninguno. Aun así, el equipo no encontró un beneficio general claro.",
+    "Los datos son lo que cada persona reportó de sí misma, y casi una de cada cinco no terminó el estudio."
+   ],
+   "para": [
+    "psicologia",
+    "nutricion",
+    "deporte",
+    "medicina",
+    "recursos-humanos",
+    "estudiantes"
+   ],
+   "grafica": {
+    "titulo": "Personas que seguían cumpliendo su propósito",
+    "unidad": "%",
+    "datos": [
+     [
+      "Fin de enero",
+      81
+     ],
+     [
+      "Abril",
+      67
+     ],
+     [
+      "Diciembre",
+      59.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ps-plus-enero-2027",
+   "cat": "videojuegos",
+   "fecha": "2026-12-31",
+   "titulo": "PlayStation Plus abre 2027 con cuatro juegos, entre ellos Ghost of Yōtei Legends",
+   "resumen": "Estarán disponibles del 5 de enero al 1 de febrero en el plan Essential. Los de diciembre se pueden reclamar hasta el día 4.",
+   "dato": "4",
+   "datoTexto": "juegos llegan en enero, uno más de lo habitual",
+   "fuente": "GamesHub",
+   "url": "https://gameshub.com/news/article/ps-plus-january-2027-monthly-games-announced-2950822",
+   "fuentes": [
+    [
+     "Gaming Route",
+     "https://gamingroute.com/gaming-news-today-december-30-2026/"
+    ]
+   ],
+   "cuerpo": [
+    "Sony anunció el 30 de diciembre los juegos mensuales de PlayStation Plus para enero. Son cuatro, cuando lo normal son tres, y entran en el plan más básico, Essential.",
+    "## La lista",
+    "Ghost of Yōtei Legends, para PS5: el modo cooperativo de Sucker Punch, que se ofrece por separado y no incluye la aventura principal.",
+    "Kena: Bridge of Spirits, para PS5 y PS4. Party Animals, para PS5. Tails of Iron 2: Whiskers of Winter, para PS5 y PS4.",
+    "## Las fechas",
+    "Se pueden añadir a la biblioteca del 5 de enero al 1 de febrero, y funcionan mientras la suscripción esté activa. La selección puede variar según la región.",
+    "## Antes de que se vayan",
+    "Hasta el 4 de enero siguen disponibles los de diciembre: Tony Hawk’s Pro Skater 3+4, Dragon Ball Xenoverse 2 y Amnesia: The Bunker."
+   ],
+   "para": [
+    "videojuegos",
+    "estudiantes"
+   ]
+  },
+  {
+   "id": "premio-nacional-artes",
+   "cat": "cultura",
+   "fecha": "2026-12-31",
+   "titulo": "Coral Bracho y Ricardo Gallardo ganan el Premio Nacional de Artes y Literatura",
+   "resumen": "También fueron reconocidas la académica Sarah Corona y un colectivo de mujeres indígenas que ha identificado 160 especies de hongos.",
+   "dato": "160",
+   "datoTexto": "especies de hongos ha identificado el colectivo premiado",
+   "fuente": "La Razón",
+   "url": "https://www.razon.com.mx/entretenimiento/2026/12/31/coral-bracho-y-ricardo-gallardo-ganadores-del-premio-nacional-de-artes/",
+   "fuentes": [],
+   "cuerpo": [
+    "Los nombres de quienes reciben los Premios Nacionales de Artes y Literatura se dieron a conocer el 30 de diciembre en el Diario Oficial. Es el mayor reconocimiento del Estado mexicano a la cultura.",
+    "## Literatura",
+    "Coral Bracho es autora de libros de poesía como Peces de piel fugaz, La voluntad del ámbar y Ese espacio, ese jardín.",
+    "## Bellas Artes",
+    "Ricardo Gallardo dirige el ensamble de percusiones Tambuco. Se reconoce que haya llevado la música contemporánea mexicana a escenarios de todo el mundo.",
+    "## Ciencias Sociales",
+    "Sarah Corona Berkin es considerada fundadora del estudio de la comunicación en México. Trabajó más de 25 años con el pueblo wixárika.",
+    "## Arte y tradiciones populares",
+    "El premio es para Eliseete Ramírez Carbajal y el Colectivo de Hongueras Pjiekakjoo, mujeres indígenas del Estado de México que recolectan y conservan hongos silvestres comestibles sin dañar el entorno.",
+    "La ceremonia será en Ciudad de México, todavía sin fecha."
+   ],
+   "para": [
+    "cine-musica",
+    "docencia",
+    "diseno",
+    "estudiantes",
+    "gastronomia",
+    "periodismo",
+    "biologia"
+   ]
+  },
+  {
+   "id": "ieps-gasolina-2027",
+   "cat": "economia",
+   "fecha": "2026-12-31",
+   "titulo": "El impuesto a la gasolina sube 3.87% mañana, pero el precio no tiene que subir igual",
+   "resumen": "La Magna pagará 6.96 pesos de IEPS por litro. El precio final depende también del estímulo que dé Hacienda.",
+   "dato": "6.96",
+   "datoTexto": "pesos de IEPS por litro de Magna en 2027",
+   "fuente": "Energía Hoy",
+   "url": "https://energiahoy.com/combustibles/ieps-gasolina-diesel-2027-nuevas-cuotas-1-de-enero/",
+   "fuentes": [
+    [
+     "Amexi",
+     "https://amexi.com.mx/economia-y-negocios/ieps-gasolina-diesel-2027-nuevas-cuotas-impuestos/"
+    ]
+   ],
+   "cuerpo": [
+    "Las cuotas del impuesto especial a los combustibles se actualizan el 1 de enero con la inflación. El aumento es de 3.87% y se publicó el 22 de diciembre en el Diario Oficial.",
+    "## Cuánto se paga por litro",
+    "Magna: 6.9593 pesos, unos 26 centavos más. Premium: 5.8768 pesos, casi 22 centavos más. Diésel: 7.6483 pesos, alrededor de 28 centavos más.",
+    "## Por qué no es igual al precio",
+    "Hacienda puede absorber una parte del impuesto con un estímulo que se publica cada semana. También influyen el petróleo, el tipo de cambio y los costos de distribución.",
+    "Además, sigue vigente un acuerdo voluntario con gasolineras para vender la Magna por debajo de 24 pesos y el diésel por debajo de 27. La Premium no está incluida.",
+    "## También suben los refrescos",
+    "La cuota para bebidas con azúcar añadida será de 3.2010 pesos por litro, y la de bebidas con edulcorantes, de 1.5580 pesos."
+   ],
+   "para": [
+    "transporte",
+    "comercio",
+    "economia",
+    "negocio-propio",
+    "contabilidad",
+    "gastronomia",
+    "campo",
+    "oficios"
+   ],
+   "grafica": {
+    "titulo": "IEPS por litro en 2027",
+    "unidad": " pesos",
+    "datos": [
+     [
+      "Diésel",
+      7.65
+     ],
+     [
+      "Magna",
+      6.96
+     ],
+     [
+      "Premium",
+      5.88
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cobre-arancel-2027",
+   "cat": "economia",
+   "fecha": "2026-12-30",
+   "titulo": "Trump pone un arancel de 15% al cobre refinado desde mañana",
+   "resumen": "La tasa subirá a 30% en 2028. México es el octavo proveedor de Estados Unidos y el precio internacional se disparó.",
+   "dato": "506 mdd",
+   "datoTexto": "vendió México a EE. UU. en cobre refinado y aleaciones, de enero a octubre",
+   "fuente": "El Financiero",
+   "url": "https://www.elfinanciero.com.mx/mundo/2026/12/30/trump-impondra-aranceles-de-15-al-cobre-refinado-en-2027-y-los-duplicara-en-2028/",
+   "fuentes": [
+    [
+     "Europa Press, en Proceso",
+     "https://www.proceso.com.mx/economia/2026/12/30/trump-impone-un-arancel-del-15-al-cobre-refinado-desde-2027-386441.html"
+    ]
+   ],
+   "cuerpo": [
+    "Estados Unidos cobrará desde el 1 de enero un arancel de 15% al cobre refinado que importe. Donald Trump firmó la orden el miércoles y fijó un aumento a 30% para el 1 de enero de 2028.",
+    "## La razón que da Washington",
+    "La medida usa la Sección 232, que permite limitar importaciones por seguridad nacional. La Casa Blanca argumenta que el cobre es esencial para la defensa, las redes eléctricas y la inteligencia artificial, y que el país perdió capacidad para refinarlo.",
+    "## Qué significa para México",
+    "México vendió 506.4 millones de dólares de cobre refinado y aleaciones a ese país entre enero y octubre, 2.1% del total. Chile, el principal proveedor, concentra 43.9%.",
+    "Las notas consultadas no mencionan una exención para México. Sí aparece entre los países cuyo cobre podría recibir devoluciones de aranceles cuando se use para fabricar, con condiciones estrictas. Además, el gobierno estadounidense puede pausar o modificar la tarifa a quien firme un acuerdo comercial antes de 2028.",
+    "## El precio",
+    "El cobre llegó a subir 8.1% en Londres, a 12,974.50 dólares por tonelada, y después moderó el alza."
+   ],
+   "para": [
+    "economia",
+    "comercio-exterior",
+    "electronica",
+    "industrial",
+    "mecanica",
+    "mecatronica",
+    "construccion",
+    "energia"
+   ]
+  },
+  {
+   "id": "dolar-20-pesos",
+   "cat": "finanzas",
+   "fecha": "2026-12-30",
+   "titulo": "El dólar rebasa los 20 pesos en el tipo de cambio oficial al cierre del año",
+   "resumen": "El Banco de México fijó 20.0067 pesos. La moneda mexicana pierde alrededor de 10% en 2026, un año fuerte para el dólar.",
+   "dato": "20.0067",
+   "datoTexto": "pesos por dólar, tipo de cambio FIX del 30 de diciembre",
+   "fuente": "Es Noticia",
+   "url": "https://esnoticia.mx/2026/12/cierra-el-peso-al-limite-de-las-20-unidades-banxico-determina-el-tipo-de-cambio-fix-en-20-0067-pesos-por-dolar/",
+   "fuentes": [
+    [
+     "Bloomberg Línea",
+     "https://www.bloomberglinea.com/mercados/el-dolar-cierra-su-mejor-ano-desde-2015-que-monedas-de-america-latina-lograron-vencerlo-en-2026/"
+    ],
+    [
+     "Bloomberg Línea, sobre la Fed",
+     "https://www.bloomberglinea.com/mundo/estados-unidos/minutas-de-la-fed-revelan-consenso-sobre-posibles-nuevas-alzas-de-tasas-ante-riesgos-de-inflacion/"
+    ]
+   ],
+   "cuerpo": [
+    "El tipo de cambio FIX, la referencia oficial del Banco de México, quedó el miércoles en 20.0067 pesos por dólar. Hubo pocas operaciones por las fiestas, lo que suele hacer más bruscos los movimientos.",
+    "## Un mal año para el peso",
+    "La moneda mexicana cedió 10.08% frente al dólar en 2026, según Bloomberg Línea. Janneth Quiroz, de Monex, lo atribuye a que se redujo la diferencia de tasas entre México y Estados Unidos, a la incertidumbre por el T-MEC y al cierre de apuestas a favor del peso.",
+    "## No fue solo México",
+    "El índice DXY, que compara al dólar con otras monedas importantes, subió 8.87%, su mayor avance desde 2015. En América Latina perdieron ocho de doce divisas. Las que más ganaron fueron el colón costarricense y el peso colombiano.",
+    "## Lo que puede venir",
+    "La Reserva Federal, el banco central estadounidense, subió su tasa en diciembre a un rango de 4% a 4.25%. Las minutas de esa reunión muestran que casi todos sus integrantes ven apropiados más aumentos, porque la inflación no cede."
+   ],
+   "para": [
+    "economia",
+    "finanzas",
+    "comercio-exterior",
+    "turismo",
+    "administracion",
+    "contabilidad"
+   ],
+   "imagen": "dolar"
+  },
+  {
+   "id": "grecia-redes-menores",
+   "cat": "mundo",
+   "fecha": "2026-12-30",
+   "titulo": "Grecia prohíbe las redes sociales a menores de 15 años desde el 1 de enero",
+   "resumen": "Será el primer país de la Unión Europea con una prohibición nacional. Las plataformas que no cumplan pueden recibir multas de hasta 6% de sus ingresos mundiales.",
+   "dato": "15 años",
+   "datoTexto": "es la edad mínima para tener una cuenta en Grecia",
+   "fuente": "AP, en PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/world/social-media-ban-for-children-under-15-goes-into-effect-in-greece-on-new-years-day",
+   "fuentes": [
+    [
+     "Al Jazeera, sobre Snapchat",
+     "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits"
+    ]
+   ],
+   "cuerpo": [
+    "Los menores de 15 años ya no podrán tener cuentas de redes sociales en Grecia a partir de este viernes. El parlamento aprobó la ley en octubre.",
+    "## Cómo funcionará",
+    "Plataformas como Facebook, Instagram y TikTok deberán comprobar que el usuario tiene 15 años o los cumple durante el año. El gobierno ofrece una aplicación que confirma la edad sin enviar datos personales a la empresa.",
+    "## Las dudas",
+    "El psiquiatra infantil Athanasios Kanellopoulos advirtió que los menores pueden buscar cómo saltarse la regla y ocultar a los adultos que usan redes.",
+    "## Un movimiento que crece",
+    "Australia fue la primera, con un límite de 16 años desde diciembre de 2025. El Reino Unido quiere aplicar el mismo tope a partir de mayo. Italia aprobó restricciones para menores de 13 años, y la ley francesa está detenida por un litigio.",
+    "En Estados Unidos, Snap, dueña de Snapchat, aceptó esta semana pagar 350 millones de dólares a 33 estados, monto que puede llegar a 500 millones. También limitará el tiempo de uso y las notificaciones a usuarios de 13 a 17 años. No admitió haber actuado mal."
+   ],
+   "para": [
+    "psicologia",
+    "docencia",
+    "derecho",
+    "mercadotecnia",
+    "sistemas",
+    "trabajo-social",
+    "internacional"
+   ]
+  },
+  {
+   "id": "taiwan-chips-trump",
+   "cat": "asia",
+   "fecha": "2026-12-29",
+   "titulo": "Taiwán responde a Trump, que sugirió que la isla es parte de China",
+   "resumen": "El gobierno taiwanés llamó erróneos esos comentarios. En el fondo está la fabricación de los chips que mueven la inteligencia artificial.",
+   "dato": "78%",
+   "datoTexto": "crecieron las ventas de Taiwán a Estados Unidos en 2025",
+   "fuente": "AP, en PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/world/taiwan-pushes-back-against-trumps-suggestions-the-island-is-part-of-china",
+   "cuerpo": [
+    "El Ministerio de Exteriores de Taiwán rechazó el martes las declaraciones recientes de Donald Trump que presentan a la isla como parte de China. Su portavoz, Hsiao Kuang-wei, dijo que no ayudan a la cooperación entre ambos en la industria de los chips.",
+    "## Qué dijo Trump",
+    "Al menos dos veces en los últimos días sugirió que Taiwán pertenece a China. Una de ellas fue el domingo, en un mensaje sobre una ley de control de exportaciones, al hablar de dónde se fabrican los chips.",
+    "## Por qué importa",
+    "Taiwán se gobierna por su cuenta, pero Pekín lo considera territorio suyo. Estados Unidos reconoce que esa es la postura china, sin respaldarla de forma expresa. Por eso cada palabra de un presidente estadounidense se revisa con cuidado.",
+    "## La respuesta de la isla",
+    "El presidente Lai Ching-te recibió el martes a la congresista estadounidense Young Kim e insistió en que Taiwán es Taiwán. Un día antes, su canciller había recordado que los planes de Estados Unidos en inteligencia artificial necesitan a la isla.",
+    "## El peso de los chips",
+    "Las exportaciones taiwanesas subieron casi 35% en 2025, y las dirigidas a Estados Unidos, 78%. Las impulsó la demanda de inteligencia artificial, con empresas como TSMC y Foxconn al frente.",
+    "## El antecedente",
+    "Este mes, tras una cena de Trump con Xi Jinping en Florida, China aseguró que el estadounidense no apoyaba las posturas del líder taiwanés. El Departamento de Estado calificó esa versión de inexacta y dijo que su política no ha cambiado."
+   ],
+   "para": [
+    "internacional",
+    "electronica",
+    "comercio-exterior",
+    "periodismo"
+   ]
+  },
+  {
+   "id": "leverkusen-derrumbe",
+   "cat": "mundo",
+   "fecha": "2026-12-30",
+   "titulo": "Sube a ocho la cifra de muertos por el derrumbe de un edificio en Alemania",
+   "resumen": "El inmueble de Leverkusen cayó la madrugada del lunes. La policía investiga una posible explosión provocada, pero la causa no está confirmada.",
+   "dato": "8",
+   "datoTexto": "personas murieron en el derrumbe",
+   "fuente": "Euronews",
+   "url": "https://es.euronews.com/2026/12/30/el-derrumbe-de-leverkusen-deja-ya-8-victimas-mortales",
+   "fuentes": [
+    [
+     "ZDF, televisión pública alemana",
+     "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html"
+    ],
+    [
+     "Euronews, 31 de diciembre",
+     "https://es.euronews.com/video/2026/12/31/derrumbe-de-edificio-en-leverkusen-deja-8-muertos-mientras-retiran-los-escombros"
+    ]
+   ],
+   "cuerpo": [
+    "Los equipos de rescate localizaron este miércoles a la octava víctima mortal del derrumbe de un edificio de viviendas en Leverkusen, en el oeste de Alemania.",
+    "## Qué pasó",
+    "El inmueble, de cuatro pisos y ocho departamentos, se vino abajo el lunes hacia las 3:30 de la madrugada, hora local. Los vecinos escucharon un fuerte estruendo. Una persona salió por su cuenta y otras tres fueron rescatadas con vida y llevadas al hospital.",
+    "## El rescate",
+    "Unas 250 personas trabajaron en el lugar con excavadoras, perros, drones, micrófonos y cámaras. Encontraron material con asbesto, por lo que usaron mascarillas y pidieron a los vecinos cerrar puertas y ventanas.",
+    "No se cree que haya más desaparecidos. El miércoles empezó el retiro de los escombros.",
+    "## La investigación",
+    "La policía y la fiscalía investigan a un residente de 56 años por la sospecha de que provocó una explosión. Está hospitalizado, grave, y no ha podido declarar. Las autoridades recuerdan que rige la presunción de inocencia y que siguen abiertas todas las líneas."
+   ],
+   "para": [
+    "construccion",
+    "seguridad",
+    "periodismo"
+   ]
+  },
+  {
+   "id": "corea-norte-cripto",
+   "cat": "ciberseguridad",
+   "fecha": "2026-12-30",
+   "titulo": "Seúl calcula que Corea del Norte robó 7 mil millones de dólares en criptomonedas en 2026",
+   "resumen": "Sería su mayor botín hasta ahora. Casi todo salió de un solo golpe, el de Binance en octubre. Pyongyang lo niega.",
+   "dato": "7 mil millones",
+   "datoTexto": "de dólares en criptomonedas, según la inteligencia surcoreana",
+   "fuente": "Al Jazeera, con información de AFP y Reuters",
+   "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says",
+   "fuentes": [
+    [
+     "Yonhap, en Korea JoongAng Daily",
+     "https://www.koreajoongangdaily.com/korea/north-korea-drove-83-of-crypto-theft-in-2026-report-says/13025063"
+    ]
+   ],
+   "cuerpo": [
+    "El Servicio Nacional de Inteligencia de Corea del Sur atribuye a Corea del Norte el robo de unos 7 mil millones de dólares en criptomonedas durante 2026, una cifra récord. Lo informó en su balance anual de amenazas digitales.",
+    "## El golpe a Binance",
+    "La mayor parte corresponde al ataque contra la plataforma Binance, que en octubre reportó la pérdida de unos 6,300 millones. El FBI responsabilizó a hackers ligados a Pyongyang. La empresa prometió cubrir todas las pérdidas.",
+    "Una primera investigación apunta a que el intruso entró por la computadora portátil de un ingeniero.",
+    "## Otra medición",
+    "La firma de análisis TRM Labs llegó a una cifra parecida: 7,410 millones hasta el 7 de diciembre, 83% de todo lo robado en el mundo mediante hackeos de criptomonedas. También calcula que en noviembre ya se habían recuperado casi 3 mil millones de lo sustraído a Binance.",
+    "## La respuesta de Pyongyang",
+    "Corea del Norte rechaza las acusaciones. Kim Yo-jong, hermana del líder Kim Jong-un, las llamó absurdas.",
+    "## Cómo atacan ahora",
+    "Según la agencia surcoreana, los atacantes dependen menos del correo electrónico y más de fallas en programas, equipos de seguridad y proveedores con poca protección. Para 2027 espera que la inteligencia artificial haga más grandes y encadenados los daños."
+   ],
+   "para": [
+    "ciberseguridad",
+    "sistemas",
+    "finanzas",
+    "seguridad",
+    "internacional"
+   ]
+  },
   {
    "id": "cuba-opciones",
    "cat": "america",
@@ -56,9 +1141,7 @@
     "seguridad",
     "turismo"
    ],
-   "hora": "6:00 a. m.",
-   "enDesarrollo": true,
-   "imagen": "habana-calle"
+   "hora": "6:00 a. m."
   },
   {
    "id": "cuba-onu",
@@ -104,46 +1187,6 @@
    ]
   },
   {
-   "id": "ucrania-tregua",
-   "cat": "mundo",
-   "fecha": "2026-12-30",
-   "titulo": "Rusia lanza un ataque masivo contra Ucrania horas antes de la tregua de Año Nuevo",
-   "resumen": "Murió una persona cerca de Kiev y unas 420 mil familias se quedaron sin luz. La pausa de 48 horas empieza hoy a las 3:01 p. m., hora de Ciudad de México.",
-   "dato": "420 mil",
-   "datoTexto": "familias se quedaron sin electricidad",
-   "fuente": "ABC News",
-   "url": "https://abcnews.com/International/russia-bombards-kyiv-missiles-hours-2nd-holiday-ceasefire/story?id=139255932",
-   "fuentes": [
-    [
-     "The Kyiv Independent",
-     "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
-    ],
-    [
-     "Infobae, con información de AFP",
-     "https://www.infobae.com/america/mundo/2026/12/30/rusia-lanzo-nuevos-ataques-con-misiles-contra-kiev-horas-antes-de-tregua-de-ano-nuevo/"
-    ]
-   ],
-   "cuerpo": [
-    "El ataque que Ucrania esperaba llegó la madrugada de este miércoles. Rusia lanzó 55 misiles y 350 drones, según la fuerza aérea ucraniana, que dice haber detenido la mayoría.",
-    "## Los daños",
-    "Una persona murió en la región de Kiev y al menos cinco resultaron heridas entre la capital y sus alrededores. El presidente Volodímir Zelenski dijo que los blancos principales fueron la energía, la calefacción y el agua.",
-    "En Krivói Rog, el apagón dejó a 223 mineros bajo tierra. Todos fueron rescatados.",
-    "## La versión rusa",
-    "El Ministerio de Defensa ruso afirma que atacó objetivos militares, industriales y energéticos en Kiev y Leópolis. También informó que derribó al menos 69 drones ucranianos.",
-    "## La tregua",
-    "La pausa dura 48 horas, fue mediada por Estados Unidos y empieza a las 11:01 de la noche en Kiev. Es la segunda de tres; la última está prevista para la Navidad ortodoxa, a principios de enero.",
-    "En la primera, en Navidad, bajó la intensidad de los combates, aunque los misiles volvieron a Kiev cerca de una hora después de que terminó.",
-    "## Canje de prisioneros",
-    "Entre hoy y mañana está previsto un intercambio de 1,400 prisioneros en Bielorrusia, 700 de cada lado. Trump lo describió como el mayor desde que empezó la guerra, en 2022."
-   ],
-   "para": [
-    "internacional",
-    "seguridad",
-    "periodismo"
-   ],
-   "enDesarrollo": true
-  },
-  {
    "id": "ormuz-petroleros",
    "cat": "medio-oriente",
    "fecha": "2026-12-29",
@@ -165,6 +1208,10 @@
     [
      "La Razón, sobre el petróleo",
      "https://www.razon.com.mx/negocios/2026/12/30/petroleo-cae-por-baja-actividad-pese-a-ormuz/"
+    ],
+    [
+     "Reuters, en gCaptain",
+     "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/"
     ]
    ],
    "cuerpo": [
@@ -175,6 +1222,7 @@
     "La naviera catarí Nakilat confirmó un caso distinto. Su buque de gas natural licuado Bu Samra fue alcanzado el lunes por objetos no identificados. Tuvo daños, pero la tripulación está a salvo. La empresa revisa si hubo contaminación.",
     "## La versión de Estados Unidos",
     "El Comando Central informó que el lunes destruyó una embarcación iraní sin tripulantes que, según sospecha, iba a colocar minas en la zona.",
+    "Washington ya había rechazado un anuncio parecido. El 13 de diciembre, cuando Irán habló de cinco petroleros dañados, el Comando Central respondió que ningún barco ha chocado con minas en las rutas reconocidas internacionalmente.",
     "## Negociación detenida",
     "Teherán condiciona el diálogo con Washington a que se levanten las sanciones y termine el bloqueo naval. La propuesta estadounidense no incluye ninguno de los dos puntos.",
     "## El petróleo no subió",
@@ -187,8 +1235,7 @@
     "transporte",
     "periodismo",
     "comercio-exterior"
-   ],
-   "enDesarrollo": true
+   ]
   },
   {
    "id": "rentas-cdmx",
@@ -806,58 +1853,6 @@
    ]
   },
   {
-   "id": "google-gemini-robo",
-   "cat": "ciberseguridad",
-   "fecha": "2026-12-29",
-   "titulo": "Google confirma que robaron código de dos modelos de Gemini 4",
-   "resumen": "La intrusión ocurrió el 24 y 25 de diciembre con la credencial de un empleado. La empresa dice que no hay señales de acceso a datos de usuarios.",
-   "dato": "2",
-   "datoTexto": "modelos afectados: Gemini 4 Hydrogen y Gemini 4 Carbon",
-   "fuente": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-   "fuentes": [
-    [
-     "Al Jazeera",
-     "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models"
-    ]
-   ],
-   "cuerpo": [
-    "Google reconoció el martes que alguien entró a un entorno de pruebas en la nube y copió código de dos de sus modelos de inteligencia artificial. Los dos, Gemini 4 Hydrogen y Gemini 4 Carbon, salieron al público el mes pasado.",
-    "## Cómo entraron",
-    "El atacante aprovechó una vulnerabilidad relacionada con la credencial de un empleado. Google no explicó cuál fue la falla ni señaló a un responsable. Ya cerró el acceso y trabaja con las autoridades.",
-    "## Qué no se vio afectado, según la empresa",
-    "Google no encontró indicios de que se alteraran los modelos ni de que participara alguien de la compañía. Tampoco de acceso a datos de clientes, usuarios o entrenamiento, ni a los modelos que aún no se publican.",
-    "## La gran duda: los pesos",
-    "El comunicado habla solo de código. Helen Toner, exintegrante del consejo de OpenAI, pidió aclarar si también se llevaron los pesos. Son los valores numéricos que un modelo aprende al entrenarse, y con ellos se podría usar sin las protecciones del fabricante.",
-    "Bill Howe, de la Universidad de Washington, opinó que el código por sí solo quizá no sea tan especial y que perder los pesos sería más preocupante.",
-    "## Un patrón",
-    "La empresa sostiene que el caso forma parte de una serie de intentos de copiar modelos de varias compañías de IA, y ofreció compartir información sobre amenazas."
-   ],
-   "para": [
-    "sistemas",
-    "ciberseguridad",
-    "datos",
-    "periodismo",
-    "mecatronica"
-   ],
-   "enDesarrollo": true,
-   "imagen": "servidores",
-   "ficha": [
-    [
-     "Cuándo ocurrió",
-     "24 y 25 de diciembre de 2026"
-    ],
-    [
-     "Vía de entrada",
-     "Vulnerabilidad ligada a la credencial de un empleado"
-    ],
-    [
-     "Por aclarar",
-     "Si se robaron los pesos de los modelos y quién fue"
-    ]
-   ]
-  },
-  {
    "id": "agentes-ia-errores",
    "cat": "ia",
    "fecha": "2026-12-29",
@@ -1099,7 +2094,6 @@
     "## Aviso por protestas",
     "El Departamento de Estado advirtió de posibles manifestaciones cerca de su embajada en Ciudad de México y de los consulados en Guadalajara y Monterrey."
    ],
-   "imagen": "casablanca",
    "para": [
     "periodismo",
     "internacional",
@@ -2025,7 +3019,6 @@
      "Gobiernos estatales, personal de salud y personas sin seguridad social"
     ]
    ],
-   "imagen": "hospital-b",
    "para": [
     "derecho",
     "psicologia",
@@ -2133,72 +3126,6 @@
    "para": [
     "derecho",
     "gobierno"
-   ]
-  },
-  {
-   "id": "ley-ambiental",
-   "cat": "congreso",
-   "fecha": "2026-12-11",
-   "titulo": "El Congreso aprueba una nueva ley ambiental para sustituir la de 1988",
-   "resumen": "La Ley General de Protección Ecológica y Justicia Ambiental transforma la Profepa, sujeta los permisos ya otorgados al interés colectivo y prohíbe dividir proyectos para evitar la evaluación.",
-   "dato": "83 a 1",
-   "datoTexto": "fue la votación en lo general en el Senado",
-   "fuente": "Canal del Congreso",
-   "url": "https://www.canaldelcongreso.gob.mx/noticias/10401",
-   "cuerpo": [
-    "El Senado aprobó el 11 de diciembre la Ley General de Protección Ecológica y Justicia Ambiental y la envió al Ejecutivo. Sustituirá a la Ley General del Equilibrio Ecológico, vigente desde el 28 de enero de 1988.",
-    "La Cámara de Diputados la había aprobado en lo general con 420 votos a favor y ninguno en contra. En lo particular hubo 382 a favor, 57 en contra y una abstención.",
-    "## Qué cambia para las obras",
-    "Quien construya sin autorización no evitará la inspección ni la sanción por pedir el permiso después. Tendrá que presentar un estudio de daños y garantizar la reparación. Esa salida no existe en áreas naturales protegidas, humedales Ramsar ni ecosistemas frágiles.",
-    "Queda prohibido dividir un proyecto en partes para librar la evaluación de impacto. Se crea además una Evaluación Ambiental Estratégica, que complementa la de cada obra.",
-    "Todo permiso ambiental, incluso los ya otorgados, deberá sujetarse al interés colectivo.",
-    "## Nuevas autoridades y herramientas",
-    "La Profepa se convierte en Procuraduría Federal de Justicia Ambiental. Habrá un Registro de Infractores Ambientales, y las multas considerarán el daño y la capacidad económica del responsable.",
-    "La ley amplía las zonas que pueden protegerse: incluye geoparques, zonas volcánicas, humedales y sitios sagrados. También prevé eliminar poco a poco los plaguicidas altamente peligrosos.",
-    "## Qué sigue",
-    "Falta que se publique en el Diario Oficial para conocer su fecha de entrada en vigor. Al 29 de diciembre no encontramos esa publicación."
-   ],
-   "etapa": 2,
-   "leyes": [
-    "223"
-   ],
-   "ficha": [
-    [
-     "Ley",
-     "General de Protección Ecológica y Justicia Ambiental (nueva)"
-    ],
-    [
-     "Aprobación",
-     "Diputados y Senado, diciembre de 2026"
-    ],
-    [
-     "Publicación",
-     "No localizada al 29 de diciembre"
-    ],
-    [
-     "A quién afecta",
-     "Constructoras, industria, comunidades y personas defensoras del ambiente"
-    ]
-   ],
-   "fuentes": [
-    [
-     "La Razón",
-     "https://www.razon.com.mx/mexico/2026/12/09/diputados-aprueban-nueva-ley-ambiental-y-sustituyen-legislacion-vigente-desde-1988/"
-    ],
-    [
-     "Ruptura 360",
-     "https://ruptura360.mx/el-pais/ley-general-de-proteccion-ecologica/"
-    ]
-   ],
-   "para": [
-    "derecho",
-    "arquitectura",
-    "construccion",
-    "quimica",
-    "energia",
-    "biologia",
-    "gobierno",
-    "campo"
    ]
   },
   {
@@ -3004,32 +3931,6 @@
    ]
   },
   {
-   "id": "dolar-nochebuena",
-   "cat": "finanzas",
-   "fecha": "2026-12-24",
-   "titulo": "El dólar se acerca a los 20 pesos en una jornada con poco movimiento",
-   "resumen": "El peso perdió terreno el 24 de diciembre, cuando operaban menos participantes por las fiestas. En ventanilla, el dólar se vendía entre 20.16 y 20.37 pesos en BBVA, Banorte y Banamex.",
-   "dato": "19.95",
-   "datoTexto": "pesos por dólar la mañana del 24 de diciembre",
-   "fuente": "EL CEO",
-   "url": "https://elceo.com/mercados/precio-del-dolar-hoy-24-de-diciembre-de-2026/",
-   "cuerpo": [
-    "El peso retrocedió 0.36% en las primeras horas del 24 de diciembre y el dólar cotizó en 19.9477 pesos. Con eso borró lo que había ganado un día antes. Durante la noche, el tipo de cambio llegó a tocar los 20 pesos.",
-    "## Por qué se movió",
-    "La firma financiera Monex lo atribuye a la baja actividad por el cierre de bancos en Nochebuena y Navidad. Cuando hay pocas operaciones, el precio cambia con más facilidad. Ese día tampoco había datos económicos relevantes en México ni en Estados Unidos.",
-    "## Cuánto costaba en ventanilla",
-    "Esa mañana el dólar se vendía en 20.37 pesos en Banamex, 20.20 en Banorte y 20.16 en BBVA.",
-    "A pesar de la caída del día, el peso se encaminaba a ganar cerca de 1% en la semana, después de cinco semanas seguidas de pérdidas. Banamex y Monex, entre otras instituciones, prevén que el dólar termine el año en 20 pesos."
-   ],
-   "imagen": "dolar",
-   "para": [
-    "economia",
-    "finanzas",
-    "comercio-exterior",
-    "turismo"
-   ]
-  },
-  {
    "id": "iva-maquiladoras",
    "cat": "corte",
    "fecha": "2026-12-07",
@@ -3481,32 +4382,32 @@
   }
  ],
  "cifras": [
-  "ucrania-tregua",
-  "subsidio-empleo-2027",
-  "gta6-navidad",
-  "peso-29-diciembre",
-  "femenil-record"
+  "servicio-universal-salud",
+  "dolar-20-pesos",
+  "ieps-gasolina-2027",
+  "alzheimer-prueba-sangre",
+  "propositos-ano-nuevo"
  ],
  "minuto": [
   [
-   "ucrania-tregua",
-   "Rusia atacó Ucrania horas antes de iniciar la tregua de Año Nuevo."
+   "servicio-universal-salud",
+   "Desde mañana, urgencias públicas sin importar la afiliación en 24 estados."
   ],
   [
-   "miscelanea-2027",
-   "Ya salieron las reglas del SAT para 2027; la multa del buzón espera a 2028."
+   "ley-ambiental",
+   "Ya está en vigor la nueva ley ambiental, que reemplaza a la de 1988."
   ],
   [
-   "femenil-record",
-   "La Liga MX Femenil tuvo su torneo con más público: 623,155 personas."
+   "ps-plus-enero-2027",
+   "PlayStation Plus dará cuatro juegos en enero, desde el día 5."
   ],
   [
-   "peso-29-diciembre",
-   "El peso bajó por tercer día y el dólar cerró en 19.91."
+   "dolar-20-pesos",
+   "El dólar pasó de 20 pesos en el tipo de cambio oficial del miércoles."
   ],
   [
-   "google-gemini-robo",
-   "Google confirmó el robo de código de dos modelos de Gemini 4."
+   "alzheimer-prueba-sangre",
+   "Un análisis de sangre corrige muchos diagnósticos fallidos de alzhéimer."
   ]
  ]
 }
