@@ -1,53 +1,53 @@
 {
- "actualizado": "2026-12-31",
+ "actualizado": "2027-01-01",
  "portada": "iran-nuevos-ataques",
  "noticias": [
   {
    "id": "iran-nuevos-ataques",
    "cat": "medio-oriente",
-   "fecha": "2026-12-31",
-   "titulo": "Trump evalúa volver a atacar Irán mientras arden barcos cerca de Ormuz",
-   "resumen": "El presidente reunió a su equipo de seguridad y aún no decide. Irán dice que 13 barcos chocaron con minas en dos noches, y el petróleo subió más de 4%.",
-   "dato": "13",
-   "datoTexto": "barcos chocaron con minas en dos noches, según el ejército iraní",
-   "fuente": "Euronews",
-   "url": "https://www.euronews.com/2026/12/31/trump-reportedly-considering-fresh-wave-of-military-strikes-on-iran-us-media-say",
+   "fecha": "2027-01-01",
+   "titulo": "Trump dice que no hay «nada inminente» contra Irán, que se declara listo para la guerra",
+   "resumen": "El petróleo Brent saltó 7.1% ante la posibilidad de nuevos ataques. Teherán prepara una reunión con cinco países de la región para el domingo.",
+   "dato": "90.33 dólares",
+   "datoTexto": "cerró el barril de Brent, 7.1% más en un día",
+   "fuente": "Reuters, en GMA News",
+   "url": "https://www.gmanetwork.com/news/topstories/world/1014282/trump-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks/story/",
    "fuentes": [
     [
-     "Axios",
-     "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
-    ],
-    [
-     "AFP, en Arab News",
-     "https://www.arabnews.com/middle-east/iran-says-13-ships-hit-mines-near-hormuz-over-past-two-nights-3018371"
+     "Reuters, en Arab News",
+     "https://www.arabnews.com/middle-east/donald-trump-says-iran-strikes-not-imminent-as-tehran-seeks-regional-talks-3018466"
     ],
     [
      "Al Jazeera",
-     "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines"
+     "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
     ],
     [
-     "Euronews, sobre el petróleo",
-     "https://es.euronews.com/2026/12/31/el-petroleo-sube-mas-de-un-4-tras-informe-de-que-trump-sopesa-nuevos-ataques-a-iran"
+     "The National, sobre el petróleo",
+     "https://www.thenationalnews.com/business/energy/2027/01/01/brent-posts-biggest-annual-gain-in-five-years-as-iran-looms-over-2027/"
     ],
     [
-     "The Week",
-     "https://theweek.in/news/middle-east/2026/12/31/trump-considers-fresh-military-strikes-against-iran.html"
+     "Seoul Economic Daily",
+     "https://en.sedaily.com/world/2027/01/01/trump-says-nothing-imminent-on-further-iran-strikes"
+    ],
+    [
+     "Axios",
+     "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
     ]
    ],
    "cuerpo": [
-    "Donald Trump analiza si reanuda las grandes operaciones militares contra Irán, que llevan meses en pausa. El miércoles reunió a su equipo de seguridad nacional en Mar-a-Lago, su residencia de Florida, dos días después del ataque a La Habana.",
-    "## No hay decisión",
-    "Un funcionario estadounidense dijo a Axios, sin dar su nombre, que el presidente todavía no ha decidido. El propósito de un nuevo ataque sería presionar a Teherán para que vuelva a negociar.",
-    "The New York Times, citado por Euronews, informó que en Washington hay frustración por los ataques a barcos en Ormuz y por la falta de respuesta iraní. El ejército israelí está en alerta máxima.",
-    "## Qué pasa en el mar",
-    "El ejército iraní asegura que 13 barcos chocaron con minas en dos noches, en una zona que considera prohibida al este del estrecho de Ormuz. Siete de ellos se habrían incendiado entre las 11 de la noche del miércoles y las 2 de la madrugada del jueves, hora local.",
-    "Esa versión no tiene confirmación independiente. Expertos citados por AFP creen que en realidad Irán ataca los barcos con drones y misiles.",
-    "El lunes, un ataque con dron contra un buque en Ormuz mató a un marinero indio, según autoridades de Nueva Delhi.",
-    "## Por qué importa",
-    "Por Ormuz pasa normalmente cerca de una quinta parte del petróleo que consume el mundo. Irán restringe el paso desde que empezó la guerra, el 28 de febrero.",
-    "La mañana de este jueves, el barril de Brent subía 4.3%, a 87.96 dólares. En el año acumula un alza cercana a 45%.",
-    "## Lo que frena un ataque",
-    "Según The Week, parte de los asesores de Trump duda que más bombardeos cambien la conducta de Irán y teme que encarezcan la energía. Los demócratas toman el control de la Cámara de Representantes el 3 de enero y prometen votar pronto para limitar sus facultades de guerra."
+    "El año empieza con la guerra entre Estados Unidos e Irán estancada y con riesgo de crecer. Donald Trump dijo el jueves en Florida que no hay «nada inminente», pero acusó a Teherán de portarse mal y aclaró que todavía no decide si ordena nuevos ataques.",
+    "## La respuesta de Irán",
+    "El canciller Abbas Araqchi pidió a Washington no amenazar y aseguró que su país está más preparado que nunca para la guerra. Cree que los reportes sobre nuevos bombardeos buscan dañar la diplomacia.",
+    "## Una puerta al diálogo",
+    "Irán quiere recibir en Teherán a los cancilleres de Catar, Turquía, Arabia Saudita, Egipto y Pakistán. Según Axios, la reunión sería el domingo 3 de enero. El emir de Catar habló el jueves por teléfono con Trump sobre cómo bajar la tensión.",
+    "## Qué pasa en Ormuz",
+    "El ejército iraní afirma que nueve petroleros se incendiaron tras chocar con minas en el estrecho. Reuters no pudo comprobarlo, y el mando militar estadounidense ha desmentido antes versiones parecidas.",
+    "## El petróleo",
+    "El Brent cerró 2026 en 90.33 dólares por barril. Subió 7.1% en un solo día y cerca de 48% en el año, su mayor alza anual desde 2021. Aun así, varios bancos esperan que baje en 2027, porque habría más petróleo del que se consume.",
+    "## Cómo se llegó aquí",
+    "La guerra empezó en febrero con ataques de Estados Unidos e Israel. Una tregua en junio duró unas semanas. Los puertos iraníes siguen bloqueados, y los hutíes de Yemen, aliados de Irán, atacan ciudades saudíes.",
+    "## Por qué importa en México",
+    "El precio internacional del crudo influye en el costo de la gasolina y en los ingresos petroleros del país. Hasta esta mañana no encontramos una postura nueva del gobierno mexicano sobre Irán."
    ],
    "para": [
     "internacional",
@@ -62,61 +62,10 @@
    "imagen": "casablanca"
   },
   {
-   "id": "cuba-no-se-rendira",
-   "cat": "america",
-   "fecha": "2026-12-31",
-   "titulo": "Díaz-Canel dice que Cuba no se rendirá; Trump habla de buenas conversaciones",
-   "resumen": "El presidente cubano niega que los drones destruidos fueran una amenaza. Grupos de derechos humanos denuncian detenciones después del ataque.",
-   "dato": "40",
-   "datoTexto": "personas afectadas por actos de represión del 28 al 30 de diciembre, según Cubalex",
-   "fuente": "La Razón",
-   "url": "https://www.razon.com.mx/mundo/2026/12/31/diaz-canel-cuestiona-pruebas-de-eu-para-atacar-drones-no-eran-amenaza/",
-   "fuentes": [
-    [
-     "Euronews",
-     "https://es.euronews.com/2026/12/30/diaz-canel-habla-resistir-trump-celebra-dialogo-izquierda-dividida-madrid"
-    ],
-    [
-     "Al Jazeera",
-     "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention"
-    ],
-    [
-     "AFP, en La Jornada",
-     "https://www.jornada.com.mx/noticia/2026/12/30/mundo/putin-y-trump-abordan-durante-llamada-el-ataque-de-eu-contra-cuba-informa-el-kremlin"
-    ],
-    [
-     "La Jornada, sobre México",
-     "https://www.jornada.com.mx/noticia/2026/12/30/politica/sheinbaum-cuba-no-era-un-riesgo-para-eu-muy-pocos-paises-apoyaron-el-ataque-en-la-onu"
-    ]
-   ],
-   "cuerpo": [
-    "Miguel Díaz-Canel rechazó los argumentos con los que Estados Unidos justificó el bombardeo del lunes en La Habana. Sostuvo que muchos de los drones son comerciales y que, por su peso y autonomía, no podían amenazar a ese país. También descartó rendirse.",
-    "## Dos versiones del diálogo",
-    "Trump calificó de extremadamente buenas las conversaciones con La Habana. The New York Times, citado por Euronews, describe algo más modesto: una llamada breve entre Marco Rubio y un nieto de Raúl Castro, sin avances importantes ni contactos posteriores.",
-    "## Detenciones",
-    "La organización Cubalex registró 73 incidentes de represión en 10 provincias entre el 28 y el 30 de diciembre. El opositor Manuel Cuesta Morúa, de 63 años, está incomunicado desde el día del ataque, según el grupo que dirige.",
-    "De acuerdo con esa agrupación, el comité de la ONU sobre desapariciones forzadas aprobó una acción urgente para saber dónde está. Cuba tendría hasta el 13 de enero para responder.",
-    "## Habla Putin",
-    "Vladímir Putin y Trump conversaron por teléfono sobre Cuba y Ucrania, según el Kremlin.",
-    "## Qué dice México",
-    "Claudia Sheinbaum afirmó que, con la información disponible, Cuba no representaba un riesgo para Estados Unidos. México seguirá enviando alimentos e insumos médicos. También dijo que el país no necesita sumarse al Escudo de las Américas, la alianza que impulsa Trump.",
-    "## Vuelos",
-    "Copa retomó el miércoles sus vuelos a Cuba. Air Europa mantiene suspendida la ruta Madrid-La Habana hasta el 4 de enero."
-   ],
-   "para": [
-    "periodismo",
-    "internacional",
-    "seguridad",
-    "turismo"
-   ],
-   "enDesarrollo": true,
-   "imagen": "habana-calle"
-  },
-  {
    "id": "servicio-universal-salud",
    "cat": "mexico",
-   "fecha": "2026-12-31",
-   "titulo": "Desde mañana, cualquier persona podrá ir a urgencias del IMSS, ISSSTE o IMSS-Bienestar en 24 estados",
+   "fecha": "2027-01-01",
+   "titulo": "Desde hoy, cualquier persona puede ir a urgencias del IMSS, ISSSTE o IMSS-Bienestar en 24 estados",
    "resumen": "Arranca la primera etapa del Servicio Universal de Salud. La atención de urgencias será gratuita y sin importar la afiliación.",
    "dato": "24",
    "datoTexto": "entidades participan en la primera etapa",
@@ -129,7 +78,7 @@
     ]
    ],
    "cuerpo": [
-    "El 1 de enero empieza la primera etapa del Servicio Universal de Salud, que busca unir poco a poco a las instituciones públicas. Tendrá 4 mil millones de pesos e incluye unos mil hospitales, según lo anunciado en la conferencia presidencial.",
+    "Este 1 de enero empieza la primera etapa del Servicio Universal de Salud, que busca unir poco a poco a las instituciones públicas. Tendrá 4 mil millones de pesos e incluye unos mil hospitales, según lo anunciado en la conferencia presidencial.",
     "## Urgencias",
     "Quien llegue con una emergencia a un hospital participante deberá ser valorado, aunque no esté afiliado. Si necesita hospitalización, podrá quedarse ahí hasta que el médico lo dé de alta.",
     "Se incluyen infartos, eventos cerebrovasculares, hemorragias, traumatismos graves y emergencias obstétricas. El paciente no paga ni firma pagarés: las instituciones se compensan entre ellas. Si hay problemas para ser recibido, el gobierno pide llamar al 079.",
@@ -156,16 +105,170 @@
    "imagen": "hospital-b"
   },
   {
+   "id": "cuba-no-se-rendira",
+   "cat": "america",
+   "fecha": "2027-01-01",
+   "titulo": "Raúl Castro rompe el silencio y pide unidad; la CIA dudaba del alcance de los drones cubanos",
+   "resumen": "Es su primer mensaje tras el bombardeo en La Habana. Dos funcionarios confirmaron a CBS que esos drones no podían llegar a Estados Unidos.",
+   "dato": "73",
+   "datoTexto": "actos de represión registrados en 10 provincias desde el ataque",
+   "fuente": "CBS News",
+   "url": "https://www.cbsnews.com/news/cia-cuba-made-drones-us/",
+   "fuentes": [
+    [
+     "Sputnik, en La Jornada",
+     "https://www.jornada.com.mx/noticia/2027/01/01/mundo/raul-castro-rompe-el-silencio-luego-de-los-ataques-de-eu-a-cuba-unidos-saldremos-adelante"
+    ],
+    [
+     "Euronews",
+     "https://es.euronews.com/2026/12/31/diaz-canel-despide-un-ano-doloroso-para-cuba-ni-las-amenazas-ni-los-peligros-han-terminado"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says"
+    ],
+    [
+     "La Razón",
+     "https://www.razon.com.mx/mundo/2026/12/31/diaz-canel-cuestiona-pruebas-de-eu-para-atacar-drones-no-eran-amenaza/"
+    ]
+   ],
+   "cuerpo": [
+    "Raúl Castro, de 95 años, habló por primera vez desde que Estados Unidos bombardeó instalaciones militares en La Habana, el lunes 28. En una carta de Año Nuevo difundida por la Presidencia pidió unidad y dijo que el país vencerá los obstáculos. Cuba cumple hoy 68 años del triunfo de la Revolución.",
+    "## Lo que sabía la CIA",
+    "La agencia había concluido que los drones fabricados en Cuba no podían llegar a Estados Unidos, según confirmaron dos funcionarios a CBS News. CNN lo publicó primero. Trump los había descrito como una amenaza mortal. Un vocero de la CIA respondió que la agencia entregó al Congreso numerosos informes sobre el programa cubano.",
+    "## Díaz-Canel",
+    "El presidente cubano advirtió que los peligros no han terminado y describió 2026 como un año doloroso. Su gobierno reconoce que hay comunicación con Washington, pero niega una negociación formal. Trump sostiene que Marco Rubio tiene contacto diario con representantes cubanos.",
+    "## Un opositor sale de la cárcel",
+    "Manuel Cuesta Morúa fue liberado el miércoles, tras unas 57 horas incomunicado. Quedó en arresto domiciliario, acusado de incitar a cometer un delito, y debe pagar una multa de unos 350 dólares, según su organización y Cubalex.",
+    "## Qué dice México",
+    "Claudia Sheinbaum afirmó esta semana que, con la información disponible, Cuba no representaba un riesgo para Estados Unidos. México seguirá enviando alimentos e insumos médicos."
+   ],
+   "para": [
+    "periodismo",
+    "internacional",
+    "seguridad",
+    "turismo"
+   ],
+   "enDesarrollo": true,
+   "imagen": "habana-calle"
+  },
+  {
+   "id": "cachemira-avalancha",
+   "cat": "asia",
+   "fecha": "2027-01-01",
+   "titulo": "Una avalancha sepulta una aldea en Cachemira y mata al menos a 65 personas",
+   "resumen": "Ocurrió en el valle de Gurez, en la parte controlada por India. El mal tiempo complica la búsqueda de quienes siguen bajo la nieve.",
+   "dato": "65",
+   "datoTexto": "personas murieron, según un ministro indio",
+   "fuente": "AP, en PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/world/avalanche-hits-himalayan-village-in-kashmir-after-heavy-snowfall-killing-at-least-65-people",
+   "enDesarrollo": true,
+   "fuentes": [
+    [
+     "Daily Jagran",
+     "https://www.thedailyjagran.com/india/news/kashmir-gurez-avalanche-updates-death-toll-rescue-operation-snowfall-ndrf-army-air-force-gund-gul-sheikh-village-10342085"
+    ]
+   ],
+   "cuerpo": [
+    "Una avalancha cubrió una aldea del Himalaya después de varios días de nevadas intensas. Al menos 65 personas murieron, informó el jueves el ministro indio de Ciencia, Jitendra Singh.",
+    "## Dónde fue",
+    "En el valle de Gurez, cerca de la línea que separa la Cachemira controlada por India de la controlada por Pakistán. En la aldea viven varios cientos de personas. Las autoridades no han precisado cuándo cayó la nieve.",
+    "## El rescate",
+    "Participan el ejército, la fuerza aérea, la policía y equipos de emergencia. Medios locales reportan que aún hay personas sepultadas, sin un número claro. Un exjefe de una aldea vecina dijo que un habitante le contó por teléfono que al menos 20 personas sobrevivieron.",
+    "Se esperan más lluvia y nieve del 2 al 4 de enero, y hay avisos de avalancha en 12 distritos.",
+    "## El reclamo",
+    "Habitantes de Gurez protestaron en Srinagar, la ciudad principal de la región, porque consideran que el gobierno reaccionó tarde. La carretera al valle suele quedar cerrada por la nieve de noviembre a mayo.",
+    "## Una nevada fuera de lo común",
+    "Es la más fuerte en diez años. Más de 20 personas han muerto en otros incidentes relacionados, y hay comunidades sin luz ni comunicación."
+   ],
+   "para": [
+    "internacional",
+    "periodismo",
+    "construccion",
+    "trabajo-social"
+   ]
+  },
+  {
+   "id": "clima-fin-de-ano",
+   "cat": "mexico",
+   "fecha": "2027-01-01",
+   "titulo": "Año Nuevo con lluvia fuerte y posible nieve en Baja California y Sonora",
+   "resumen": "El frente frío 16 y la tercera tormenta invernal llegan hoy al noroeste. Protección Civil pide no calentar cuartos con braseros ni estufas.",
+   "dato": "16",
+   "datoTexto": "es el número del frente frío que llega hoy al noroeste",
+   "fuente": "SDP Noticias",
+   "url": "https://www.sdpnoticias.com/mexico/sheinbaum-alerta-por-lluvias-intensas-y-posible-nieve-este-1-de-enero-estados-afectados/",
+   "fuentes": [
+    [
+     "El Financiero",
+     "https://www.elfinanciero.com.mx/nacional/2026/12/30/frente-frio-16-y-tercera-tormenta-invernal-donde-nevara-este-1-de-enero-de-2027/"
+    ],
+    [
+     "El Financiero, sobre CDMX",
+     "https://www.elfinanciero.com.mx/cdmx/2026/12/31/cdmx-iniciara-2027-con-frio-de-1-grado-en-que-alcaldias-se-activo-la-alerta-naranja-y-amarilla/"
+    ]
+   ],
+   "cuerpo": [
+    "El frente frío 16 y la tercera tormenta invernal de la temporada entran este viernes por el noroeste. La presidenta Claudia Sheinbaum pidió evitar riesgos.",
+    "## Dónde lloverá más",
+    "En el norte y centro de Baja California se esperan de 75 a 150 milímetros de lluvia, con posible nieve o aguanieve. En el noroeste y norte de Sonora, de 50 a 75. Habrá viento fuerte y oleaje alto en el golfo de California.",
+    "## Dónde hará más frío",
+    "En las sierras de Chihuahua y Durango, de −10 a −5 grados en la madrugada. En zonas montañosas del centro y oriente del país, de −5 a 0.",
+    "En Ciudad de México hay alerta naranja, con 1 a 3 grados, hasta las 9 de la mañana en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Milpa Alta, Tlalpan y Xochimilco.",
+    "## El fin de semana",
+    "El sábado la nieve o aguanieve podría llegar también a las sierras de Chihuahua y Durango, con viento muy fuerte. El domingo el frente quedará sobre el noreste.",
+    "## Cómo cuidarse",
+    "No uses braseros, hornos ni estufas para calentar la casa, y no duermas cerca de un calentador: el monóxido de carbono puede matar. Abrígate en capas y cubre cabeza, manos y cara."
+   ],
+   "para": [
+    "campo",
+    "transporte",
+    "turismo",
+    "construccion"
+   ]
+  },
+  {
+   "id": "detencion-caso-brugada",
+   "cat": "mexico",
+   "fecha": "2026-12-31",
+   "titulo": "Detienen al presunto autor de los disparos contra dos colaboradores de Clara Brugada",
+   "resumen": "La fiscalía lo ubicó en Atlacomulco. Falta saber quién ordenó el asesinato de Ximena Guzmán y José Muñoz, y por qué.",
+   "dato": "20 de mayo",
+   "datoTexto": "de 2025 fue el doble homicidio en Calzada de Tlalpan",
+   "fuente": "El Financiero",
+   "url": "https://www.elfinanciero.com.mx/cdmx/2026/12/31/detienen-a-cristian-zuriel-n-alias-z-por-homicidio-de-ximena-guzman-y-jose-munoz-en-cdmx/",
+   "cuerpo": [
+    "La fiscalía de Ciudad de México detuvo a Cristian Zuriel «N», a quien señala como la persona que disparó contra Ximena Guzmán y José Muñoz. Los dos trabajaban con la jefa de Gobierno, Clara Brugada.",
+    "## La detención",
+    "Fue en Atlacomulco, Estado de México, con apoyo de fuerzas federales y de la policía capitalina. Las autoridades llegaron a él con videos, seguimiento de vehículos y trabajo de campo.",
+    "Está a disposición del Ministerio Público. La ley lo considera inocente hasta que haya una sentencia.",
+    "## El caso",
+    "El ataque ocurrió la mañana del 20 de mayo de 2025 en Calzada de Tlalpan, en la alcaldía Benito Juárez. Guzmán esperaba en su auto a Muñoz cuando un hombre se acercó y disparó. El agresor huyó en una motocicleta con ayuda de otra persona.",
+    "## Lo que falta",
+    "Brugada celebró el avance, pero recordó que aún no se conoce el motivo ni quiénes planearon y ordenaron el crimen."
+   ],
+   "para": [
+    "derecho",
+    "seguridad",
+    "periodismo",
+    "gobierno"
+   ]
+  },
+  {
    "id": "ucrania-tregua",
    "cat": "mundo",
-   "fecha": "2026-12-31",
-   "titulo": "Empieza la tregua de Año Nuevo en Ucrania, pero siguen los reportes de ataques",
-   "resumen": "La pausa de 48 horas termina el viernes por la noche en Kiev. Rusia y Ucrania ya canjearon a 700 prisioneros y falta otro grupo igual.",
-   "dato": "700",
-   "datoTexto": "prisioneros fueron canjeados el miércoles, 350 de cada lado",
-   "fuente": "The Kyiv Independent",
-   "url": "https://kyivindependent.com/us-monitors-new-year-ceasefire-as-2nd-russia-ukraine-holiday-truce-underway/",
+   "fecha": "2027-01-01",
+   "titulo": "Rusia y Ucrania canjean a otros 700 prisioneros; la tregua termina esta noche",
+   "resumen": "Volvieron a casa 350 soldados de cada lado, igual que el día anterior. La próxima pausa sería del 5 al 7 de enero.",
+   "dato": "11,698",
+   "datoTexto": "personas han vuelto a Ucrania en canjes desde que empezó la invasión",
+   "fuente": "Euronews",
+   "url": "https://es.euronews.com/video/2027/01/01/rusia-y-ucrania-intercambian-700-prisioneros-de-guerra-en-tregua-de-ano-nuevo",
    "fuentes": [
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/"
+    ],
     [
      "The Kyiv Independent, sobre los ataques",
      "https://kyivindependent.com/russian-attacks-kill-at-least-2-injure-37-across-ukraine-as-us-monitored-new-years-ceasefire-begins/"
@@ -184,16 +287,14 @@
     ]
    ],
    "cuerpo": [
-    "La segunda tregua de fin de año entre Rusia y Ucrania empezó el miércoles a las 11:01 de la noche en Kiev y dura 48 horas. Estados Unidos vigila que se cumpla, con participación de la inteligencia militar de ambos países.",
-    "## Una pausa incompleta",
-    "Autoridades locales reportaron al menos dos muertos y 37 heridos en el último día, un periodo que incluye las horas previas al alto al fuego. El Estado Mayor ucraniano contó 114 combates y dijo que hubo enfrentamientos pese a la tregua.",
-    "## Prisioneros",
-    "El miércoles volvieron a casa 350 personas de cada lado. Otras 350 por bando debían ser canjeadas este jueves. Un último intercambio está previsto de forma tentativa para el 7 de enero.",
-    "## Lo que pasó antes",
-    "Horas antes de la pausa, Rusia lanzó 55 misiles y 350 drones, según la fuerza aérea ucraniana. Moscú afirma que sus blancos eran militares, industriales y energéticos.",
-    "## ¿Puede durar más?",
-    "Ucrania y varios países europeos ven en estas pausas una oportunidad para extenderlas. Rusia rechaza un alto al fuego completo mientras no haya acuerdos, según dijo su canciller, Serguéi Lavrov, el lunes.",
-    "La tercera tregua está programada del 5 al 7 de enero, para la Navidad ortodoxa."
+    "Rusia y Ucrania intercambiaron el jueves a 700 prisioneros de guerra, 350 de cada lado. Fue un canje idéntico al del miércoles, con mediación de Estados Unidos.",
+    "## Cuándo termina la tregua",
+    "La pausa de 48 horas acaba este viernes alrededor de la medianoche en Ucrania, media tarde en Ciudad de México. Rusia advirtió que respondería a cualquier violación. Ucrania pidió a la población no ignorar las alarmas aéreas.",
+    "## Las horas previas",
+    "Los ataques del miércoles dejaron sin luz a siete de los diez distritos de Kiev. En Rusia, el gobernador de Kursk informó de al menos 18 muertos por un dron ucraniano, cifra que CBS no pudo verificar.",
+    "## Qué sigue",
+    "La tercera tregua está prevista del 5 al 7 de enero, por la Navidad ortodoxa. Funcionarios ucranianos hablan de otro canje de 500 personas por bando la próxima semana; Moscú no lo ha confirmado.",
+    "El Kremlin dijo que las pláticas de paz encabezadas por Estados Unidos podrían retomarse en enero."
    ],
    "para": [
     "internacional",
@@ -201,6 +302,1146 @@
     "periodismo"
    ],
    "enDesarrollo": true
+  },
+  {
+   "id": "martinelli-condena",
+   "cat": "america",
+   "fecha": "2026-12-31",
+   "titulo": "Condenan a 10 años de prisión al expresidente panameño Ricardo Martinelli",
+   "resumen": "El caso es por lavado de dinero ligado a sobornos de Odebrecht. Está asilado en Colombia y no se espera que cumpla la pena.",
+   "dato": "59 mdd",
+   "datoTexto": "habría pagado Odebrecht para ganar contratos en Panamá",
+   "fuente": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering",
+   "cuerpo": [
+    "Un tribunal de Panamá condenó a 10 años de cárcel a Ricardo Martinelli, presidente de 2009 a 2014, por lavado de dinero. El fallo se dio a conocer el miércoles e incluye una multa de 11.2 millones de dólares.",
+    "## El caso",
+    "La fiscalía sostiene que la constructora brasileña Odebrecht pagó unos 59 millones de dólares entre 2010 y 2019 para obtener obras, y que Martinelli fue uno de los beneficiados. Él afirma que es inocente.",
+    "Otras diez personas fueron sentenciadas, entre ellas cuatro exministros.",
+    "## Por qué no iría a prisión",
+    "Martinelli, de 74 años, está asilado en Colombia desde 2025.",
+    "## Lo que sigue",
+    "El expresidente Juan Carlos Varela y dos hijos de Martinelli enfrentan acusaciones por separado ante la Corte Suprema, sin fecha de juicio.",
+    "Odebrecht, que ahora se llama Novonor, también ha sido investigada en Perú, Guatemala y Ecuador."
+   ],
+   "para": [
+    "derecho",
+    "internacional",
+    "periodismo",
+    "gobierno",
+    "construccion"
+   ]
+  },
+  {
+   "id": "pagos-digitales-2027",
+   "cat": "reformas",
+   "fecha": "2027-01-01",
+   "titulo": "Gasolineras y casetas empezarán a retirar el efectivo desde julio",
+   "resumen": "Ya se publicaron las reglas. Hasta junio deben instalar equipos para cobrar con tarjeta, QR o NFC; después habrá islas y carriles solo digitales.",
+   "dato": "Julio",
+   "datoTexto": "de 2027: empieza el retiro gradual del efectivo",
+   "fuente": "El Nacional Diario",
+   "url": "https://www.elnacionaldiario.com/principal/gasolineras-nuevas-reglas-pagos-digitales-2027/",
+   "etapa": 3,
+   "ficha": [
+    [
+     "Publicación",
+     "31 de diciembre de 2026, edición vespertina"
+    ],
+    [
+     "En vigor",
+     "El primer día hábil después de publicarse"
+    ],
+    [
+     "Equipos listos",
+     "Primer semestre de 2027"
+    ],
+    [
+     "Retiro gradual",
+     "De julio a diciembre de 2027"
+    ],
+    [
+     "A quién afecta",
+     "Gasolineras, concesionarios de carreteras federales y conductores"
+    ]
+   ],
+   "leyes": [
+    "46"
+   ],
+   "fuentes": [
+    [
+     "Expansión, sobre las casetas",
+     "https://expansion.mx/economia/2026/12/30/sict-casetas-federales-retiro-efectivo-carril-carril-2027"
+    ],
+    [
+     "FintechExpert",
+     "https://www.fintechexpert.mx/p/gasolineras-casetas-calendario-pagos-digitales-2027"
+    ],
+    [
+     "IDC",
+     "https://idconline.mx/corporativo/2026/11/30/gasolineras-y-casetas-fin-al-pago-en-efectivo"
+    ]
+   ],
+   "cuerpo": [
+    "Todavía se puede pagar en efectivo en gasolineras y casetas. Lo que cambió es que ya hay calendario: el Diario Oficial publicó el 31 de diciembre, en su edición vespertina, un acuerdo para la venta de gasolina y diésel y otro para el peaje en caminos y puentes federales concesionados.",
+    "## Primer semestre de 2027",
+    "Las gasolineras deberán poder recibir pagos electrónicos en todas las islas de despacho, no solo en la caja. Las casetas deberán tener cobro digital en todos sus carriles.",
+    "## De julio en adelante",
+    "Las gasolineras abrirán poco a poco islas que solo acepten pago electrónico. En las demás se podrá seguir usando billetes.",
+    "En las casetas el cambio sería carril por carril, de derecha a izquierda. Los de la extrema izquierda serían los últimos en dejar el efectivo, según el proyecto difundido un día antes de la publicación.",
+    "## Cómo se podrá pagar",
+    "Con tarjeta de débito o crédito, código QR o NFC, la tecnología para pagar acercando el teléfono o la tarjeta. No podrán cobrarte un cargo extra ni pedirte un consumo mínimo por pagar así.",
+    "## Cuándo se aceptará efectivo",
+    "Si falla la luz, el internet o el sistema de pagos y no hay otra isla o carril que funcione. La falta de mantenimiento no cuenta como excusa. Los negocios en zonas sin cobertura podrán pedir más tiempo.",
+    "## De dónde sale",
+    "De la Ley de Economía Digital para Pagos Digitales y Electrónicos, publicada el 4 de noviembre. Hacienda eligió estos dos sectores como los primeros y puede sumar otros."
+   ],
+   "para": [
+    "derecho",
+    "transporte",
+    "comercio",
+    "negocio-propio",
+    "administracion",
+    "finanzas",
+    "sistemas",
+    "turismo",
+    "contabilidad"
+   ]
+  },
+  {
+   "id": "anticipos-rentas-2027",
+   "cat": "contabilidad",
+   "fecha": "2027-01-01",
+   "titulo": "Pagar rentas por adelantado ya no bajará el impuesto del mismo año",
+   "resumen": "Desde hoy, las rentas y los servicios anticipados se deducen en el año en que se usan, no cuando se pagan.",
+   "dato": "2028",
+   "datoTexto": "es cuando se deduce una renta de 2028 aunque se pague en 2027",
+   "fuente": "El Contribuyente",
+   "url": "https://www.elcontribuyente.mx/2026/12/pagas-rentas-por-adelantado-asi-se-deducen-desde-2027/",
+   "etapa": 4,
+   "ficha": [
+    [
+     "Norma",
+     "Ley del ISR, artículos 25 y 27, fracción XVIII"
+    ],
+    [
+     "Publicación",
+     "13 de noviembre de 2026; reglas, 29 de diciembre"
+    ],
+    [
+     "En vigor",
+     "Pagos hechos desde el 1 de enero de 2027"
+    ],
+    [
+     "A quién afecta",
+     "Empresas que pagan rentas o servicios por adelantado"
+    ]
+   ],
+   "leyes": [
+    "115"
+   ],
+   "cuerpo": [
+    "Cambió el momento en que una empresa puede restar de sus impuestos los anticipos por rentas y servicios. Para los pagos hechos desde el 1 de enero de 2027, la deducción corresponde al año en que se recibe el servicio o se usa el inmueble.",
+    "## Un ejemplo",
+    "Una empresa paga en diciembre de 2027 la renta de sus oficinas de todo 2028. Ya no podrá deducirla en la declaración de 2027: lo hará en la de 2028.",
+    "Si el contrato cruza dos años, cada uno lleva solo los meses que le tocan.",
+    "## Qué no cambia",
+    "El gasto se sigue pudiendo deducir. También hay que conservar la factura del anticipo y la del total de la operación. Quien cobra sigue facturando el anticipo y registrándolo como ingreso al recibirlo.",
+    "## Y lo que se pagó antes",
+    "Los anticipos pagados hasta el 31 de diciembre de 2026 siguen las reglas anteriores, aunque el servicio sea de 2027.",
+    "## Qué revisar",
+    "Contratos de renta de oficinas y equipo, mantenimiento, licencias y suscripciones. El gasto puede aparecer en la contabilidad en un momento distinto al de la deducción, así que conviene llevar una conciliación.",
+    "Esta nota es informativa. Cada caso depende del régimen del contribuyente."
+   ],
+   "para": [
+    "contabilidad",
+    "administracion",
+    "negocio-propio",
+    "derecho",
+    "finanzas"
+   ]
+  },
+  {
+   "id": "jovenes-construyendo-2027",
+   "cat": "laboral",
+   "fecha": "2026-12-31",
+   "titulo": "La beca de Jóvenes Construyendo el Futuro sube a 10,588 pesos al mes",
+   "resumen": "El aumento es de 10.5%, igual que el salario mínimo. Es para personas de 18 a 29 años que no estudian ni trabajan.",
+   "dato": "10,588.65",
+   "datoTexto": "pesos mensuales durante un máximo de 12 meses",
+   "fuente": "La Jornada",
+   "url": "https://www.jornada.com.mx/noticia/2026/12/31/sociedad/beca-jovenes-construyendo-el-futuro-aumentara-105-en-2027-recibiran-10-mil-588-pesos-mensuales",
+   "etapa": 4,
+   "ficha": [
+    [
+     "Publicación",
+     "31 de diciembre de 2026"
+    ],
+    [
+     "En vigor",
+     "1 de enero de 2027"
+    ],
+    [
+     "Edad",
+     "De 18 a 29 años"
+    ],
+    [
+     "Duración",
+     "Hasta 12 meses"
+    ]
+   ],
+   "cuerpo": [
+    "Las personas que se capaciten en Jóvenes Construyendo el Futuro recibirán 10,588.65 pesos al mes en 2027. En 2026 eran 9,582. Las nuevas reglas se publicaron el 31 de diciembre y rigen desde el 1 de enero.",
+    "## Quién puede entrar",
+    "Personas de 18 a 29 años que no estudien ni trabajen cuando soliciten su ingreso. Tienen prioridad quienes viven en municipios con alto rezago social y alta incidencia delictiva, y los grupos que han sufrido discriminación, como jóvenes indígenas y afromexicanos.",
+    "## Qué incluye",
+    "El pago dura hasta 12 meses, es igual en todo el país y llega directo, sin intermediarios. Durante la capacitación hay seguro médico del IMSS por enfermedad, maternidad y riesgos de trabajo.",
+    "## Cuánto dinero hay",
+    "El presupuesto aprobado es de 25,985 millones de pesos. La Secretaría del Trabajo calcula que el programa ha capacitado a cerca de 3.6 millones de jóvenes desde que empezó."
+   ],
+   "para": [
+    "recursos-humanos",
+    "trabajo-social",
+    "estudiantes",
+    "docencia",
+    "negocio-propio",
+    "gobierno",
+    "oficios"
+   ]
+  },
+  {
+   "id": "congreso-minutas-2026",
+   "cat": "congreso",
+   "fecha": "2026-12-31",
+   "titulo": "El Congreso cierra el año con casi 190 proyectos atorados, entre ellos la desconexión digital",
+   "resumen": "Son proyectos que una cámara ya aprobó y la otra no ha resuelto. La Cámara de Diputados tiene 106 y el Senado, más de 70.",
+   "dato": "190",
+   "datoTexto": "proyectos sin resolver entre las dos cámaras, aproximadamente",
+   "fuente": "La Jornada",
+   "url": "https://www.jornada.com.mx/noticia/2026/12/31/politica/rezago-legislativo-el-congreso-suma-190-minutas-congeladas",
+   "etapa": 2,
+   "ficha": [
+    [
+     "Pendientes en Diputados",
+     "106"
+    ],
+    [
+     "Pendientes en el Senado",
+     "Más de 70"
+    ],
+    [
+     "Próximo periodo",
+     "Febrero de 2027"
+    ]
+   ],
+   "cuerpo": [
+    "Casi 190 minutas siguen sin resolverse en el Congreso. Una minuta es un proyecto que ya pasó por una cámara y espera a la otra, o que fue devuelto con cambios.",
+    "## Lo que está detenido en el Senado",
+    "La reforma laboral para no contestar mensajes de trabajo fuera del horario, en descansos, vacaciones o permisos. Los diputados la enviaron el 10 de marzo y aún no tiene dictamen.",
+    "También espera una reforma a la Ley General de Salud que define qué es una enfermedad rara, en comisiones desde abril. Otra obligaría a empresas de transporte y oficinas de correos y telégrafos a dar información para investigar delitos.",
+    "Sigue pendiente además la reforma para que las plataformas no cobren conceptos que no anunciaron, que ya explicamos en este sitio.",
+    "## Lo que espera en la Cámara de Diputados",
+    "Cambios sobre las comunidades indígenas como sujetos de derecho y el impulso a sus lenguas, y una propuesta para que la Guardia Nacional ayude a cuidar los bosques.",
+    "## Las cuentas",
+    "En dos años y medio, el Senado recibió 179 minutas de la Cámara de Diputados. Aprobó 90 y dejó 88 pendientes. Podrá retomarlas en el periodo de sesiones que empieza en febrero.",
+    "Ninguno de estos proyectos es ley todavía."
+   ],
+   "para": [
+    "derecho",
+    "gobierno",
+    "recursos-humanos",
+    "medicina",
+    "periodismo"
+   ],
+   "imagen": "diputados"
+  },
+  {
+   "id": "jornada-40-horas",
+   "cat": "laboral",
+   "fecha": "2026-12-14",
+   "titulo": "La jornada laboral ya es de 46 horas semanales como máximo",
+   "resumen": "Es el primer paso hacia las 40 horas, que se alcanzarán en 2030. El registro electrónico de entradas y salidas será obligatorio primero para las empresas grandes.",
+   "dato": "46 h",
+   "datoTexto": "será la jornada máxima semanal en 2027",
+   "fuente": "Expansión",
+   "url": "https://expansion.mx/finanzas-personales/2026/12/14/aumento-salario-reduccion-laboral-cambios-trabajo-en-2027",
+   "cuerpo": [
+    "La jornada máxima en México pasó de 48 a 46 horas por semana el 1 de enero de 2027. Después bajará dos horas cada año hasta llegar a 40 en 2030.",
+    "La reforma a la Ley Federal del Trabajo se publicó el 1 de mayo de 2026. La Secretaría del Trabajo aclaró que trabajar menos horas no reduce el salario ni las prestaciones.",
+    "## Horas extra",
+    "El límite se mantiene en nueve horas por semana durante 2027. Sube a 10 en 2028, a 11 en 2029 y a 12 en 2030. Las horas que se pagan triples tendrán un tope de cuatro por semana.",
+    "## Registro electrónico, por etapas",
+    "Las reglas se publicaron el 16 de diciembre. Las empresas con 251 trabajadores o más deberán registrar la jornada desde el 1 de mayo de 2027; las de 51 a 250, desde el 1 de enero de 2029, y las de 11 a 50, desde el 1 de enero de 2030.",
+    "Las microempresas, de 1 a 10 personas, quedan exentas. También hay excepciones para el trabajo del hogar, el autotransporte, los agentes de ventas que trabajan fuera y ciertos directivos, entre otros. La excepción es solo del registro: los límites de jornada y el pago de horas extra se mantienen.",
+    "Se anotarán la fecha, la hora de entrada y salida, las horas extra, los descansos y las incidencias. La multa por incumplir puede llegar a 586,550 pesos con la UMA de 2026."
+   ],
+   "leyes": [
+    "173"
+   ],
+   "grafica": {
+    "titulo": "Jornada máxima por semana",
+    "unidad": " h",
+    "datos": [
+     [
+      "2026",
+      48
+     ],
+     [
+      "2027",
+      46
+     ],
+     [
+      "2028",
+      44
+     ],
+     [
+      "2029",
+      42
+     ],
+     [
+      "2030",
+      40
+     ]
+    ]
+   },
+   "ficha": [
+    [
+     "Ley que cambia",
+     "Federal del Trabajo, artículos 58, 59, 61, 66, 68, 69, 71, 132 y 994"
+    ],
+    [
+     "Publicación",
+     "1 de mayo de 2026"
+    ],
+    [
+     "Primer cambio de jornada",
+     "1 de enero de 2027"
+    ],
+    [
+     "Registro electrónico",
+     "1 de mayo de 2027 (251 o más trabajadores)"
+    ],
+    [
+     "A quién afecta",
+     "Trabajadores y empresas"
+    ]
+   ],
+   "imagen": "obra",
+   "para": [
+    "todas",
+    "administracion",
+    "contabilidad",
+    "industrial",
+    "recursos-humanos",
+    "negocio-propio",
+    "gastronomia",
+    "turismo",
+    "transporte",
+    "comercio"
+   ],
+   "fuentes": [
+    [
+     "El Contribuyente",
+     "https://www.elcontribuyente.mx/2026/12/registro-electronico-de-jornada-stps-publica-reglas-y-calendario/"
+    ],
+    [
+     "Red Contable",
+     "https://redcontable.mx/registro-electronico-jornada-laboral-disposiciones/"
+    ]
+   ]
+  },
+  {
+   "id": "salario-minimo-2027",
+   "cat": "laboral",
+   "fecha": "2026-12-14",
+   "titulo": "El salario mínimo sube 10.5% y llega a 348 pesos diarios en 2027",
+   "resumen": "En la frontera norte el aumento es de 5%, hasta casi 463 pesos al día. Ambos montos rigen desde el 1 de enero.",
+   "dato": "348.12",
+   "datoTexto": "pesos diarios será el mínimo general desde el 1 de enero",
+   "fuente": "Expansión",
+   "url": "https://expansion.mx/finanzas-personales/2026/12/14/aumento-salario-reduccion-laboral-cambios-trabajo-en-2027",
+   "cuerpo": [
+    "El salario mínimo general pasó de 315.04 a 348.12 pesos diarios el 1 de enero de 2027, un aumento de 10.5%.",
+    "En la Zona Libre de la Frontera Norte subirá 5%, de 440.87 a 462.91 pesos diarios.",
+    "## Coincide con otro cambio",
+    "Ese mismo día la jornada máxima baja de 48 a 46 horas semanales. Las empresas deberán ajustar al mismo tiempo sus sueldos, sus horarios y el registro de asistencia."
+   ],
+   "grafica": {
+    "titulo": "Salario mínimo diario",
+    "unidad": " pesos",
+    "datos": [
+     [
+      "General, 2027",
+      348.12
+     ],
+     [
+      "General, 2026",
+      315.04
+     ],
+     [
+      "Frontera norte, 2027",
+      462.91
+     ],
+     [
+      "Frontera norte, 2026",
+      440.87
+     ]
+    ]
+   },
+   "para": [
+    "todas",
+    "administracion",
+    "economia",
+    "recursos-humanos",
+    "negocio-propio",
+    "gastronomia"
+   ]
+  },
+  {
+   "id": "videojuegos-enero-2027",
+   "cat": "videojuegos",
+   "fecha": "2027-01-01",
+   "titulo": "Metroid, Until Dawn 2 y Forza en PS5: los juegos que llegan en enero",
+   "resumen": "El mes arranca el día 14 y cierra el 28 con cuatro lanzamientos grandes, entre ellos Metroid Ravenous para Switch 2.",
+   "dato": "28 de enero",
+   "datoTexto": "llega Metroid Ravenous a Switch 2",
+   "fuente": "Ara",
+   "url": "https://es.ara.cat/media/7-videojuegos-nuevos-enero-arrancar-2027_1_5957220.html",
+   "cuerpo": [
+    "Enero trae secuelas esperadas, un juego gratuito de mundo abierto y el salto de Forza Horizon 6 a PlayStation 5. Este es el calendario.",
+    "## 14 de enero",
+    "Danganronpa 2x2, versión modernizada de la segunda entrega, y Terranigma, remasterización de un clásico de Super Nintendo.",
+    "## 15 de enero",
+    "Stranger Than Heaven (PC, PS5 y Xbox Series), de los creadores de Like a Dragon, recorre cinco ciudades de Japón entre 1915 y 1965. Ananta (PC, PS5, Android e iOS) es gratuito, y sus personajes se desbloquean al avanzar, no por azar. TankRat (PC y PS5) apuesta por la acción sobre ruedas.",
+    "## Del 19 al 26 de enero",
+    "Titan Quest II llega a su versión completa el 19 en PC, PS5 y Xbox Series. El 21 sale la restauración de Broken Sword: The Smoking Mirror. El 26, Forza Horizon 6 se estrena en PS5.",
+    "## 28 de enero",
+    "Es el día más cargado. Metroid Ravenous (Switch 2) continúa la historia de Metroid Dread en dos dimensiones. Until Dawn 2 (PS5) lleva a un grupo de creadores de contenido a una isla en busca de fantasmas. Witchbrook es un simulador de vida en una escuela de magia para consolas y PC. Nioh 3 debuta en Xbox Series con su edición completa.",
+    "Las fechas son las anunciadas hasta el 30 de diciembre y pueden cambiar."
+   ],
+   "para": [
+    "videojuegos",
+    "estudiantes",
+    "diseno"
+   ]
+  },
+  {
+   "id": "clausura-2027-inicio",
+   "cat": "deportes",
+   "fecha": "2027-01-01",
+   "titulo": "El Clausura 2027 empieza en una semana: estos son los partidos de la jornada 1",
+   "resumen": "La Liga MX vuelve el viernes 8 de enero con tres juegos. América debuta el sábado contra Necaxa y Chivas visita a Tijuana.",
+   "dato": "8 de enero",
+   "datoTexto": "arranca el torneo",
+   "fuente": "Claro Sports",
+   "url": "https://www.clarosports.com/futbol/liga-mx/asi-cierran-el-ano-los-equipos-de-la-liga-mx-rumbo-al-clausura-2027-pretemporada-amistosos-y-fichajes/",
+   "cuerpo": [
+    "Los equipos terminan la pretemporada y el balón vuelve a rodar el viernes 8 de enero.",
+    "## Viernes 8",
+    "Querétaro contra Atlante, León contra Atlas y Juárez contra Cruz Azul.",
+    "## Sábado 9",
+    "América contra Necaxa, San Luis contra Pumas, Tigres contra Santos y Tijuana contra Chivas.",
+    "## Domingo 10",
+    "Pachuca contra Monterrey y Toluca contra Puebla.",
+    "## Caras nuevas en la banca",
+    "Tiago Nunes estrena el banquillo de Tigres, y Diego Alonso llega a Toluca en lugar de Antonio Mohamed. Miguel Herrera dirige a Atlante.",
+    "## Refuerzos",
+    "Monterrey sumó a Julián Araujo a préstamo. Pumas, a Mathías Laborda y Alexis Peña. Atlas, a Ramón Juárez y Denzell García. León, a Maximiliano Romero y Matías Segovia. Cruz Azul y Chivas buscan al delantero Alí Ávila."
+   ],
+   "para": [
+    "deporte",
+    "periodismo"
+   ]
+  },
+  {
+   "id": "mexico-ranking-fifa",
+   "cat": "deportes",
+   "fecha": "2026-12-31",
+   "titulo": "México termina 2026 en el lugar 13 de la FIFA, tres puestos abajo que tras el Mundial",
+   "resumen": "Colombia, Alemania y Suiza lo rebasaron. Sigue siendo la mejor selección de la Concacaf, con Estados Unidos en el 16.",
+   "dato": "13",
+   "datoTexto": "lugar de México en la clasificación de la FIFA",
+   "fuente": "La Razón",
+   "url": "https://www.razon.com.mx/deportes/2026/12/31/mexico-cierra-2026-en-lugar-13-del-ranking-de-la-fifa-tras-el-mundial/",
+   "cuerpo": [
+    "La Selección Mexicana salió del Mundial entre las diez mejores del mundo y cerró el año en el lugar 13. Aun así, encabeza a la Concacaf: Estados Unidos es 16 y Canadá, 25.",
+    "## El Mundial en casa",
+    "México pasó la fase de grupos y cayó en octavos de final ante Inglaterra, 3-2, en el Estadio Azteca.",
+    "## El arranque de Rafael Márquez",
+    "Márquez tomó el equipo tras la salida de Javier Aguirre. Empezó con tres derrotas y un empate, y su primera victoria fue un 1-0 sobre Jamaica en Monterrey.",
+    "Ese gol valió mucho: México había perdido 3-2 en Kingston y avanzó por los goles de visitante.",
+    "## Qué viene",
+    "El equipo jugará la fase final de la Liga de Naciones y ya tiene lugar en la Copa Oro 2027. También hay amistosos previstos contra Uruguay y Guatemala."
+   ],
+   "para": [
+    "deporte",
+    "periodismo"
+   ]
+  },
+  {
+   "id": "ps-plus-enero-2027",
+   "cat": "videojuegos",
+   "fecha": "2026-12-31",
+   "titulo": "PlayStation Plus abre 2027 con cuatro juegos, entre ellos Ghost of Yōtei Legends",
+   "resumen": "Estarán disponibles del 5 de enero al 1 de febrero en el plan Essential. Los de diciembre se pueden reclamar hasta el día 4.",
+   "dato": "4",
+   "datoTexto": "juegos llegan en enero, uno más de lo habitual",
+   "fuente": "GamesHub",
+   "url": "https://gameshub.com/news/article/ps-plus-january-2027-monthly-games-announced-2950822",
+   "fuentes": [
+    [
+     "Gaming Route",
+     "https://gamingroute.com/gaming-news-today-december-30-2026/"
+    ]
+   ],
+   "cuerpo": [
+    "Sony anunció el 30 de diciembre los juegos mensuales de PlayStation Plus para enero. Son cuatro, cuando lo normal son tres, y entran en el plan más básico, Essential.",
+    "## La lista",
+    "Ghost of Yōtei Legends, para PS5: el modo cooperativo de Sucker Punch, que se ofrece por separado y no incluye la aventura principal.",
+    "Kena: Bridge of Spirits, para PS5 y PS4. Party Animals, para PS5. Tails of Iron 2: Whiskers of Winter, para PS5 y PS4.",
+    "## Las fechas",
+    "Se pueden añadir a la biblioteca del 5 de enero al 1 de febrero, y funcionan mientras la suscripción esté activa. La selección puede variar según la región.",
+    "## Antes de que se vayan",
+    "Hasta el 4 de enero siguen disponibles los de diciembre: Tony Hawk’s Pro Skater 3+4, Dragon Ball Xenoverse 2 y Amnesia: The Bunker."
+   ],
+   "para": [
+    "videojuegos",
+    "estudiantes"
+   ]
+  },
+  {
+   "id": "premio-nacional-artes",
+   "cat": "cultura",
+   "fecha": "2026-12-31",
+   "titulo": "Coral Bracho y Ricardo Gallardo ganan el Premio Nacional de Artes y Literatura",
+   "resumen": "También fueron reconocidas la académica Sarah Corona y un colectivo de mujeres indígenas que ha identificado 160 especies de hongos.",
+   "dato": "160",
+   "datoTexto": "especies de hongos ha identificado el colectivo premiado",
+   "fuente": "La Razón",
+   "url": "https://www.razon.com.mx/entretenimiento/2026/12/31/coral-bracho-y-ricardo-gallardo-ganadores-del-premio-nacional-de-artes/",
+   "fuentes": [],
+   "cuerpo": [
+    "Los nombres de quienes reciben los Premios Nacionales de Artes y Literatura se dieron a conocer el 30 de diciembre en el Diario Oficial. Es el mayor reconocimiento del Estado mexicano a la cultura.",
+    "## Literatura",
+    "Coral Bracho es autora de libros de poesía como Peces de piel fugaz, La voluntad del ámbar y Ese espacio, ese jardín.",
+    "## Bellas Artes",
+    "Ricardo Gallardo dirige el ensamble de percusiones Tambuco. Se reconoce que haya llevado la música contemporánea mexicana a escenarios de todo el mundo.",
+    "## Ciencias Sociales",
+    "Sarah Corona Berkin es considerada fundadora del estudio de la comunicación en México. Trabajó más de 25 años con el pueblo wixárika.",
+    "## Arte y tradiciones populares",
+    "El premio es para Eliseete Ramírez Carbajal y el Colectivo de Hongueras Pjiekakjoo, mujeres indígenas del Estado de México que recolectan y conservan hongos silvestres comestibles sin dañar el entorno.",
+    "La ceremonia será en Ciudad de México, todavía sin fecha."
+   ],
+   "para": [
+    "cine-musica",
+    "docencia",
+    "diseno",
+    "estudiantes",
+    "gastronomia",
+    "periodismo",
+    "biologia"
+   ]
+  },
+  {
+   "id": "arancel-autos-canada",
+   "cat": "economia",
+   "fecha": "2027-01-01",
+   "titulo": "Trump sube a 35% el arancel a los autos de Canadá, aunque estén dentro del T-MEC",
+   "resumen": "La tasa era de 25%. Canadá la llama injustificada y se dice lista para responder. Las notas consultadas no mencionan un cambio para México.",
+   "dato": "35%",
+   "datoTexto": "de arancel a vehículos y autopartes de Canadá",
+   "fuente": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent",
+   "fuentes": [
+    [
+     "AFP, en La Jornada",
+     "https://www.jornada.com.mx/noticia/2026/12/31/economia/trump-eleva-a-35-aranceles-a-vehiculos-de-canada-incluidos-los-amparados-por-el-tmec"
+    ]
+   ],
+   "cuerpo": [
+    "Estados Unidos elevará de 25% a 35% el arancel a los automóviles, camiones y autopartes que llegan de Canadá. Donald Trump firmó la orden el jueves. Se aplicará una semana después de publicarse en el diario oficial de ese país.",
+    "## Qué pasa con el T-MEC",
+    "La medida alcanza también a los vehículos que cumplen las reglas del tratado. En esos casos, según la Casa Blanca, la tasa se cobra solo sobre el valor de las piezas que no son estadounidenses.",
+    "## Un trato distinto para quien invierta",
+    "Una segunda orden fija un arancel reducido de 10% para los fabricantes de cualquier país que inicien trámites para ampliar o crear producción en Estados Unidos antes de que termine 2027.",
+    "## La respuesta de Canadá",
+    "El primer ministro, Mark Carney, calificó el aumento de completamente injustificado y contrario a los acuerdos vigentes. Dijo que su gobierno no dudará en actuar si entra en vigor.",
+    "## Por qué importa en México",
+    "Las notas consultadas no reportan un cambio para los autos mexicanos. Pero las piezas suelen cruzar varias fronteras antes de llegar a un coche terminado. Carney calcula que la industria emplea directamente a 800 mil personas en México, 125 mil en Canadá y un millón en Estados Unidos.",
+    "## Cómo se llegó aquí",
+    "Las negociaciones entre Washington y Ottawa se rompieron en agosto. Trump amenazó entonces con una tasa de 50%."
+   ],
+   "para": [
+    "comercio-exterior",
+    "economia",
+    "industrial",
+    "mecanica",
+    "mecatronica",
+    "administracion",
+    "transporte",
+    "internacional"
+   ]
+  },
+  {
+   "id": "peso-cierre-2026",
+   "cat": "finanzas",
+   "fecha": "2026-12-31",
+   "titulo": "El peso cierra 2026 en 20.04 por dólar, su peor año desde 2024",
+   "resumen": "Casi toda la caída ocurrió en los últimos tres meses. El gobierno espera que 2027 termine en 18 pesos.",
+   "dato": "20.04",
+   "datoTexto": "pesos por dólar al cierre del 31 de diciembre",
+   "fuente": "La Jornada",
+   "url": "https://www.jornada.com.mx/noticia/2026/12/31/economia/el-peso-termina-el-2026-en-2004-por-dolar-y-depreciacion-anual-de-119",
+   "fuentes": [
+    [
+     "El Financiero",
+     "https://www.elfinanciero.com.mx/mercados/2026/12/31/peso-dolar-precio-hoy-31-de-diciembre-de-2026/"
+    ]
+   ],
+   "grafica": {
+    "titulo": "Pesos por dólar en 2026",
+    "unidad": "",
+    "datos": [
+     [
+      "Mínimo, 4 de septiembre",
+      16.89
+     ],
+     [
+      "Inicio de año",
+      17.94
+     ],
+     [
+      "Cierre, 31 de diciembre",
+      20.04
+     ],
+     [
+      "Máximo, 18 de diciembre",
+      20.14
+     ]
+    ]
+   },
+   "cuerpo": [
+    "El dólar terminó 2026 en 20.04 pesos en el mercado entre bancos, según el Banco de México. En ventanilla, Banamex lo vendía en 20.54.",
+    "## Cuánto perdió",
+    "El Financiero calcula una baja de 11.23% frente al cierre de 2025. La Jornada la ubica en 11.9%, porque compara con la primera sesión del año. En los dos casos son más de dos pesos por dólar.",
+    "El golpe llegó al final: de octubre a diciembre el peso cedió 10.87%. Su mejor momento fue el 4 de septiembre, cuando el dólar bajó a 16.89, y el peor, el 18 de diciembre, en 20.14.",
+    "## Por qué",
+    "Los analistas señalan que se redujo la diferencia entre las tasas de interés de México y Estados Unidos, lo que quita atractivo a invertir en pesos. También pesaron la desconfianza hacia los países emergentes y un dólar fuerte en todo el mundo.",
+    "## Los pronósticos fallaron",
+    "Hacienda preveía un cierre de 17.80, y los especialistas consultados por Citi, de 19.71. Para el final de 2027, el gobierno espera 18 pesos.",
+    "Gabriela Siller, de Banco Base, prevé más presión este año y advierte del riesgo de nuevos aranceles a productos mexicanos.",
+    "Hoy es feriado y el Banco de México no publica cotización."
+   ],
+   "para": [
+    "economia",
+    "finanzas",
+    "comercio-exterior",
+    "administracion",
+    "turismo",
+    "contabilidad"
+   ],
+   "imagen": "dolar"
+  },
+  {
+   "id": "ieps-gasolina-2027",
+   "cat": "economia",
+   "fecha": "2027-01-01",
+   "titulo": "La gasolina paga desde hoy el impuesto completo: 6.96 pesos por litro de Magna",
+   "resumen": "La cuota subió 3.87% y Hacienda no dará estímulo a la Magna ni a la Premium del 1 al 8 de enero. El diésel sí conserva un apoyo.",
+   "dato": "6.96",
+   "datoTexto": "pesos de IEPS por litro de Magna en 2027",
+   "fuente": "Energía Hoy",
+   "url": "https://energiahoy.com/combustibles/ieps-gasolina-diesel-2027-nuevas-cuotas-1-de-enero/",
+   "fuentes": [
+    [
+     "Amexi",
+     "https://amexi.com.mx/economia-y-negocios/ieps-gasolina-diesel-2027-nuevas-cuotas-impuestos/"
+    ],
+    [
+     "La Jornada, sobre los estímulos",
+     "https://www.jornada.com.mx/noticia/2026/12/31/economia/hacienda-inicia-2027-sin-estimulos-para-gasolinas-mantendra-apoyo-al-diesel"
+    ]
+   ],
+   "cuerpo": [
+    "Las cuotas del impuesto especial a los combustibles se actualizaron este 1 de enero con la inflación. El aumento es de 3.87% y se publicó el 22 de diciembre en el Diario Oficial.",
+    "## Cuánto se paga por litro",
+    "Magna: 6.9593 pesos, unos 26 centavos más. Premium: 5.8768 pesos, casi 22 centavos más. Diésel: 7.6483 pesos, alrededor de 28 centavos más.",
+    "## Por qué no es igual al precio",
+    "Hacienda puede absorber una parte del impuesto con un estímulo que se publica cada semana. Del 1 al 8 de enero no habrá para Magna ni Premium, así que se paga la cuota completa. El diésel recibe 2.5963 pesos por litro. También influyen el petróleo, el tipo de cambio y los costos de distribución.",
+    "Además, sigue vigente un acuerdo voluntario con gasolineras para vender la Magna por debajo de 24 pesos y el diésel por debajo de 27. La Premium no está incluida.",
+    "## También suben los refrescos",
+    "La cuota para bebidas con azúcar añadida será de 3.2010 pesos por litro, y la de bebidas con edulcorantes, de 1.5580 pesos."
+   ],
+   "para": [
+    "transporte",
+    "comercio",
+    "economia",
+    "negocio-propio",
+    "contabilidad",
+    "gastronomia",
+    "campo",
+    "oficios"
+   ],
+   "grafica": {
+    "titulo": "IEPS por litro en 2027",
+    "unidad": " pesos",
+    "datos": [
+     [
+      "Diésel",
+      7.65
+     ],
+     [
+      "Magna",
+      6.96
+     ],
+     [
+      "Premium",
+      5.88
+     ]
+    ]
+   }
+  },
+  {
+   "id": "autos-chinos-prohibidos",
+   "cat": "negocios",
+   "fecha": "2026-12-31",
+   "titulo": "Estados Unidos prohíbe por ley los autos chinos durante al menos 15 años",
+   "resumen": "También veta su software y sus componentes de conexión. Una marca china con planta en México podría quedar fuera de ese mercado.",
+   "dato": "15 años",
+   "datoTexto": "durará al menos la prohibición",
+   "fuente": "AP, en PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers",
+   "fuentes": [
+    [
+     "Transporte.mx",
+     "https://transporte.mx/eu-aprueba-ley-contra-autos-conectados-chinos-que-implica-para-mexico/"
+    ]
+   ],
+   "cuerpo": [
+    "Donald Trump firmó el miércoles una ley que prohíbe importar, fabricar y vender en Estados Unidos vehículos vinculados a China, Rusia, Irán o Corea del Norte. Incluye parte del software y los equipos que conectan al auto con internet.",
+    "## Cuánto dura",
+    "Al menos 15 años. Después, el gobierno puede extenderla en periodos de cinco. El Congreso la aprobó en diciembre, en el Senado por unanimidad.",
+    "## Los argumentos",
+    "Washington habla de seguridad: un auto conectado recopila y envía datos. Ford, General Motors, Honda y Toyota apoyaron la ley. Los críticos dicen que puede mantener altos los precios y restar competitividad a las propias marcas estadounidenses.",
+    "China la rechazó y acusó a Estados Unidos de usar el comercio como arma.",
+    "## Qué implica para México",
+    "Según el portal especializado Transporte.mx, cumplir con el T-MEC ya no bastaría: una armadora china instalada en México podría seguir vetada para exportar al norte. La regla se activa cuando la participación vinculada a esos países supera 25%, y 20% desde 2030.",
+    "México no está obligado a prohibir la venta de autos chinos en su territorio. Las demás marcas podrían tener que revisar de dónde vienen sus piezas electrónicas."
+   ],
+   "para": [
+    "industrial",
+    "mecanica",
+    "mecatronica",
+    "electronica",
+    "comercio-exterior",
+    "administracion",
+    "mercadotecnia",
+    "economia"
+   ]
+  },
+  {
+   "id": "banxico-heath",
+   "cat": "finanzas",
+   "fecha": "2026-12-31",
+   "titulo": "Jonathan Heath deja el Banco de México con la inflación aún arriba de la meta",
+   "resumen": "Era la voz que más pedía tasas altas. Aún no se sabe quién ocupará su lugar en la junta que decide la tasa de interés.",
+   "dato": "6.25%",
+   "datoTexto": "es la tasa actual; Heath votó por subirla a 6.50%",
+   "fuente": "La Razón",
+   "url": "https://www.razon.com.mx/negocios/2026/12/31/banxico-pierde-voz-critica-sin-consolidar-la-meta-inflacionaria/",
+   "cuerpo": [
+    "Jonathan Heath terminó el 31 de diciembre casi ocho años como subgobernador del Banco de México. Es uno de los cinco lugares de la junta que fija la tasa de interés, y el gobierno no ha anunciado al reemplazo.",
+    "## Por qué se notará",
+    "Heath votó distinto a la mayoría en 16 ocasiones, y en 12 de ellas pidió una política más estricta contra la inflación. En su última reunión propuso subir la tasa a 6.50%, pero la mayoría la dejó en 6.25%.",
+    "## La meta pendiente",
+    "El banco busca una inflación de 3%. Durante la gestión de Heath estuvo por encima en 90 de los 95 meses con datos. La institución ha aplazado siete veces la fecha para lograrlo y ahora la espera para el último trimestre de 2027.",
+    "## Lo que esperan los analistas",
+    "Alejandro Saldaña, de Bx+, cree que el relevo probablemente saldrá de Hacienda y que la tasa podría bajar a 6%. Janneth Quiroz, de Monex, opina que su salida no cambia mucho el rumbo, porque Heath ya estaba en minoría.",
+    "## Qué tiene que ver contigo",
+    "La tasa del banco central influye en lo que cuestan los créditos y en lo que pagan inversiones como los Cetes."
+   ],
+   "para": [
+    "economia",
+    "finanzas",
+    "gobierno",
+    "administracion"
+   ]
+  },
+  {
+   "id": "gas-natural-record",
+   "cat": "economia",
+   "fecha": "2026-12-31",
+   "titulo": "México compra más gas a Estados Unidos que nunca en un verano",
+   "resumen": "Las importaciones por ducto promediaron 7,600 millones de pies cúbicos al día. Siete de cada diez partes del gas que usa el país vienen de allá.",
+   "dato": "71%",
+   "datoTexto": "de la demanda se cubrió con gas de EE. UU. en 2025",
+   "fuente": "La Jornada",
+   "url": "https://www.jornada.com.mx/noticia/2026/12/31/economia/record-en-compra-de-gas-natural-a-eu-en-el-verano",
+   "grafica": {
+    "titulo": "Parte de la demanda mexicana cubierta con gas de EE. UU.",
+    "unidad": "%",
+    "datos": [
+     [
+      "2015",
+      38
+     ],
+     [
+      "2025",
+      71
+     ]
+    ]
+   },
+   "cuerpo": [
+    "Entre julio y septiembre, México importó por ducto un promedio de 7,600 millones de pies cúbicos diarios de gas natural de Estados Unidos. Es el cuarto récord seguido para un verano, según la agencia de energía de ese país.",
+    "## Más consumo, menos producción",
+    "De 2015 a 2025, el consumo subió 24%, sobre todo para generar electricidad. En el mismo periodo, la producción nacional bajó cerca de 29% por yacimientos agotados e instalaciones viejas.",
+    "Así, el gas estadounidense pasó de cubrir 38% de la demanda a 71%. La mayor parte viene del oeste de Texas.",
+    "## Qué se está construyendo",
+    "El gobierno anunció en mayo 140,900 millones de pesos hasta 2030 para ampliar y reparar la red de ductos. Hay además dos proyectos privados que empezarían a sumar capacidad en 2027.",
+    "## El debate",
+    "El gobierno quiere producir más, incluso con extracción no convencional, conocida como fracking.",
+    "La agencia estadounidense prevé que las ventas por ducto a México y Canadá sigan creciendo en 2027, impulsadas por la demanda mexicana."
+   ],
+   "para": [
+    "energia",
+    "quimica",
+    "electronica",
+    "construccion",
+    "economia",
+    "comercio-exterior",
+    "mecanica"
+   ]
+  },
+  {
+   "id": "iphone-actualizar",
+   "cat": "ciberseguridad",
+   "fecha": "2027-01-01",
+   "titulo": "Actualiza tu iPhone: atacantes prueban una falla que Apple ya corrigió",
+   "resumen": "Uno de cada tres iPhone usa versiones que están en la mira, según la firma iVerify. La solución es instalar iOS 27.3.",
+   "dato": "1 de cada 3",
+   "datoTexto": "iPhone usa versiones que están en la mira, según iVerify",
+   "fuente": "CBS News",
+   "url": "https://www.cbsnews.com/news/iphone-vulnerable-hackers-update-ios-27/",
+   "ficha": [
+    [
+     "Nombre del ataque",
+     "d0wnp0ur"
+    ],
+    [
+     "Dónde está la falla",
+     "Safari, el navegador de Apple"
+    ],
+    [
+     "Corregida",
+     "14 de diciembre de 2026"
+    ],
+    [
+     "Versiones seguras",
+     "iOS 27.3, iPadOS 27.3 y iPadOS 26.7.4"
+    ]
+   ],
+   "cuerpo": [
+    "Dos empresas de seguridad advirtieron el jueves que hay atacantes perfeccionando una forma de entrar a iPhone que no tienen la última actualización. La llaman «d0wnp0ur» y aprovecha una falla de Safari, el navegador de Apple.",
+    "## Qué hacer",
+    "Abre Ajustes, entra a General y luego a Actualización de software. Las versiones corregidas son iOS 27.3 y iPadOS 27.3. Para los iPad viejos que no admiten la 27, es iPadOS 26.7.4.",
+    "Conviene revisar también los equipos de la familia.",
+    "## Qué podría pasar",
+    "Bastaría con visitar una página web alterada. Según Scott Helme, director de Report URI, el atacante podría robar sesiones abiertas y entrar a cuentas aunque estén protegidas con contraseña o verificación en dos pasos.",
+    "## Qué tan grave es hoy",
+    "El ataque todavía falla mucho, y iVerify no ha visto que se use para robar datos. Pero los responsables lo están probando con visitantes reales para mejorarlo.",
+    "## La carrera contra el reloj",
+    "Apple corrigió la falla el 14 de diciembre. El 27, un investigador publicó código para aprovecharla, y las pruebas de los atacantes empezaron 14 horas después. iVerify cree que probablemente usaron inteligencia artificial para avanzar más rápido.",
+    "Actualizar cierra la puerta, pero no indica si el equipo ya había sido atacado. Apple no respondió de inmediato a CBS."
+   ],
+   "para": [
+    "sistemas",
+    "ciberseguridad",
+    "periodismo",
+    "estudiantes",
+    "negocio-propio"
+   ]
+  },
+  {
+   "id": "satelites-centros-datos",
+   "cat": "espacio",
+   "fecha": "2026-12-31",
+   "titulo": "Estados Unidos autoriza 88 mil satélites para mover centros de datos al espacio",
+   "resumen": "El proyecto es de Starcloud, una empresa de dos años apoyada por Nvidia. Los astrónomos advierten del riesgo para la atmósfera.",
+   "dato": "88,000",
+   "datoTexto": "satélites podría lanzar Starcloud desde 2028",
+   "fuente": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space",
+   "ficha": [
+    [
+     "Empresa",
+     "Starcloud, del estado de Washington"
+    ],
+    [
+     "Órbita",
+     "Baja"
+    ],
+    [
+     "Inicio previsto",
+     "2028"
+    ],
+    [
+     "Vida de cada satélite",
+     "Unos cinco años"
+    ]
+   ],
+   "cuerpo": [
+    "La autoridad de telecomunicaciones de Estados Unidos, la FCC, aprobó el jueves el plan de Starcloud para poner en órbita baja hasta 88 mil satélites que funcionarían como centros de datos. La empresa espera empezar en 2028.",
+    "## Para qué",
+    "La inteligencia artificial consume cada vez más electricidad, y muchas comunidades rechazan tener centros de datos cerca. Starcloud sostiene que en órbita se puede crecer sin esos límites.",
+    "## No es la primera",
+    "SpaceX, de Elon Musk, ya tiene permiso para un proyecto similar de hasta un millón de módulos.",
+    "## Las objeciones",
+    "La Sociedad Astronómica Estadounidense señaló en abril que cada satélite duraría unos cinco años. Con la red completa habría que reemplazar alrededor de 17,600 al año.",
+    "Al quemarse en su regreso, los satélites sueltan aluminio y otros metales en la parte alta de la atmósfera. Los científicos advierten que la acumulación podría cambiar la forma en que la Tierra absorbe y refleja el calor.",
+    "## Qué falta",
+    "Es un permiso, no una red en operación. Falta demostrar que funciona a esa escala."
+   ],
+   "para": [
+    "aeroespacial",
+    "sistemas",
+    "datos",
+    "electronica",
+    "energia",
+    "investigacion",
+    "mecanica"
+   ]
+  },
+  {
+   "id": "plaguicidas-cancer-mama",
+   "cat": "salud",
+   "fecha": "2026-12-31",
+   "titulo": "Identifican 485 sustancias en plaguicidas que podrían elevar el riesgo de cáncer de mama",
+   "resumen": "Dos de cada tres figuran como ingredientes «inertes», que pasan por menos pruebas. El estudio señala un riesgo posible, no una causa demostrada.",
+   "dato": "485",
+   "datoTexto": "sustancias señaladas en fórmulas de plaguicidas",
+   "fuente": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219011225.htm",
+   "ficha": [
+    [
+     "Institución",
+     "Silent Spring Institute"
+    ],
+    [
+     "Revista",
+     "Environmental Health Perspectives, 2026"
+    ],
+    [
+     "Método",
+     "Cruce de bases de datos oficiales de EE. UU."
+    ],
+    [
+     "Límite",
+     "No demuestra que causen cáncer en personas"
+    ]
+   ],
+   "grafica": {
+    "titulo": "Sustancias señaladas, según dónde se usan o aparecen",
+    "unidad": "",
+    "datos": [
+     [
+      "Productos de consumo",
+      500
+     ],
+     [
+      "Plaguicidas",
+      485
+     ],
+     [
+      "Alimentos",
+      462
+     ],
+     [
+      "Agua potable",
+      162
+     ],
+     [
+      "Medicamentos",
+      142
+     ],
+     [
+      "Construcción",
+      106
+     ]
+    ]
+   },
+   "cuerpo": [
+    "Investigadores del Silent Spring Institute, en Estados Unidos, encontraron 485 sustancias usadas en plaguicidas que podrían aumentar el riesgo de cáncer de mama. El estudio apareció en Environmental Health Perspectives.",
+    "## El hueco en la vigilancia",
+    "Solo 145 están registradas como ingrediente activo, el que mata a la plaga. Las demás se consideran «inertes» y reciben una revisión menos estricta. Los autores piden evaluar la fórmula completa.",
+    "## Qué significa «podrían»",
+    "Las sustancias entraron en la lista porque causaron tumores mamarios en animales o porque alteran hormonas relacionadas con la enfermedad. Eso indica un posible peligro, pero no prueba que causen cáncer en las personas con la exposición habitual.",
+    "## Dónde más aparecen",
+    "El equipo cruzó más de una docena de bases de datos oficiales. También halló sustancias de este tipo en productos de consumo, alimentos, agua potable, medicamentos y materiales de construcción.",
+    "En muestras de población estadounidense se detectaron 84. Los autores creen que son más, porque la mayoría no se mide.",
+    "## Por qué preocupa",
+    "El cáncer de mama va en aumento en Estados Unidos, y crece más rápido entre mujeres menores de 40 años. Los datos son de ese país: las notas consultadas no analizan a México."
+   ],
+   "para": [
+    "medicina",
+    "enfermeria",
+    "quimica",
+    "farmacia",
+    "campo",
+    "biologia",
+    "investigacion",
+    "nutricion",
+    "veterinaria"
+   ]
+  },
+  {
+   "id": "siemens-fabricas-ia",
+   "cat": "ia",
+   "fecha": "2027-01-01",
+   "titulo": "Siemens: las fábricas sin personas aún están lejos, aunque la IA ampliará la automatización",
+   "resumen": "Su jefe de automatización calcula de 5 a 10 años para que la tecnología madure y dice que hay que capacitar a millones de trabajadores.",
+   "dato": "5 a 10 años",
+   "datoTexto": "faltarían para que madure la tecnología, según Siemens",
+   "fuente": "Bloomberg Línea",
+   "url": "https://www.bloomberglinea.com/negocios/la-ia-ampliara-la-automatizacion-pero-las-fabricas-sin-humanos-aun-estan-lejos-siemens/",
+   "cuerpo": [
+    "La inteligencia artificial permitirá automatizar tareas que hoy no conviene automatizar, pero no vaciará las fábricas pronto. Es la opinión de Rainer Brehm, responsable mundial de automatización de Siemens, en una entrevista durante una visita a Brasil.",
+    "## Qué cambiaría",
+    "Hoy una máquina hace lo que se le programó. Con IA podría resolver situaciones no previstas, y eso haría rentable automatizar lotes pequeños. Ahora, preparar la máquina puede costar lo mismo que hacer el trabajo a mano.",
+    "## Un caso real",
+    "Un cliente de bienes de consumo trabajaba tres turnos, seis días a la semana. Con más automatización dejó un turno de madrugada sin personal y organizó el resto en dos turnos de hasta diez horas. Sus empleados trabajan ahora cuatro días a la semana, según Brehm.",
+    "## Qué lo frena",
+    "Los robots autónomos todavía no son tan confiables como para mover una planta sin parar. Además, muchas instalaciones duran 30 o 40 años, y falta capacitar a millones de personas.",
+    "## Producir más cerca",
+    "Brehm cree que automatizar puede acercar las fábricas a los países donde se venden los productos, por los costos de transporte, los aranceles y los riesgos políticos.",
+    "Es la visión de una empresa que vende esta tecnología."
+   ],
+   "para": [
+    "industrial",
+    "mecatronica",
+    "mecanica",
+    "electronica",
+    "datos",
+    "recursos-humanos",
+    "administracion"
+   ]
+  },
+  {
+   "id": "fresa-parkinson",
+   "cat": "ciencia",
+   "fecha": "2026-12-31",
+   "titulo": "Un extracto de hojas de fresa protegió neuronas de ratones con síntomas de párkinson",
+   "resumen": "Las hojas que se tiran tienen más antioxidantes que la fruta. El resultado es en ratones y no se sabe si serviría en personas.",
+   "dato": "Nrf2",
+   "datoTexto": "es la proteína de defensa que activó el extracto",
+   "fuente": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+   "ficha": [
+    [
+     "Institución",
+     "Universidad Metropolitana de Osaka"
+    ],
+    [
+     "Revista",
+     "Frontiers in Nutrition, 2026"
+    ],
+    [
+     "Etapa",
+     "Células y ratones"
+    ]
+   ],
+   "cuerpo": [
+    "Las hojas de la fresa suelen acabar en la basura. Un equipo de la Universidad Metropolitana de Osaka, en Japón, encontró que un extracto de ellas mejoró el movimiento y redujo el daño en las neuronas de ratones con síntomas parecidos al párkinson.",
+    "## Cómo actuaría",
+    "En el laboratorio, el extracto activó Nrf2, una proteína que ayuda a las células a defenderse de la oxidación. También favoreció que eliminaran mitocondrias dañadas. Las mitocondrias son las piezas que producen energía dentro de la célula.",
+    "Se sospecha que esos dos problemas participan en la muerte de las neuronas en el párkinson.",
+    "## Por qué las hojas",
+    "Contienen más polifenoles, un tipo de antioxidante, que el propio fruto.",
+    "## Lo que no demuestra",
+    "No se probó en personas. El resumen consultado tampoco da el tamaño de los grupos ni cuánto mejoraron los animales. Comer hojas de fresa o tomar suplementos no es un tratamiento.",
+    "El estudio se publicó en Frontiers in Nutrition."
+   ],
+   "para": [
+    "nutricion",
+    "farmacia",
+    "quimica",
+    "biologia",
+    "campo",
+    "investigacion",
+    "medicina"
+   ]
+  },
+  {
+   "id": "covid-perijove",
+   "cat": "salud",
+   "fecha": "2026-12-31",
+   "titulo": "Italia registra más casos de covid que de gripe por la variante «Perijove»",
+   "resumen": "La variante PJ.2.1 aparece en 68% de las muestras analizadas, aunque son pocas. Las autoridades ven más visitas a urgencias.",
+   "dato": "68%",
+   "datoTexto": "de las muestras analizadas son de la variante PJ.2.1",
+   "fuente": "Euronews",
+   "url": "https://es.euronews.com/2026/12/31/italia-registra-mas-casos-de-covid-que-de-gripe-asi-es-la-variante-perijove",
+   "cuerpo": [
+    "El covid superó a la gripe en Italia en plena temporada de frío. El instituto de salud de ese país estima unos 930 mil contagios de covid contra 891 mil de gripe; la nota no aclara el periodo.",
+    "## La variante",
+    "Se llama PJ.2.1, la apodan «Perijove» y fue identificada en Canadá. Representa 68% de las muestras italianas analizadas hasta el 27 de diciembre. El propio instituto pide cautela, porque hay pocas secuencias.",
+    "## Qué se ve en los hospitales",
+    "Aumentaron las visitas a urgencias, y las infecciones afectan sobre todo a personas mayores. El total de infecciones respiratorias bajó un poco en la última semana, a unas 832 mil, probablemente porque las escuelas están cerradas.",
+    "La gripe puede repuntar en las próximas semanas.",
+    "## Qué no se sabe",
+    "La nota consultada no indica síntomas distintos ni que la variante sea más grave. Tampoco hay datos sobre México.",
+    "Italia mantiene la vacunación contra covid y gripe para los grupos de mayor riesgo, incluidas las personas de más de 60 años."
+   ],
+   "para": [
+    "medicina",
+    "enfermeria",
+    "farmacia",
+    "investigacion",
+    "turismo"
+   ]
+  },
+  {
+   "id": "supernova-casiopea",
+   "cat": "espacio",
+   "fecha": "2026-12-31",
+   "titulo": "El telescopio Webb halla pistas de las últimas horas de una estrella antes de explotar",
+   "resumen": "El polvo que dejó la explosión de Casiopea A indica que las capas internas de la estrella se mezclaron poco antes del final.",
+   "dato": "Horas",
+   "datoTexto": "habrían pasado entre el cambio interno y la explosión, según los autores",
+   "fuente": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm",
+   "ficha": [
+    [
+     "Objeto",
+     "Restos de supernova Casiopea A"
+    ],
+    [
+     "Instrumentos",
+     "James Webb, Chandra y XRISM"
+    ],
+    [
+     "Revista",
+     "The Astrophysical Journal Letters, 2026"
+    ]
+   ],
+   "cuerpo": [
+    "Una estrella enorme pudo sufrir un cambio drástico en su interior poco antes de estallar, quizá apenas unas horas antes. Así lo sugiere el polvo que dejó, analizado con el telescopio espacial James Webb.",
+    "## Qué es Casiopea A",
+    "Es lo que quedó de la explosión de una estrella masiva. Conserva nubes de polvo y gas donde se puede leer de qué estaba hecha.",
+    "## Cómo lo investigaron",
+    "El equipo midió con luz infrarroja la química de varias zonas, cada una más o menos del tamaño de nuestro sistema solar. Después combinó los resultados con datos de los telescopios de rayos X Chandra y XRISM.",
+    "## Qué encontraron",
+    "Una estrella así tiene capas, como una cebolla. En una zona domina el sílice y en otra el carbono. La mezcla apunta a que las capas donde se quemaban oxígeno y carbono se fusionaron antes del colapso.",
+    "## Los límites",
+    "Es evidencia indirecta: los autores deducen lo que pasó a partir de la química del polvo. El momento exacto es una interpretación, no una medición.",
+    "El trabajo lo encabeza Tea Temim, de la Universidad de Columbia, y se publicó en The Astrophysical Journal Letters."
+   ],
+   "para": [
+    "aeroespacial",
+    "investigacion",
+    "docencia",
+    "estudiantes",
+    "quimica"
+   ]
   },
   {
    "id": "zar-antidrogas-mexico",
@@ -281,7 +1522,7 @@
    "fuente": "La Jornada San Luis",
    "url": "https://lajornadasanluis.com.mx/publica-el-dof-la-ley-general-de-proteccion-ecologica-y-deja-sin-efecto-la-normativa-anterior-que-databa-de-1988/",
    "cuerpo": [
-    "La Ley General de Protección Ecológica y Justicia Ambiental se publicó el 30 de diciembre y está vigente desde este jueves 31. Reemplaza a la Ley General del Equilibrio Ecológico, que rigió desde 1988.",
+    "La Ley General de Protección Ecológica y Justicia Ambiental se publicó el 30 de diciembre y está vigente desde el jueves 31. Reemplaza a la Ley General del Equilibrio Ecológico, que rigió desde 1988.",
     "## Qué cambia para las obras",
     "Quien construya sin autorización no evitará la inspección ni la sanción por pedir el permiso después. Tendrá que presentar un estudio de daños y garantizar la reparación. Esa salida no existe en áreas naturales protegidas, humedales Ramsar ni ecosistemas frágiles.",
     "Queda prohibido dividir un proyecto en partes para librar la evaluación de impacto. Se crea además una Evaluación Ambiental Estratégica, que complementa la de cada obra.",
@@ -427,7 +1668,7 @@
    "cat": "reformas",
    "fecha": "2026-12-31",
    "titulo": "Más casas antiguas podrían quedar protegidas por la reforma a la ley de monumentos",
-   "resumen": "Entra en vigor hoy. Quita la palabra «relevantes» al definir qué construcciones privadas de los siglos XVI al XIX son monumentos históricos. No habrá dinero adicional.",
+   "resumen": "Ya está en vigor. Quita la palabra «relevantes» al definir qué construcciones privadas de los siglos XVI al XIX son monumentos históricos. No habrá dinero adicional.",
    "dato": "0.9%",
    "datoTexto": "sube el presupuesto del INAH en 2027",
    "fuente": "La Razón",
@@ -439,7 +1680,7 @@
     ]
    ],
    "cuerpo": [
-    "Este jueves entra en vigor la reforma a la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos. Se publicó el 30 de diciembre y modifica nueve artículos, además de añadir el 17 Bis.",
+    "Desde el 31 de diciembre está en vigor la reforma a la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos. Se publicó el 30 de diciembre y modifica nueve artículos, además de añadir el 17 Bis.",
     "## El cambio que más importa a propietarios y arquitectos",
     "El artículo 36 reconocía como monumentos históricos las obras civiles relevantes de carácter privado construidas entre los siglos XVI y XIX. Ahora desaparece la palabra «relevantes», lo que podría ampliar el número de inmuebles bajo supervisión federal.",
     "## Obras y anuncios",
@@ -755,129 +1996,10 @@
    }
   },
   {
-   "id": "ps-plus-enero-2027",
-   "cat": "videojuegos",
-   "fecha": "2026-12-31",
-   "titulo": "PlayStation Plus abre 2027 con cuatro juegos, entre ellos Ghost of Yōtei Legends",
-   "resumen": "Estarán disponibles del 5 de enero al 1 de febrero en el plan Essential. Los de diciembre se pueden reclamar hasta el día 4.",
-   "dato": "4",
-   "datoTexto": "juegos llegan en enero, uno más de lo habitual",
-   "fuente": "GamesHub",
-   "url": "https://gameshub.com/news/article/ps-plus-january-2027-monthly-games-announced-2950822",
-   "fuentes": [
-    [
-     "Gaming Route",
-     "https://gamingroute.com/gaming-news-today-december-30-2026/"
-    ]
-   ],
-   "cuerpo": [
-    "Sony anunció el 30 de diciembre los juegos mensuales de PlayStation Plus para enero. Son cuatro, cuando lo normal son tres, y entran en el plan más básico, Essential.",
-    "## La lista",
-    "Ghost of Yōtei Legends, para PS5: el modo cooperativo de Sucker Punch, que se ofrece por separado y no incluye la aventura principal.",
-    "Kena: Bridge of Spirits, para PS5 y PS4. Party Animals, para PS5. Tails of Iron 2: Whiskers of Winter, para PS5 y PS4.",
-    "## Las fechas",
-    "Se pueden añadir a la biblioteca del 5 de enero al 1 de febrero, y funcionan mientras la suscripción esté activa. La selección puede variar según la región.",
-    "## Antes de que se vayan",
-    "Hasta el 4 de enero siguen disponibles los de diciembre: Tony Hawk’s Pro Skater 3+4, Dragon Ball Xenoverse 2 y Amnesia: The Bunker."
-   ],
-   "para": [
-    "videojuegos",
-    "estudiantes"
-   ]
-  },
-  {
-   "id": "premio-nacional-artes",
-   "cat": "cultura",
-   "fecha": "2026-12-31",
-   "titulo": "Coral Bracho y Ricardo Gallardo ganan el Premio Nacional de Artes y Literatura",
-   "resumen": "También fueron reconocidas la académica Sarah Corona y un colectivo de mujeres indígenas que ha identificado 160 especies de hongos.",
-   "dato": "160",
-   "datoTexto": "especies de hongos ha identificado el colectivo premiado",
-   "fuente": "La Razón",
-   "url": "https://www.razon.com.mx/entretenimiento/2026/12/31/coral-bracho-y-ricardo-gallardo-ganadores-del-premio-nacional-de-artes/",
-   "fuentes": [],
-   "cuerpo": [
-    "Los nombres de quienes reciben los Premios Nacionales de Artes y Literatura se dieron a conocer el 30 de diciembre en el Diario Oficial. Es el mayor reconocimiento del Estado mexicano a la cultura.",
-    "## Literatura",
-    "Coral Bracho es autora de libros de poesía como Peces de piel fugaz, La voluntad del ámbar y Ese espacio, ese jardín.",
-    "## Bellas Artes",
-    "Ricardo Gallardo dirige el ensamble de percusiones Tambuco. Se reconoce que haya llevado la música contemporánea mexicana a escenarios de todo el mundo.",
-    "## Ciencias Sociales",
-    "Sarah Corona Berkin es considerada fundadora del estudio de la comunicación en México. Trabajó más de 25 años con el pueblo wixárika.",
-    "## Arte y tradiciones populares",
-    "El premio es para Eliseete Ramírez Carbajal y el Colectivo de Hongueras Pjiekakjoo, mujeres indígenas del Estado de México que recolectan y conservan hongos silvestres comestibles sin dañar el entorno.",
-    "La ceremonia será en Ciudad de México, todavía sin fecha."
-   ],
-   "para": [
-    "cine-musica",
-    "docencia",
-    "diseno",
-    "estudiantes",
-    "gastronomia",
-    "periodismo",
-    "biologia"
-   ]
-  },
-  {
-   "id": "ieps-gasolina-2027",
-   "cat": "economia",
-   "fecha": "2026-12-31",
-   "titulo": "El impuesto a la gasolina sube 3.87% mañana, pero el precio no tiene que subir igual",
-   "resumen": "La Magna pagará 6.96 pesos de IEPS por litro. El precio final depende también del estímulo que dé Hacienda.",
-   "dato": "6.96",
-   "datoTexto": "pesos de IEPS por litro de Magna en 2027",
-   "fuente": "Energía Hoy",
-   "url": "https://energiahoy.com/combustibles/ieps-gasolina-diesel-2027-nuevas-cuotas-1-de-enero/",
-   "fuentes": [
-    [
-     "Amexi",
-     "https://amexi.com.mx/economia-y-negocios/ieps-gasolina-diesel-2027-nuevas-cuotas-impuestos/"
-    ]
-   ],
-   "cuerpo": [
-    "Las cuotas del impuesto especial a los combustibles se actualizan el 1 de enero con la inflación. El aumento es de 3.87% y se publicó el 22 de diciembre en el Diario Oficial.",
-    "## Cuánto se paga por litro",
-    "Magna: 6.9593 pesos, unos 26 centavos más. Premium: 5.8768 pesos, casi 22 centavos más. Diésel: 7.6483 pesos, alrededor de 28 centavos más.",
-    "## Por qué no es igual al precio",
-    "Hacienda puede absorber una parte del impuesto con un estímulo que se publica cada semana. También influyen el petróleo, el tipo de cambio y los costos de distribución.",
-    "Además, sigue vigente un acuerdo voluntario con gasolineras para vender la Magna por debajo de 24 pesos y el diésel por debajo de 27. La Premium no está incluida.",
-    "## También suben los refrescos",
-    "La cuota para bebidas con azúcar añadida será de 3.2010 pesos por litro, y la de bebidas con edulcorantes, de 1.5580 pesos."
-   ],
-   "para": [
-    "transporte",
-    "comercio",
-    "economia",
-    "negocio-propio",
-    "contabilidad",
-    "gastronomia",
-    "campo",
-    "oficios"
-   ],
-   "grafica": {
-    "titulo": "IEPS por litro en 2027",
-    "unidad": " pesos",
-    "datos": [
-     [
-      "Diésel",
-      7.65
-     ],
-     [
-      "Magna",
-      6.96
-     ],
-     [
-      "Premium",
-      5.88
-     ]
-    ]
-   }
-  },
-  {
    "id": "cobre-arancel-2027",
    "cat": "economia",
-   "fecha": "2026-12-30",
-   "titulo": "Trump pone un arancel de 15% al cobre refinado desde mañana",
+   "fecha": "2027-01-01",
+   "titulo": "Trump pone un arancel de 15% al cobre refinado desde hoy",
    "resumen": "La tasa subirá a 30% en 2028. México es el octavo proveedor de Estados Unidos y el precio internacional se disparó.",
    "dato": "506 mdd",
    "datoTexto": "vendió México a EE. UU. en cobre refinado y aleaciones, de enero a octubre",
@@ -890,7 +2012,7 @@
     ]
    ],
    "cuerpo": [
-    "Estados Unidos cobrará desde el 1 de enero un arancel de 15% al cobre refinado que importe. Donald Trump firmó la orden el miércoles y fijó un aumento a 30% para el 1 de enero de 2028.",
+    "Estados Unidos cobra desde el 1 de enero un arancel de 15% al cobre refinado que importe. Donald Trump firmó la orden el miércoles y fijó un aumento a 30% para el 1 de enero de 2028.",
     "## La razón que da Washington",
     "La medida usa la Sección 232, que permite limitar importaciones por seguridad nacional. La Casa Blanca argumenta que el cobre es esencial para la defensa, las redes eléctricas y la inteligencia artificial, y que el país perdió capacidad para refinarlo.",
     "## Qué significa para México",
@@ -946,8 +2068,7 @@
     "turismo",
     "administracion",
     "contabilidad"
-   ],
-   "imagen": "dolar"
+   ]
   },
   {
    "id": "grecia-redes-menores",
@@ -1288,45 +2409,6 @@
      "A quién afecta",
      "Inquilinos y propietarios de vivienda en Ciudad de México"
     ]
-   ]
-  },
-  {
-   "id": "clima-fin-de-ano",
-   "cat": "mexico",
-   "fecha": "2026-12-30",
-   "titulo": "Fin de año helado en el norte y un nuevo frente frío para el 1 de enero",
-   "resumen": "Hoy sigue el frío y llueve fuerte en Veracruz y Oaxaca. La madrugada del jueves será la más fría en las sierras de Chihuahua y Durango.",
-   "dato": "−15 °C",
-   "datoTexto": "es la mínima prevista para el jueves en las sierras de Chihuahua y Durango",
-   "fuente": "N+",
-   "url": "https://www.nmas.com.mx/clima/como-estara-el-clima-este-miercoles-30-diciembre-2026-seguira-el-ambiente-frio-y-las-lluvias-fuertes/",
-   "fuentes": [
-    [
-     "TV Azteca",
-     "https://www.tvazteca.com/aztecanoticias/otro-frente-frio-llegara-a-mexico-en-ano-nuevo-habra-lluvias-intensas-nieve-y-temperaturas-minimas-de-15-c/"
-    ],
-    [
-     "Infobae",
-     "https://www.infobae.com/mexico/2026/12/30/en-vivo-clima-mexico-hoy-miercoles-30-de-diciembre-masa-de-aire-polar-provocara-heladas-y-lluvias-fuertes/"
-    ]
-   ],
-   "cuerpo": [
-    "Una masa de aire polar mantiene el frío en buena parte del país. Por la tarde la temperatura empezará a subir, pero las noches y madrugadas seguirán heladas.",
-    "## Hoy, miércoles 30",
-    "Se esperan lluvias fuertes en el sur de Veracruz y el oriente de Oaxaca, y chubascos en Chiapas, Tabasco y Quintana Roo. Habrá heladas en las sierras de más de 15 estados.",
-    "En Jalisco, Colima, Michoacán, Guerrero y la costa de Chiapas, en cambio, habrá máximas de 35 a 40 grados.",
-    "## Jueves 31",
-    "La madrugada será la más fría: entre −15 y −10 grados en zonas altas de Chihuahua y Durango.",
-    "## Viernes 1 de enero",
-    "Un nuevo frente frío llegará al noroeste, con lluvias de muy fuertes a intensas, rachas de hasta 100 kilómetros por hora y posible nieve o aguanieve en la montaña. El centro estará más seco.",
-    "## Si vas a viajar",
-    "Revisa el pronóstico antes de salir y maneja con cuidado si hay niebla. Las previsiones pueden cambiar."
-   ],
-   "para": [
-    "campo",
-    "transporte",
-    "turismo",
-    "construccion"
    ]
   },
   {
@@ -3437,148 +4519,6 @@
    ]
   },
   {
-   "id": "jornada-40-horas",
-   "cat": "laboral",
-   "fecha": "2026-12-14",
-   "titulo": "La jornada laboral baja a 46 horas semanales el 1 de enero",
-   "resumen": "Es el primer paso hacia las 40 horas, que se alcanzarán en 2030. El registro electrónico de entradas y salidas será obligatorio primero para las empresas grandes.",
-   "dato": "46 h",
-   "datoTexto": "será la jornada máxima semanal en 2027",
-   "fuente": "Expansión",
-   "url": "https://expansion.mx/finanzas-personales/2026/12/14/aumento-salario-reduccion-laboral-cambios-trabajo-en-2027",
-   "cuerpo": [
-    "La jornada máxima en México pasará de 48 a 46 horas por semana el 1 de enero de 2027. Después bajará dos horas cada año hasta llegar a 40 en 2030.",
-    "La reforma a la Ley Federal del Trabajo se publicó el 1 de mayo de 2026. La Secretaría del Trabajo aclaró que trabajar menos horas no reduce el salario ni las prestaciones.",
-    "## Horas extra",
-    "El límite se mantiene en nueve horas por semana durante 2027. Sube a 10 en 2028, a 11 en 2029 y a 12 en 2030. Las horas que se pagan triples tendrán un tope de cuatro por semana.",
-    "## Registro electrónico, por etapas",
-    "Las reglas se publicaron el 16 de diciembre. Las empresas con 251 trabajadores o más deberán registrar la jornada desde el 1 de mayo de 2027; las de 51 a 250, desde el 1 de enero de 2029, y las de 11 a 50, desde el 1 de enero de 2030.",
-    "Las microempresas, de 1 a 10 personas, quedan exentas. También hay excepciones para el trabajo del hogar, el autotransporte, los agentes de ventas que trabajan fuera y ciertos directivos, entre otros. La excepción es solo del registro: los límites de jornada y el pago de horas extra se mantienen.",
-    "Se anotarán la fecha, la hora de entrada y salida, las horas extra, los descansos y las incidencias. La multa por incumplir puede llegar a 586,550 pesos con la UMA de 2026."
-   ],
-   "leyes": [
-    "173"
-   ],
-   "grafica": {
-    "titulo": "Jornada máxima por semana",
-    "unidad": " h",
-    "datos": [
-     [
-      "2026",
-      48
-     ],
-     [
-      "2027",
-      46
-     ],
-     [
-      "2028",
-      44
-     ],
-     [
-      "2029",
-      42
-     ],
-     [
-      "2030",
-      40
-     ]
-    ]
-   },
-   "ficha": [
-    [
-     "Ley que cambia",
-     "Federal del Trabajo, artículos 58, 59, 61, 66, 68, 69, 71, 132 y 994"
-    ],
-    [
-     "Publicación",
-     "1 de mayo de 2026"
-    ],
-    [
-     "Primer cambio de jornada",
-     "1 de enero de 2027"
-    ],
-    [
-     "Registro electrónico",
-     "1 de mayo de 2027 (251 o más trabajadores)"
-    ],
-    [
-     "A quién afecta",
-     "Trabajadores y empresas"
-    ]
-   ],
-   "imagen": "obra",
-   "para": [
-    "todas",
-    "administracion",
-    "contabilidad",
-    "industrial",
-    "recursos-humanos",
-    "negocio-propio",
-    "gastronomia",
-    "turismo",
-    "transporte",
-    "comercio"
-   ],
-   "fuentes": [
-    [
-     "El Contribuyente",
-     "https://www.elcontribuyente.mx/2026/12/registro-electronico-de-jornada-stps-publica-reglas-y-calendario/"
-    ],
-    [
-     "Red Contable",
-     "https://redcontable.mx/registro-electronico-jornada-laboral-disposiciones/"
-    ]
-   ]
-  },
-  {
-   "id": "salario-minimo-2027",
-   "cat": "laboral",
-   "fecha": "2026-12-14",
-   "titulo": "El salario mínimo sube 10.5% y llega a 348 pesos diarios en 2027",
-   "resumen": "En la frontera norte el aumento es de 5%, hasta casi 463 pesos al día. Ambos montos rigen desde el 1 de enero.",
-   "dato": "348.12",
-   "datoTexto": "pesos diarios será el mínimo general desde el 1 de enero",
-   "fuente": "Expansión",
-   "url": "https://expansion.mx/finanzas-personales/2026/12/14/aumento-salario-reduccion-laboral-cambios-trabajo-en-2027",
-   "cuerpo": [
-    "El salario mínimo general pasará de 315.04 a 348.12 pesos diarios el 1 de enero de 2027, un aumento de 10.5%.",
-    "En la Zona Libre de la Frontera Norte subirá 5%, de 440.87 a 462.91 pesos diarios.",
-    "## Coincide con otro cambio",
-    "Ese mismo día la jornada máxima baja de 48 a 46 horas semanales. Las empresas deberán ajustar al mismo tiempo sus sueldos, sus horarios y el registro de asistencia."
-   ],
-   "grafica": {
-    "titulo": "Salario mínimo diario",
-    "unidad": " pesos",
-    "datos": [
-     [
-      "General, 2027",
-      348.12
-     ],
-     [
-      "General, 2026",
-      315.04
-     ],
-     [
-      "Frontera norte, 2027",
-      462.91
-     ],
-     [
-      "Frontera norte, 2026",
-      440.87
-     ]
-    ]
-   },
-   "para": [
-    "todas",
-    "administracion",
-    "economia",
-    "recursos-humanos",
-    "negocio-propio",
-    "gastronomia"
-   ]
-  },
-  {
    "id": "ley-ia",
    "cat": "ia",
    "fecha": "2026-12-10",
@@ -4382,32 +5322,32 @@
   }
  ],
  "cifras": [
+  "peso-cierre-2026",
+  "jovenes-construyendo-2027",
   "servicio-universal-salud",
-  "dolar-20-pesos",
-  "ieps-gasolina-2027",
-  "alzheimer-prueba-sangre",
-  "propositos-ano-nuevo"
+  "iphone-actualizar",
+  "satelites-centros-datos"
  ],
  "minuto": [
   [
    "servicio-universal-salud",
-   "Desde mañana, urgencias públicas sin importar la afiliación en 24 estados."
+   "Hoy arrancan las urgencias públicas sin importar la afiliación, en 24 estados."
   ],
   [
-   "ley-ambiental",
-   "Ya está en vigor la nueva ley ambiental, que reemplaza a la de 1988."
+   "pagos-digitales-2027",
+   "Gasolineras y casetas retirarán el efectivo poco a poco desde julio."
   ],
   [
-   "ps-plus-enero-2027",
-   "PlayStation Plus dará cuatro juegos en enero, desde el día 5."
+   "videojuegos-enero-2027",
+   "Metroid Ravenous y Until Dawn 2 salen el 28 de enero."
   ],
   [
-   "dolar-20-pesos",
-   "El dólar pasó de 20 pesos en el tipo de cambio oficial del miércoles."
+   "arancel-autos-canada",
+   "Trump sube de 25% a 35% el arancel a los autos de Canadá."
   ],
   [
-   "alzheimer-prueba-sangre",
-   "Un análisis de sangre corrige muchos diagnósticos fallidos de alzhéimer."
+   "iphone-actualizar",
+   "Actualiza tu iPhone a iOS 27.3: hay atacantes probando una falla."
   ]
  ]
 }
